@@ -24632,7 +24632,7 @@
                       },
                       {
                         "Items": [
-                          "twin autocannon"
+                          "twin autocannon 2"
                         ]
                       },
                       {
@@ -24662,7 +24662,16 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "twin autocannon 2",
+            "DisplayName": "Twin autocannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "twin autocannon"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -27679,14 +27688,14 @@
                       },
                       {
                         "Items": [
-                          "heavy bolter",
-                          "heavy bolter"
+                          "heavy bolter 2",
+                          "heavy bolter 2"
                         ]
                       },
                       {
                         "Items": [
-                          "volkite culverin",
-                          "volkite culverin"
+                          "volkite culverin 2",
+                          "volkite culverin 2"
                         ]
                       }
                     ]
@@ -27696,7 +27705,24 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "heavy bolter 2",
+            "DisplayName": "Heavy bolter",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "heavy bolter"
+            ]
+          },
+          {
+            "Key": "volkite culverin 2",
+            "DisplayName": "Volkite culverin",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "volkite culverin"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {

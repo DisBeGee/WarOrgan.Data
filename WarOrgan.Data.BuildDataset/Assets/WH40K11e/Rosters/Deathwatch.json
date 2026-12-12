@@ -2793,7 +2793,7 @@
                     "Options": [
                       {
                         "Items": [
-                          "power weapon"
+                          "power weapon 2"
                         ]
                       },
                       {
@@ -2808,7 +2808,7 @@
                       },
                       {
                         "Items": [
-                          "chainsword"
+                          "chainsword 2"
                         ]
                       }
                     ]
@@ -2987,6 +2987,22 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "chainsword 2",
+            "DisplayName": "Chainsword",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "chainsword"
+            ]
+          },
+          {
+            "Key": "power weapon 2",
+            "DisplayName": "Power weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power weapon"
+            ]
           }
         ]
       },
