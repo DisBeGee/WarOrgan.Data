@@ -5407,7 +5407,7 @@
                       },
                       {
                         "Items": [
-                          "shuriken cannon"
+                          "shuriken cannon 2"
                         ]
                       }
                     ]
@@ -5417,7 +5417,16 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "shuriken cannon 2",
+            "DisplayName": "Shuriken Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "shuriken cannon"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -9762,23 +9771,20 @@
                         "Items": [
                           "phantom starcannon",
                           "phantom starcannon",
-                          "wraith glaive - strike",
-                          "wraith glaive - sweep"
+                          "wraith glaive 2"
                         ]
                       },
                       {
                         "Items": [
                           "pulse laser",
                           "pulse laser",
-                          "wraith glaive - strike",
-                          "wraith glaive - sweep"
+                          "wraith glaive 2"
                         ]
                       },
                       {
                         "Items": [
                           "pulse laser",
-                          "wraith glaive - strike",
-                          "wraith glaive - sweep",
+                          "wraith glaive 2",
                           "phantom starcannon"
                         ]
                       }
@@ -9802,7 +9808,17 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "wraith glaive 2",
+            "DisplayName": "Wraith glaive",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "wraith glaive - strike",
+              "wraith glaive - sweep"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -17296,7 +17312,7 @@
                     "Options": [
                       {
                         "Items": [
-                          "heavy wraithcannon"
+                          "heavy wraithcannon 2"
                         ]
                       }
                     ]
@@ -17338,6 +17354,14 @@
           {
             "Key": "heavy wraithcannon",
             "Cost": 10
+          },
+          {
+            "Key": "heavy wraithcannon 2",
+            "DisplayName": "Heavy Wraithcannon",
+            "Cost": 10,
+            "GrantsWeapons": [
+              "heavy wraithcannon"
+            ]
           }
         ]
       },

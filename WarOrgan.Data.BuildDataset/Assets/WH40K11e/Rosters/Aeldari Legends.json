@@ -3934,8 +3934,7 @@
                     "Options": [
                       {
                         "Items": [
-                          "deathshroud cannon - dispersed",
-                          "deathshroud cannon - focused"
+                          "deathshroud cannon 2"
                         ]
                       }
                     ]
@@ -3972,6 +3971,15 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Scattershield"
+            ]
+          },
+          {
+            "Key": "deathshroud cannon 2",
+            "DisplayName": "Deathshroud Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "deathshroud cannon - dispersed",
+              "deathshroud cannon - focused"
             ]
           }
         ]

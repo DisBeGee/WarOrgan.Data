@@ -4932,18 +4932,17 @@
                       },
                       {
                         "Items": [
-                          "extra klaw"
+                          "extra klaw 2"
                         ]
                       },
                       {
                         "Items": [
-                          "kustom mega-blasta"
+                          "kustom mega-blasta 2"
                         ]
                       },
                       {
                         "Items": [
-                          "rokkit launcha - busta",
-                          "rokkit launcha - blasta"
+                          "rokkit launcha 2"
                         ]
                       }
                     ]
@@ -4953,7 +4952,33 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "extra klaw 2",
+            "DisplayName": "Extra Klaw",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "extra klaw"
+            ]
+          },
+          {
+            "Key": "kustom mega-blasta 2",
+            "DisplayName": "Kustom Mega-blasta",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "kustom mega-blasta"
+            ]
+          },
+          {
+            "Key": "rokkit launcha 2",
+            "DisplayName": "Rokkit Launcha",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "rokkit launcha - blasta",
+              "rokkit launcha - busta"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
