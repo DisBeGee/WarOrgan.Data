@@ -66,18 +66,17 @@
                     "Options": [
                       {
                         "Items": [
-                          "plasma pistol - standard",
-                          "plasma pistol - supercharge"
+                          "plasma pistol 2"
                         ]
                       },
                       {
                         "Items": [
-                          "accursed weapon"
+                          "accursed weapon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "power fist"
+                          "power fist 2"
                         ]
                       },
                       {
@@ -97,7 +96,33 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "plasma pistol 2",
+            "DisplayName": "Plasma pistol",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plasma pistol - standard",
+              "plasma pistol - supercharge"
+            ]
+          },
+          {
+            "Key": "accursed weapon 2",
+            "DisplayName": "Accursed weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "accursed weapon"
+            ]
+          },
+          {
+            "Key": "power fist 2",
+            "DisplayName": "Power fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power fist"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -965,12 +990,12 @@
                       },
                       {
                         "Items": [
-                          "plague fist"
+                          "plague fist 2"
                         ]
                       },
                       {
                         "Items": [
-                          "plague-encrusted exalted weapon"
+                          "plague-encrusted exalted weapon 2"
                         ]
                       },
                       {
@@ -990,7 +1015,24 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "plague fist 2",
+            "DisplayName": "Plague fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plague fist"
+            ]
+          },
+          {
+            "Key": "plague-encrusted exalted weapon 2",
+            "DisplayName": "Plague-encrusted exalted weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plague-encrusted exalted weapon"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -1935,7 +1977,7 @@
                       },
                       {
                         "Items": [
-                          "plague-encrusted exalted weapon"
+                          "plague-encrusted exalted weapon 2"
                         ]
                       }
                     ]
@@ -1945,7 +1987,16 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "plague-encrusted exalted weapon 2",
+            "DisplayName": "Plague-encrusted exalted weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plague-encrusted exalted weapon"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
