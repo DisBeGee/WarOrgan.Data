@@ -15444,17 +15444,17 @@
                     "Options": [
                       {
                         "Items": [
-                          "accursed weapon"
+                          "accursed weapon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "astartes chainsword"
+                          "astartes chainsword 2"
                         ]
                       },
                       {
                         "Items": [
-                          "heavy melee weapon"
+                          "heavy melee weapon 2"
                         ]
                       },
                       {
@@ -15706,6 +15706,30 @@
                   "Slaanesh"
                 ]
               }
+            ]
+          },
+          {
+            "Key": "accursed weapon 2",
+            "DisplayName": "Accursed weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "accursed weapon"
+            ]
+          },
+          {
+            "Key": "astartes chainsword 2",
+            "DisplayName": "Astartes chainsword",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "astartes chainsword"
+            ]
+          },
+          {
+            "Key": "heavy melee weapon 2",
+            "DisplayName": "Heavy melee weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "heavy melee weapon"
             ]
           }
         ]
