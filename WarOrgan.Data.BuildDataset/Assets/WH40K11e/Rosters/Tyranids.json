@@ -3041,7 +3041,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 85
+          "Cost": 80
         }
       ]
     },
@@ -3739,17 +3739,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 145
+          "Cost": 135
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 145
+          "Cost": 135
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 155
+          "Cost": 145
         }
       ]
     },
@@ -3888,32 +3888,32 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 80
+          "Cost": 75
         },
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 150
+          "Cost": 140
         },
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 80
+          "Cost": 75
         },
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 150
+          "Cost": 140
         },
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 90
+          "Cost": 85
         },
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 160
+          "Cost": 150
         }
       ]
     },
@@ -4165,7 +4165,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 175
+          "Cost": 185
         }
       ]
     },
@@ -6686,7 +6686,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 290
+          "Cost": 270
         }
       ]
     },
@@ -6977,7 +6977,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 280
+          "Cost": 270
         }
       ]
     },
@@ -7149,7 +7149,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 140
+          "Cost": 130
         }
       ]
     },
@@ -10542,11 +10542,11 @@
       "Points": [
         {
           "ModelCount": 3,
-          "Cost": 85
+          "Cost": 55
         },
         {
           "ModelCount": 6,
-          "Cost": 140
+          "Cost": 110
         }
       ]
     },
@@ -11268,7 +11268,7 @@
     },
     {
       "Name": "Unending Swarm",
-      "Cost": 1,
+      "Cost": 2,
       "Rule": {
         "Title": "Insurmountable Odds",
         "Text": "In your opponent’s Shooting phase, when an enemy unit has shot, if a model from a friendly ENDLESS MULTITUDE unit was destroyed as a result of those attacks, that friendly unit can make a surge move of up to D6\"."
