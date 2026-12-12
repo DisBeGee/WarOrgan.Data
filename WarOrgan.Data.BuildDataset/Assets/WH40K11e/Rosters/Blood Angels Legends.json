@@ -489,7 +489,7 @@
                     "Options": [
                       {
                         "Items": [
-                          "heavy flamer"
+                          "heavy flamer 2"
                         ]
                       }
                     ]
@@ -506,6 +506,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Smoke Launchers"
+            ]
+          },
+          {
+            "Key": "heavy flamer 2",
+            "DisplayName": "Heavy Flamer",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "heavy flamer"
             ]
           }
         ]
@@ -3513,7 +3521,7 @@
                     "Options": [
                       {
                         "Items": [
-                          "heavy flamer"
+                          "heavy flamer 2"
                         ]
                       }
                     ]
@@ -3540,6 +3548,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Magna-grapple"
+            ]
+          },
+          {
+            "Key": "heavy flamer 2",
+            "DisplayName": "Heavy Flamer",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "heavy flamer"
             ]
           }
         ]
