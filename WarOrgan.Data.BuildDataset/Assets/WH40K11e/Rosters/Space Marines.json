@@ -7586,22 +7586,22 @@
                     "Options": [
                       {
                         "Items": [
-                          "chainsword"
+                          "chainsword 2"
                         ]
                       },
                       {
                         "Items": [
-                          "power fist"
+                          "power fist 2"
                         ]
                       },
                       {
                         "Items": [
-                          "thunder hammer"
+                          "thunder hammer 2"
                         ]
                       },
                       {
                         "Items": [
-                          "power weapon"
+                          "power weapon 2"
                         ]
                       },
                       {
@@ -7691,6 +7691,38 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "chainsword 2",
+            "DisplayName": "Chainsword",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "chainsword"
+            ]
+          },
+          {
+            "Key": "power fist 2",
+            "DisplayName": "Power fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power fist"
+            ]
+          },
+          {
+            "Key": "thunder hammer 2",
+            "DisplayName": "Thunder Hammer",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "thunder hammer"
+            ]
+          },
+          {
+            "Key": "power weapon 2",
+            "DisplayName": "Power weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power weapon"
+            ]
           }
         ]
       },
@@ -12663,12 +12695,12 @@
                     "Options": [
                       {
                         "Items": [
-                          "power weapon"
+                          "power weapon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "chainsword"
+                          "chainsword 2"
                         ]
                       },
                       {
@@ -12735,6 +12767,22 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "power weapon 2",
+            "DisplayName": "Power weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power weapon"
+            ]
+          },
+          {
+            "Key": "chainsword 2",
+            "DisplayName": "Chainsword",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "chainsword"
+            ]
           }
         ]
       },
@@ -16283,12 +16331,12 @@
                       },
                       {
                         "Items": [
-                          "master-crafted power weapon"
+                          "master-crafted power weapon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "power fist"
+                          "power fist 2"
                         ]
                       }
                     ]
@@ -16298,7 +16346,24 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "master-crafted power weapon 2",
+            "DisplayName": "Master-crafted Power Weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "master-crafted power weapon"
+            ]
+          },
+          {
+            "Key": "power fist 2",
+            "DisplayName": "Power fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power fist"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
