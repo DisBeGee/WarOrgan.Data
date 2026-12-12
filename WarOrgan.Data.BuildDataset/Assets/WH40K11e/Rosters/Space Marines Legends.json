@@ -24632,7 +24632,7 @@
                       },
                       {
                         "Items": [
-                          "twin autocannon"
+                          "twin autocannon 2"
                         ]
                       },
                       {
@@ -24662,7 +24662,16 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "twin autocannon 2",
+            "DisplayName": "Twin autocannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "twin autocannon"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
