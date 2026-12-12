@@ -682,12 +682,12 @@
                     "Options": [
                       {
                         "Items": [
-                          "accursed weapon"
+                          "accursed weapon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "power fist"
+                          "power fist 2"
                         ]
                       },
                       {
@@ -702,8 +702,7 @@
                       },
                       {
                         "Items": [
-                          "plasma pistol - standard",
-                          "plasma pistol - supercharge"
+                          "plasma pistol 2"
                         ]
                       }
                     ]
@@ -779,6 +778,31 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Tzeentch"
+            ]
+          },
+          {
+            "Key": "accursed weapon 2",
+            "DisplayName": "Accursed weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "accursed weapon"
+            ]
+          },
+          {
+            "Key": "power fist 2",
+            "DisplayName": "Power fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power fist"
+            ]
+          },
+          {
+            "Key": "plasma pistol 2",
+            "DisplayName": "Plasma pistol",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plasma pistol - standard",
+              "plasma pistol - supercharge"
             ]
           }
         ]
@@ -1276,12 +1300,12 @@
                     "Options": [
                       {
                         "Items": [
-                          "accursed weapon"
+                          "accursed weapon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "power fist"
+                          "power fist 2"
                         ]
                       },
                       {
@@ -1296,8 +1320,7 @@
                       },
                       {
                         "Items": [
-                          "plasma pistol - standard",
-                          "plasma pistol - supercharge"
+                          "plasma pistol 2"
                         ]
                       }
                     ]
@@ -1307,7 +1330,33 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "accursed weapon 2",
+            "DisplayName": "Accursed weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "accursed weapon"
+            ]
+          },
+          {
+            "Key": "power fist 2",
+            "DisplayName": "Power fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power fist"
+            ]
+          },
+          {
+            "Key": "plasma pistol 2",
+            "DisplayName": "Plasma pistol",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plasma pistol - standard",
+              "plasma pistol - supercharge"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -1791,12 +1840,12 @@
                     "Options": [
                       {
                         "Items": [
-                          "accursed weapon"
+                          "accursed weapon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "power fist"
+                          "power fist 2"
                         ]
                       },
                       {
@@ -1811,8 +1860,7 @@
                       },
                       {
                         "Items": [
-                          "plasma pistol - standard",
-                          "plasma pistol - supercharge"
+                          "plasma pistol 2"
                         ]
                       }
                     ]
@@ -1822,7 +1870,33 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "accursed weapon 2",
+            "DisplayName": "Accursed weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "accursed weapon"
+            ]
+          },
+          {
+            "Key": "power fist 2",
+            "DisplayName": "Power fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power fist"
+            ]
+          },
+          {
+            "Key": "plasma pistol 2",
+            "DisplayName": "Plasma pistol",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plasma pistol - standard",
+              "plasma pistol - supercharge"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -2336,12 +2410,12 @@
                     "Options": [
                       {
                         "Items": [
-                          "accursed weapon"
+                          "accursed weapon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "power fist"
+                          "power fist 2"
                         ]
                       },
                       {
@@ -2356,8 +2430,7 @@
                       },
                       {
                         "Items": [
-                          "plasma pistol - standard",
-                          "plasma pistol - supercharge"
+                          "plasma pistol 2"
                         ]
                       }
                     ]
@@ -2367,7 +2440,33 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "accursed weapon 2",
+            "DisplayName": "Accursed weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "accursed weapon"
+            ]
+          },
+          {
+            "Key": "power fist 2",
+            "DisplayName": "Power fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power fist"
+            ]
+          },
+          {
+            "Key": "plasma pistol 2",
+            "DisplayName": "Plasma pistol",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plasma pistol - standard",
+              "plasma pistol - supercharge"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -2882,12 +2981,12 @@
                     "Options": [
                       {
                         "Items": [
-                          "accursed weapon"
+                          "accursed weapon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "power fist"
+                          "power fist 2"
                         ]
                       },
                       {
@@ -2902,8 +3001,7 @@
                       },
                       {
                         "Items": [
-                          "plasma pistol - standard",
-                          "plasma pistol - supercharge"
+                          "plasma pistol 2"
                         ]
                       }
                     ]
@@ -2913,7 +3011,33 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "accursed weapon 2",
+            "DisplayName": "Accursed weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "accursed weapon"
+            ]
+          },
+          {
+            "Key": "power fist 2",
+            "DisplayName": "Power fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power fist"
+            ]
+          },
+          {
+            "Key": "plasma pistol 2",
+            "DisplayName": "Plasma pistol",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plasma pistol - standard",
+              "plasma pistol - supercharge"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
