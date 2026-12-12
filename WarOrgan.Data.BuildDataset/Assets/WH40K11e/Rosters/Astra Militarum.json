@@ -7443,7 +7443,7 @@
                     "Options": [
                       {
                         "Items": [
-                          "heavy flamer"
+                          "heavy flamer 2"
                         ]
                       }
                     ]
@@ -7478,7 +7478,16 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "heavy flamer 2",
+            "DisplayName": "Heavy flamer",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "heavy flamer"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -28143,7 +28152,7 @@
                     "Options": [
                       {
                         "Items": [
-                          "hot-shot laspistol"
+                          "hot-shot laspistol 2"
                         ]
                       },
                       {
@@ -28255,7 +28264,16 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "hot-shot laspistol 2",
+            "DisplayName": "Hot-shot laspistol",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "hot-shot laspistol"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
