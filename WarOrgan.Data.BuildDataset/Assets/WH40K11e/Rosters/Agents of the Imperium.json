@@ -5408,7 +5408,7 @@
                       },
                       {
                         "Items": [
-                          "heavy flamer"
+                          "heavy flamer 2"
                         ]
                       }
                     ]
@@ -5428,7 +5428,16 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "heavy flamer 2",
+            "DisplayName": "Heavy Flamer",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "heavy flamer"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
