@@ -1346,7 +1346,7 @@
                     "Options": [
                       {
                         "Items": [
-                          "combi-bolter"
+                          "combi-bolter 2"
                         ]
                       }
                     ]
@@ -1366,7 +1366,16 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "combi-bolter 2",
+            "DisplayName": "Combi-bolter",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "combi-bolter"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -4328,13 +4337,13 @@
                       },
                       {
                         "Items": [
-                          "helbrute fist",
+                          "helbrute fist 2",
                           "heavy flamer"
                         ]
                       },
                       {
                         "Items": [
-                          "helbrute fist",
+                          "helbrute fist 2",
                           "combi-bolter"
                         ]
                       },
@@ -4360,7 +4369,16 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "helbrute fist 2",
+            "DisplayName": "Helbrute fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "helbrute fist"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {

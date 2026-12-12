@@ -11577,12 +11577,12 @@
                       },
                       {
                         "Items": [
-                          "accursed weapon"
+                          "accursed weapon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "power fist"
+                          "power fist 2"
                         ]
                       },
                       {
@@ -11776,6 +11776,22 @@
                   "Slaanesh"
                 ]
               }
+            ]
+          },
+          {
+            "Key": "accursed weapon 2",
+            "DisplayName": "Accursed weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "accursed weapon"
+            ]
+          },
+          {
+            "Key": "power fist 2",
+            "DisplayName": "Power fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power fist"
             ]
           }
         ]
@@ -12484,13 +12500,13 @@
                       },
                       {
                         "Items": [
-                          "helbrute fist",
+                          "helbrute fist 2",
                           "heavy flamer"
                         ]
                       },
                       {
                         "Items": [
-                          "helbrute fist",
+                          "helbrute fist 2",
                           "combi-bolter"
                         ]
                       },
@@ -12621,6 +12637,14 @@
                   "Slaanesh"
                 ]
               }
+            ]
+          },
+          {
+            "Key": "helbrute fist 2",
+            "DisplayName": "Helbrute fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "helbrute fist"
             ]
           }
         ]
