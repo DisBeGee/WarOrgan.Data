@@ -3614,16 +3614,16 @@
           "Text": "While this model is leading a unit, it can embark within any TRANSPORT that its Bodyguard unit can embark within."
         },
         {
-          "Title": "Power of the Rosette",
-          "Text": "Each time you target this model’s unit with a Stratagem, roll one D6: on a 3+, you gain 1CP."
-        },
-        {
           "Title": "Blessed Wardings",
           "Text": "While this model is leading a unit, models in that unit have a 6+ invulnerable save."
         },
         {
           "Title": "Psychic gifts",
           "Text": "The bearer has the PSYKER keyword."
+        },
+        {
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         }
       ],
       "LeaderInfo": {
@@ -3923,16 +3923,16 @@
           "Text": "While this model is leading a unit, models in that unit have a 6+ invulnerable save, and 4+ invulnerable save against Psychic Attacks and attacks made by DAEMON models."
         },
         {
-          "Title": "Spy Network",
-          "Text": "Each time your opponent gains a CP as the result of an ability, roll one D6: on a 2+, you also gain 1CP."
-        },
-        {
           "Title": "Authority of the Inquisition",
           "Text": "While this model is leading a unit, it can embark within any TRANSPORT that its Bodyguard unit can embark within."
         },
         {
           "Title": "Glovodan Psyber-eagle",
           "Text": "In your Command phase, you can select one enemy unit within 18\" of the bearer. Until the start of your next Command phase, that unit cannot have the Benefit of Cover."
+        },
+        {
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         }
       ],
       "LeaderInfo": {
@@ -10135,6 +10135,7 @@
       "Keywords": [
         "Character",
         "Infantry",
+        "Captain",
         "Imperium",
         "Watch Master",
         "Ordo Xenos",
