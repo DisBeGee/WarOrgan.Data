@@ -715,7 +715,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 370
+          "Cost": 390
         },
         {
           "UnitCount": 2,
@@ -730,7 +730,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 370
+          "Cost": 390
         },
         {
           "UnitCount": 3,
@@ -745,7 +745,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 400
+          "Cost": 420
         }
       ]
     },
@@ -2149,22 +2149,22 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 75
+          "Cost": 85
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 75
+          "Cost": 85
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 75
+          "Cost": 85
         },
         {
           "UnitCount": 4,
           "ModelCount": 1,
-          "Cost": 85
+          "Cost": 95
         }
       ]
     },
@@ -2515,7 +2515,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 185
+          "Cost": 170
         }
       ]
     },
@@ -5892,7 +5892,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 60
+          "Cost": 75
         }
       ]
     },
@@ -6295,7 +6295,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 375
+          "Cost": 390
         }
       ]
     },
@@ -7528,7 +7528,7 @@
       "Points": [
         {
           "ModelCount": 5,
-          "Cost": 90
+          "Cost": 100
         },
         {
           "ModelCount": 7,
@@ -7536,7 +7536,7 @@
         },
         {
           "ModelCount": 10,
-          "Cost": 175
+          "Cost": 190
         }
       ],
       "AttachedUnitInfo": {
@@ -8228,7 +8228,7 @@
         },
         {
           "ModelCount": 20,
-          "Cost": 130
+          "Cost": 140
         }
       ],
       "AttachedUnitInfo": {
@@ -8641,7 +8641,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 90
+          "Cost": 105
         }
       ]
     }
@@ -9317,7 +9317,7 @@
         {
           "Name": "Cornucophagus",
           "Description": "In the Declare Battle Formations step, select one Plague. Until the end of the battle, while an enemy is within Contagion Range of the bearer, that enemy unit has the effect of that Plague in addition to any other.",
-          "Cost": 35,
+          "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
@@ -9571,7 +9571,7 @@
         {
           "Name": "Host of the Hybridised Pox",
           "Description": "(Once per battle, per army) In your Command phase, you can use this ability. If you do, select one of the Plagues listed in Nurgle’s Gift (see Codex: Death Guard). Enemy units within Contagion Range of this unit also have the effect of that Plague in addition to your army’s chosen Plague until the end of the battle.",
-          "Cost": 40,
+          "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
@@ -9585,7 +9585,7 @@
         {
           "Name": "Rejuvenating Swarm",
           "Description": "Attacks that target this unit with a S greater than this unit’s T have ‑1 to wound rolls.",
-          "Cost": 20,
+          "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [

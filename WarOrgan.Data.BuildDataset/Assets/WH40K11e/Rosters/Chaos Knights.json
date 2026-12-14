@@ -4807,12 +4807,12 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 390
+          "Cost": 400
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 410
+          "Cost": 420
         }
       ]
     },
@@ -6940,7 +6940,7 @@
         {
           "Name": "Malevolent Heraldry",
           "Description": "Each time you roll dice to randomly select which Dread abilities are active for your army, if the bearer is on the battlefield, you can re-roll one or both results rolled.",
-          "Cost": 30,
+          "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [],
@@ -7144,7 +7144,7 @@
         {
           "Name": "Blade of Celerity",
           "Description": "The bearer's ranged weapons have the [Assault] ability. In addition, once per battle, in the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer's unit have the Fights First ability.",
-          "Cost": 35,
+          "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [],
@@ -7183,7 +7183,7 @@
         {
           "Name": "Blessing of the Dark Master",
           "Description": "The bearer has the Stealth ability. In addition, once per battle, after you make a saving throw for the bearer, you can change the Damage characteristic of that attack to 0.",
-          "Cost": 20,
+          "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [],
@@ -7421,7 +7421,7 @@
         {
           "Name": "Blasphemous Engine",
           "Description": "Add 2 to the bearer's Wounds characteristic. Each time the bearer's unit makes a Malefic Surge, you can re-roll the Leadership test taken to see if it suffers any mortal wounds.",
-          "Cost": 35,
+          "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [],

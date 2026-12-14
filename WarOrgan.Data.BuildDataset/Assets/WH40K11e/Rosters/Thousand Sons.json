@@ -228,7 +228,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 105
+          "Cost": 95
         }
       ]
     },
@@ -2247,17 +2247,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 185
+          "Cost": 175
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 185
+          "Cost": 175
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 195
+          "Cost": 185
         }
       ]
     },
@@ -2514,7 +2514,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 170
+          "Cost": 185
         }
       ]
     },
@@ -2770,12 +2770,12 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 170
+          "Cost": 160
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 180
+          "Cost": 160
         }
       ]
     },
@@ -3957,7 +3957,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 95
+          "Cost": 85
         }
       ]
     },
@@ -4880,7 +4880,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 110
+          "Cost": 100
         }
       ]
     },
@@ -5110,7 +5110,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 175
+          "Cost": 160
         }
       ]
     },
@@ -5370,7 +5370,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 105
+          "Cost": 100
         }
       ]
     },
@@ -5632,7 +5632,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 455
+          "Cost": 440
         }
       ]
     },
@@ -6671,42 +6671,42 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 115
+          "Cost": 105
         },
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 210
+          "Cost": 190
         },
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 115
+          "Cost": 105
         },
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 210
+          "Cost": 190
         },
         {
           "UnitCount": 3,
+          "ModelCount": 5,
+          "Cost": 105
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 10,
+          "Cost": 190
+        },
+        {
+          "UnitCount": 4,
           "ModelCount": 5,
           "Cost": 115
         },
         {
-          "UnitCount": 3,
-          "ModelCount": 10,
-          "Cost": 210
-        },
-        {
-          "UnitCount": 4,
-          "ModelCount": 5,
-          "Cost": 125
-        },
-        {
           "UnitCount": 4,
           "ModelCount": 10,
-          "Cost": 220
+          "Cost": 200
         }
       ]
     },
@@ -7153,7 +7153,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 200
+          "Cost": 190
         },
         {
           "UnitCount": 1,
@@ -7163,7 +7163,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 200
+          "Cost": 190
         },
         {
           "UnitCount": 2,
@@ -7173,7 +7173,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 240
+          "Cost": 230
         },
         {
           "UnitCount": 3,
@@ -7816,17 +7816,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 100
+          "Cost": 95
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 100
+          "Cost": 95
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 110
+          "Cost": 105
         }
       ]
     },
@@ -9141,7 +9141,7 @@
   "Detachments": [
     {
       "Name": "Hexwarp Thrallband",
-      "Cost": 3,
+      "Cost": 2,
       "Rule": {
         "Title": "Flow of Magic",
         "Text": "Certain areas of the battlefield are within your army’s Flow of Magic, as follows:\n- Your deployment zone is always within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Flow of Magic.\n\n\nEach time a Thousand Sons model from your army makes a Psychic Attack, re‑roll a Wound roll of 1. If such a model is wholly within your army’s Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead."
@@ -9334,7 +9334,7 @@
         {
           "Name": "Lord of Forbidden Lore",
           "Description": "Each time the bearer manifests a Ritual, while resolving the Ritual, add 6\" to its range.",
-          "Cost": 20,
+          "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
@@ -9470,7 +9470,7 @@
         {
           "Name": "Diabolic Savant",
           "Description": "While the bearer is within 6\" of one or more friendly SCINTILLATING LEGIONS units, each time the bearer Channels the Warp, add 1 to the Psychic test result.",
-          "Cost": 20,
+          "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
@@ -9641,7 +9641,7 @@
     },
     {
       "Name": "Rubricae Phalanx",
-      "Cost": 3,
+      "Cost": 2,
       "Rule": {
         "Title": "All is Dust",
         "Text": "Each time an attack with an unmodified Damage characteristic of 1 is allocated to a RUBRICAE model from your army, add 1 to any armour saving throw made against that attack."
@@ -9749,7 +9749,7 @@
         {
           "Name": "Stave Abominus",
           "Description": "The bearer's melee weapons have the [Sustained Hits D3] and [Devastating Wounds] abilities.",
-          "Cost": 20,
+          "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
@@ -9929,7 +9929,7 @@
         {
           "Name": "Curse of Life",
           "Description": "When this model heals as a result of the Sorcerous Invigoration detachment rule, you can add 3 to the number of wounds healed.",
-          "Cost": 20,
+          "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
