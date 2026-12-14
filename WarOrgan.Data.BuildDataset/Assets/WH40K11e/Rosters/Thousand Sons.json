@@ -4329,18 +4329,18 @@
                       },
                       {
                         "Items": [
-                          "helbrute fist"
+                          "helbrute fist 2"
                         ]
                       },
                       {
                         "Items": [
-                          "helbrute fist",
+                          "helbrute fist 2",
                           "heavy flamer"
                         ]
                       },
                       {
                         "Items": [
-                          "helbrute fist",
+                          "helbrute fist 2",
                           "inferno combi-bolter"
                         ]
                       },
@@ -4366,7 +4366,16 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "helbrute fist 2",
+            "DisplayName": "Helbrute fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "helbrute fist"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {

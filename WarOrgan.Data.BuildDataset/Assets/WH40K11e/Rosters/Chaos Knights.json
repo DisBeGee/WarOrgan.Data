@@ -6064,18 +6064,18 @@
                     "Options": [
                       {
                         "Items": [
-                          "siege claw",
+                          "siege claw 2",
                           "rad cleanser"
                         ]
                       },
                       {
                         "Items": [
-                          "lightning lock"
+                          "lightning lock 2"
                         ]
                       },
                       {
                         "Items": [
-                          "conversion beam cannon"
+                          "conversion beam cannon 2"
                         ]
                       },
                       {
@@ -6105,6 +6105,30 @@
             "Key": "houndpack lance character",
             "DisplayName": "Houndpack Lance Character",
             "Cost": 0
+          },
+          {
+            "Key": "siege claw 2",
+            "DisplayName": "Siege claw",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "siege claw"
+            ]
+          },
+          {
+            "Key": "lightning lock 2",
+            "DisplayName": "Lightning lock",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "lightning lock"
+            ]
+          },
+          {
+            "Key": "conversion beam cannon 2",
+            "DisplayName": "Conversion beam cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "conversion beam cannon"
+            ]
           }
         ]
       },

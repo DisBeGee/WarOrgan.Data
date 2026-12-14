@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2026-12-12 : 1.5.54.0 - Duplicate wargear picks: legal duplicate weapon swaps can now be selected through per-slot wargear keys on Agents of the Imperium (issue 384), Astra Militarum (385), Blood Angels (387), Deathwatch (388), Space Marines (389, 390), Chaos Knights (391), Chaos Space Marines including Legionaries and Legends Chaos Lords (392, 393), Death Guard (394), Thousand Sons (395), World Eaters (396), Aeldari (397), Drukhari Ravager (398), Orks (400) and Tyranids Carnifexes (403) datasheets. Where unverified, picks are allowed rather than blocked, so some illegal combinations can be selected; Incubi shrine tokens stay limited (398).
+
 2026-12-11 : 1.5.53.0 - T'au Empire: Cadre Fireblade Volley Fire adds 1 to the Attacks of ranged weapons in the unit it leads (issue 381). Experimental Prototype Cadre enhancements Supernova Launcher, Thermoneutronic Projector and Plasma Accelerator Rifle now apply their S, A, AP and D changes to the named weapon (issue 382). Coldstar Commander 0-point placeholder upgrade options removed (issue 402).
 
 2026-12-11 : 1.5.52.0 - T'au Empire: Coldstar extra weapon slots match the Enforcer while retaining the starting weapon and upgrades (issue 380). Broadside twin weapons are secondary additions, with legal pairs grouped and high-yield missile pods the only rail rifle replacement (issue 383). Drukhari: enhancement-granted Precision applies to melee and shooting.

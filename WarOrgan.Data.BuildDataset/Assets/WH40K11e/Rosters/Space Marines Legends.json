@@ -4353,12 +4353,12 @@
                       },
                       {
                         "Items": [
-                          "power fist"
+                          "power fist 2"
                         ]
                       },
                       {
                         "Items": [
-                          "relic weapon"
+                          "relic weapon 2"
                         ]
                       }
                     ]
@@ -4385,6 +4385,22 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Relic Shield"
+            ]
+          },
+          {
+            "Key": "power fist 2",
+            "DisplayName": "Power fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power fist"
+            ]
+          },
+          {
+            "Key": "relic weapon 2",
+            "DisplayName": "Relic Weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "relic weapon"
             ]
           }
         ]
@@ -6248,7 +6264,7 @@
                     "Options": [
                       {
                         "Items": [
-                          "dreadnought fist",
+                          "dreadnought fist 2",
                           "heavy flamer"
                         ]
                       },
@@ -6260,23 +6276,22 @@
                       },
                       {
                         "Items": [
-                          "dreadnought inferno cannon"
+                          "dreadnought inferno cannon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "heavy plasma cannon (standard)",
-                          "heavy plasma cannon (supercharge)"
+                          "heavy plasma cannon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "multi-melta"
+                          "multi-melta 2"
                         ]
                       },
                       {
                         "Items": [
-                          "twin lascannon"
+                          "twin lascannon 2"
                         ]
                       }
                     ]
@@ -6286,7 +6301,49 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "dreadnought fist 2",
+            "DisplayName": "Dreadnought Fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "dreadnought fist"
+            ]
+          },
+          {
+            "Key": "dreadnought inferno cannon 2",
+            "DisplayName": "Dreadnought Inferno Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "dreadnought inferno cannon"
+            ]
+          },
+          {
+            "Key": "heavy plasma cannon 2",
+            "DisplayName": "Heavy plasma cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "heavy plasma cannon (standard)",
+              "heavy plasma cannon (supercharge)"
+            ]
+          },
+          {
+            "Key": "multi-melta 2",
+            "DisplayName": "Multi-melta",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "multi-melta"
+            ]
+          },
+          {
+            "Key": "twin lascannon 2",
+            "DisplayName": "Twin lascannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "twin lascannon"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -6937,7 +6994,7 @@
                     "Options": [
                       {
                         "Items": [
-                          "astartes shield"
+                          "astartes shield 2"
                         ]
                       },
                       {
@@ -7068,6 +7125,14 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "astartes shield 2",
+            "DisplayName": "Astartes Shield",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Astartes Shield"
+            ]
           }
         ]
       },
@@ -8507,17 +8572,17 @@
                     "Options": [
                       {
                         "Items": [
-                          "storm shield"
+                          "storm shield 2"
                         ]
                       },
                       {
                         "Items": [
-                          "power fist"
+                          "power fist 2"
                         ]
                       },
                       {
                         "Items": [
-                          "thunder hammer"
+                          "thunder hammer 2"
                         ]
                       },
                       {
@@ -8527,18 +8592,17 @@
                       },
                       {
                         "Items": [
-                          "power weapon"
+                          "power weapon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "grav-pistol"
+                          "grav-pistol 2"
                         ]
                       },
                       {
                         "Items": [
-                          "plasma pistol (supercharge)",
-                          "plasma pistol (standard)"
+                          "plasma pistol 2"
                         ]
                       }
                     ]
@@ -8561,6 +8625,55 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "storm shield 2",
+            "DisplayName": "Storm Shield",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Storm Shield"
+            ]
+          },
+          {
+            "Key": "power fist 2",
+            "DisplayName": "Power fist",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power fist"
+            ]
+          },
+          {
+            "Key": "thunder hammer 2",
+            "DisplayName": "Thunder Hammer",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "thunder hammer"
+            ]
+          },
+          {
+            "Key": "power weapon 2",
+            "DisplayName": "Power weapon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "power weapon"
+            ]
+          },
+          {
+            "Key": "grav-pistol 2",
+            "DisplayName": "Grav-pistol",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "grav-pistol"
+            ]
+          },
+          {
+            "Key": "plasma pistol 2",
+            "DisplayName": "Plasma pistol",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plasma pistol (supercharge)",
+              "plasma pistol (standard)"
+            ]
           }
         ]
       },
@@ -24632,7 +24745,7 @@
                       },
                       {
                         "Items": [
-                          "twin autocannon"
+                          "twin autocannon 2"
                         ]
                       },
                       {
@@ -24662,7 +24775,16 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "twin autocannon 2",
+            "DisplayName": "Twin autocannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "twin autocannon"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -27679,14 +27801,14 @@
                       },
                       {
                         "Items": [
-                          "heavy bolter",
-                          "heavy bolter"
+                          "heavy bolter 2",
+                          "heavy bolter 2"
                         ]
                       },
                       {
                         "Items": [
-                          "volkite culverin",
-                          "volkite culverin"
+                          "volkite culverin 2",
+                          "volkite culverin 2"
                         ]
                       }
                     ]
@@ -27696,7 +27818,24 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "heavy bolter 2",
+            "DisplayName": "Heavy bolter",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "heavy bolter"
+            ]
+          },
+          {
+            "Key": "volkite culverin 2",
+            "DisplayName": "Volkite culverin",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "volkite culverin"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {

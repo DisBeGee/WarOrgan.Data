@@ -1698,23 +1698,22 @@
                       },
                       {
                         "Items": [
-                          "grotzooka"
+                          "grotzooka 2"
                         ]
                       },
                       {
                         "Items": [
-                          "kustom mega-blasta"
+                          "kustom mega-blasta 2"
                         ]
                       },
                       {
                         "Items": [
-                          "rokkit launcha - blasta",
-                          "rokkit launcha - busta"
+                          "rokkit launcha 2"
                         ]
                       },
                       {
                         "Items": [
-                          "skorcha"
+                          "skorcha 2"
                         ]
                       }
                     ]
@@ -1729,6 +1728,39 @@
             "Key": "totemic presence upgrade",
             "DisplayName": "Totemic Presence upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "grotzooka 2",
+            "DisplayName": "Grotzooka",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "grotzooka"
+            ]
+          },
+          {
+            "Key": "kustom mega-blasta 2",
+            "DisplayName": "Kustom Mega-blasta",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "kustom mega-blasta"
+            ]
+          },
+          {
+            "Key": "rokkit launcha 2",
+            "DisplayName": "Rokkit Launcha",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "rokkit launcha - blasta",
+              "rokkit launcha - busta"
+            ]
+          },
+          {
+            "Key": "skorcha 2",
+            "DisplayName": "Skorcha",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "skorcha"
+            ]
           }
         ]
       },

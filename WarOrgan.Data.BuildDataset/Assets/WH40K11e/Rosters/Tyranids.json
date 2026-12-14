@@ -3128,17 +3128,17 @@
                       },
                       {
                         "Items": [
-                          "deathspitters with slimer maggots"
+                          "deathspitters with slimer maggots 2"
                         ]
                       },
                       {
                         "Items": [
-                          "devourers with brainleech worms"
+                          "devourers with brainleech worms 2"
                         ]
                       },
                       {
                         "Items": [
-                          "carnifex crushing claws"
+                          "carnifex crushing claws 2"
                         ]
                       }
                     ]
@@ -3148,7 +3148,32 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "deathspitters with slimer maggots 2",
+            "DisplayName": "Deathspitters with slimer maggots",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "deathspitters with slimer maggots"
+            ]
+          },
+          {
+            "Key": "devourers with brainleech worms 2",
+            "DisplayName": "Devourers with brainleech worms",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "devourers with brainleech worms"
+            ]
+          },
+          {
+            "Key": "carnifex crushing claws 2",
+            "DisplayName": "Carnifex crushing claws",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "carnifex crushing claws"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {

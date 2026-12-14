@@ -3875,7 +3875,7 @@
                     "Options": [
                       {
                         "Items": [
-                          "disintegrator cannon"
+                          "disintegrator cannon 2"
                         ]
                       }
                     ]
@@ -3888,7 +3888,7 @@
                     "Options": [
                       {
                         "Items": [
-                          "disintegrator cannon"
+                          "disintegrator cannon 3"
                         ]
                       }
                     ]
@@ -3902,6 +3902,22 @@
           {
             "Key": "dark lance",
             "Cost": 5
+          },
+          {
+            "Key": "disintegrator cannon 2",
+            "DisplayName": "Disintegrator Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "disintegrator cannon"
+            ]
+          },
+          {
+            "Key": "disintegrator cannon 3",
+            "DisplayName": "Disintegrator Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "disintegrator cannon"
+            ]
           }
         ]
       },
