@@ -8620,6 +8620,10 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "las fusil",
+            "Cost": 5
           }
         ]
       },
@@ -11156,6 +11160,14 @@
             "GrantsAbilities": [
               "Shield Dome"
             ]
+          },
+          {
+            "Key": "bellicatus missile array - frag",
+            "Cost": 5
+          },
+          {
+            "Key": "ironhail skytalon array",
+            "Cost": 5
           }
         ]
       },
@@ -17684,7 +17696,7 @@
                 },
                 {
                   "Id": "BS",
-                  "Value": "2+"
+                  "Value": "3+"
                 },
                 {
                   "Id": "S",
@@ -21840,7 +21852,7 @@
           {
             "Key": "storm shield",
             "DisplayName": "Storm Shield",
-            "Cost": 5,
+            "Cost": 10,
             "GrantsAbilities": [
               "Storm Shield"
             ]
@@ -22187,6 +22199,10 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "chainfist - standard",
+            "Cost": 5
           }
         ]
       },
