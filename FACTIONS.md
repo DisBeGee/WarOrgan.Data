@@ -44,6 +44,8 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
+- All factions: 1.6.0 applies the December 2026 points (unit, extra-copy, enhancement and Detachment Point costs) from GW app data 1008 (issues 405-408). Left for review: 13 Space Marines unit sizes that already differed from GW, and Imperial Navy Breachers and Vigilant Squad (two GW prices). December wargear option costs, rules, stratagems and weapon profiles are pending (issues 405-409). Untested in app.
+
 - Aeldari: 1.5.55 adds the eight Harlequins datasheets, allowed in any Aeldari army through the Harlequins faction keyword (issue 364). Points are pre-December; Troupe pistol swaps allow up to four each at any size. The 11 Ynnari datasheets are pending (issue 404). Untested in app.
 
 - Wargear: 1.5.54 lets legal duplicate weapon swaps be selected through per-slot wargear keys across 14 factions (issues 384, 385, 387-398, 400, 403). Unverified loadouts are allowed rather than blocked; Incubi shrine tokens stay limited (issue 398). Untested in app.
