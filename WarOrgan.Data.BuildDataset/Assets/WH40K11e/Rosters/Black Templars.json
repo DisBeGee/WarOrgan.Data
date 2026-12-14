@@ -345,7 +345,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 75
+          "Cost": 65
         }
       ]
     },
@@ -659,7 +659,7 @@
       "Points": [
         {
           "ModelCount": 4,
-          "Cost": 120
+          "Cost": 110
         }
       ]
     },
@@ -3287,7 +3287,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 125
+          "Cost": 115
         }
       ]
     },
@@ -3734,22 +3734,22 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 70
+          "Cost": 90
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 70
+          "Cost": 90
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 70
+          "Cost": 90
         },
         {
           "UnitCount": 4,
           "ModelCount": 1,
-          "Cost": 80
+          "Cost": 100
         }
       ]
     },
@@ -4503,17 +4503,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 190
+          "Cost": 200
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 190
+          "Cost": 200
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 210
+          "Cost": 220
         }
       ]
     },
@@ -4914,17 +4914,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 265
+          "Cost": 270
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 265
+          "Cost": 270
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 285
+          "Cost": 290
         }
       ]
     },
@@ -5358,62 +5358,62 @@
         {
           "UnitCount": 1,
           "ModelCount": 4,
-          "Cost": 115
+          "Cost": 105
         },
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 140
+          "Cost": 130
         },
         {
           "UnitCount": 1,
           "ModelCount": 9,
-          "Cost": 250
+          "Cost": 235
         },
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 275
+          "Cost": 260
         },
         {
           "UnitCount": 2,
           "ModelCount": 4,
-          "Cost": 115
+          "Cost": 105
         },
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 140
+          "Cost": 130
         },
         {
           "UnitCount": 2,
           "ModelCount": 9,
-          "Cost": 250
+          "Cost": 235
         },
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 275
+          "Cost": 260
         },
         {
           "UnitCount": 3,
           "ModelCount": 4,
-          "Cost": 135
+          "Cost": 125
         },
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 160
+          "Cost": 150
         },
         {
           "UnitCount": 3,
           "ModelCount": 9,
-          "Cost": 270
+          "Cost": 255
         },
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 295
+          "Cost": 280
         }
       ]
     }
@@ -5802,7 +5802,7 @@
         {
           "Name": "Imperium's Sword",
           "Description": "ADEPTUS ASTARTES model only. This model has the following weapon:",
-          "Cost": 20,
+          "Cost": 30,
           "Features": "None",
           "AddedWeapons": [
             {
@@ -5852,7 +5852,7 @@
         {
           "Name": "Furious Assault (Upgrade)",
           "Description": "Adeptus Astartes Infantry unit only. This unit's melee attacks have [Sustained Hits 1: non-Monster/Vehicle]",
-          "Cost": 10,
+          "Cost": 15,
           "Features": "Upgrade",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
