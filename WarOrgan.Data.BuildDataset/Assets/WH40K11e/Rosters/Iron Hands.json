@@ -1632,7 +1632,7 @@
           "Phase": "Shooting or Fight",
           "When": "Your Shooting phase or the Fight phase when a friendly <k>ADEPTUS ASTARTES</k> unit is selected to attack.",
           "Target": "That <k>ADEPTUS ASTARTES</k> unit.",
-          "Effect": "Your unit’s attacks have <k>[SUSTAINED HITS 1]</k>.\n\nAdditional effect: <li>If your unit is a <k>VEHICLE</k> unit, have +1 to <b>wound rolls</b>.</li></ul>"
+          "Effect": "Your unit’s attacks have <k>[SUSTAINED HITS 1]</k>."
         },
         {
           "Name": "Spirits of Iron",

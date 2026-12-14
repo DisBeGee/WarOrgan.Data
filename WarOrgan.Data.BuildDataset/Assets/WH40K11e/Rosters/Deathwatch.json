@@ -516,7 +516,7 @@
           {
             "Key": "storm shield",
             "DisplayName": "Storm Shield",
-            "Cost": 5,
+            "Cost": 10,
             "GrantsAbilities": [
               "Storm Shield"
             ]
@@ -534,6 +534,14 @@
               "cyclone missile launcher - frag",
               "cyclone missile launcher - krak"
             ]
+          },
+          {
+            "Key": "chainfist - standard",
+            "Cost": 5
+          },
+          {
+            "Key": "plasma cannon - standard",
+            "Cost": 10
           }
         ]
       },
@@ -764,7 +772,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "9"
+                  "Value": "7"
                 },
                 {
                   "Id": "AP",
@@ -796,7 +804,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "10"
+                  "Value": "8"
                 },
                 {
                   "Id": "AP",

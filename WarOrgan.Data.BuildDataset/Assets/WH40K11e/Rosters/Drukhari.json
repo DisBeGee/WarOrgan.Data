@@ -8843,11 +8843,11 @@
           "Effect": "Your unit’s melee attacks have <k>[Lethal Hits]</k>."
         },
         {
-          "Name": "Acrobatic Display",
+          "Name": "Archdisruptor Darts",
           "Category": "Exhibition of Slaughter Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
-          "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly <k>Wych Cult</k> unit.",
+          "Phase": "Charge",
+          "When": "Your Charge phase, when a friendly WYCH CULT unit ends a charge move.",
           "Target": "That <k>Wych Cult</k> unit.",
           "Effect": "Select one enemy MONSTER or VEHICLE unit engaged with your unit and roll six D6; for each 4+, that enemy unit suffers 1 mortal wound."
         },
@@ -9107,7 +9107,7 @@
           "Effect": "That move does not prevent your unit from being <b>eligible to shoot</b> or <b>eligible to declare a charge</b>."
         },
         {
-          "Name": "Salting the Wound",
+          "Name": "Sacrificial Sloughskin",
           "Category": "Tools of Torment Stratagem",
           "CPCost": 1,
           "Phase": "Shooting or Fight",

@@ -409,7 +409,7 @@
         },
         {
           "Title": "Faithful Cenobytes",
-          "Text": "- If this unit’s Chaplain Grimaldus model is destroyed, this unit’s remaining Cenobyte Servitor models are also destroyed.\n- Each Cenobyte Servitor model in this unit takes up 0 transport capacity."
+          "Text": "- Each Cenobyte Servitor model in this unit takes up 0 transport capacity."
         }
       ],
       "LeaderInfo": {
@@ -937,7 +937,7 @@
                   "bolt pistol",
                   "bolt rifle - focused fire",
                   "bolt rifle - saturation",
-                  "close combat weapon"
+                  "knives and fists"
                 ],
                 "Options": [
                   {
@@ -1318,8 +1318,8 @@
           "DisplayName": "Melee Weapons",
           "Weapons": [
             {
-              "Id": "close combat weapon",
-              "DisplayName": "Close combat weapon",
+              "Id": "knives and fists",
+              "DisplayName": "Knives and Fists",
               "Flags": "None",
               "Stats": [
                 {
@@ -1336,7 +1336,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "AP",
@@ -3387,6 +3387,10 @@
             "GrantsAbilities": [
               "Shield Dome"
             ]
+          },
+          {
+            "Key": "bellicatus missile array - frag",
+            "Cost": 5
           }
         ]
       },
@@ -4573,6 +4577,10 @@
         "WargearDefinitions": [
           {
             "Key": "multi-melta",
+            "Cost": 10
+          },
+          {
+            "Key": "heavy laser destroyer",
             "Cost": 10
           }
         ]

@@ -332,7 +332,7 @@
         },
         {
           "ModelCount": 6,
-          "Cost": 90
+          "Cost": 190
         }
       ]
     },
@@ -1682,11 +1682,11 @@
       "Points": [
         {
           "ModelCount": 5,
-          "Cost": 75
+          "Cost": 80
         },
         {
           "ModelCount": 10,
-          "Cost": 150
+          "Cost": 160
         }
       ]
     },
@@ -2108,7 +2108,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 95
+          "Cost": 180
         },
         {
           "UnitCount": 2,
@@ -2118,7 +2118,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 95
+          "Cost": 180
         },
         {
           "UnitCount": 3,
@@ -2128,7 +2128,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 105
+          "Cost": 190
         }
       ]
     },
@@ -3380,7 +3380,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 6,
-          "Cost": 90
+          "Cost": 190
         },
         {
           "UnitCount": 2,
@@ -3390,7 +3390,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 6,
-          "Cost": 90
+          "Cost": 190
         },
         {
           "UnitCount": 3,
@@ -3400,7 +3400,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 6,
-          "Cost": 110
+          "Cost": 210
         }
       ]
     },
@@ -8620,6 +8620,10 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "las fusil",
+            "Cost": 5
           }
         ]
       },
@@ -9088,7 +9092,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 6,
-          "Cost": 100
+          "Cost": 215
         },
         {
           "UnitCount": 2,
@@ -9098,7 +9102,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 6,
-          "Cost": 100
+          "Cost": 215
         },
         {
           "UnitCount": 3,
@@ -9108,7 +9112,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 6,
-          "Cost": 130
+          "Cost": 245
         }
       ]
     },
@@ -9465,7 +9469,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 6,
-          "Cost": 100
+          "Cost": 200
         },
         {
           "UnitCount": 2,
@@ -9475,7 +9479,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 6,
-          "Cost": 100
+          "Cost": 200
         },
         {
           "UnitCount": 3,
@@ -9485,7 +9489,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 6,
-          "Cost": 120
+          "Cost": 220
         }
       ]
     },
@@ -10684,7 +10688,7 @@
         },
         {
           "ModelCount": 10,
-          "Cost": 115
+          "Cost": 230
         }
       ]
     },
@@ -11039,7 +11043,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 115
+          "Cost": 230
         },
         {
           "UnitCount": 2,
@@ -11049,7 +11053,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 115
+          "Cost": 230
         },
         {
           "UnitCount": 3,
@@ -11059,7 +11063,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 130
+          "Cost": 245
         }
       ]
     },
@@ -11156,6 +11160,14 @@
             "GrantsAbilities": [
               "Shield Dome"
             ]
+          },
+          {
+            "Key": "bellicatus missile array - frag",
+            "Cost": 5
+          },
+          {
+            "Key": "ironhail skytalon array",
+            "Cost": 5
           }
         ]
       },
@@ -11826,7 +11838,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 6,
-          "Cost": 130
+          "Cost": 260
         },
         {
           "UnitCount": 2,
@@ -11836,7 +11848,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 6,
-          "Cost": 130
+          "Cost": 260
         },
         {
           "UnitCount": 3,
@@ -11846,7 +11858,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 6,
-          "Cost": 150
+          "Cost": 280
         }
       ]
     },
@@ -12096,7 +12108,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 90
+          "Cost": 170
         },
         {
           "UnitCount": 2,
@@ -12106,7 +12118,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 90
+          "Cost": 170
         },
         {
           "UnitCount": 3,
@@ -12116,7 +12128,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 100
+          "Cost": 180
         }
       ]
     },
@@ -12625,7 +12637,7 @@
         },
         {
           "ModelCount": 10,
-          "Cost": 85
+          "Cost": 150
         }
       ]
     },
@@ -17684,7 +17696,7 @@
                 },
                 {
                   "Id": "BS",
-                  "Value": "2+"
+                  "Value": "3+"
                 },
                 {
                   "Id": "S",
@@ -17811,7 +17823,7 @@
         },
         {
           "ModelCount": 6,
-          "Cost": 80
+          "Cost": 180
         }
       ]
     },
@@ -18531,7 +18543,7 @@
         },
         {
           "ModelCount": 10,
-          "Cost": 85
+          "Cost": 165
         }
       ]
     },
@@ -20021,7 +20033,7 @@
         },
         {
           "ModelCount": 10,
-          "Cost": 65
+          "Cost": 120
         }
       ]
     },
@@ -20528,7 +20540,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 105
+          "Cost": 210
         },
         {
           "UnitCount": 2,
@@ -20538,7 +20550,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 105
+          "Cost": 210
         },
         {
           "UnitCount": 3,
@@ -20548,7 +20560,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 120
+          "Cost": 225
         }
       ]
     },
@@ -21840,7 +21852,7 @@
           {
             "Key": "storm shield",
             "DisplayName": "Storm Shield",
-            "Cost": 5,
+            "Cost": 10,
             "GrantsAbilities": [
               "Storm Shield"
             ]
@@ -22045,7 +22057,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 170
+          "Cost": 360
         },
         {
           "UnitCount": 2,
@@ -22055,7 +22067,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 170
+          "Cost": 360
         },
         {
           "UnitCount": 3,
@@ -22065,7 +22077,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 210
+          "Cost": 400
         }
       ]
     },
@@ -22187,6 +22199,10 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "chainfist - standard",
+            "Cost": 5
           }
         ]
       },
