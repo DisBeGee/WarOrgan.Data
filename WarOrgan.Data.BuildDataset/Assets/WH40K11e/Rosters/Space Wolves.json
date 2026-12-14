@@ -1888,7 +1888,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 150
+          "Cost": 170
         }
       ]
     },
@@ -2918,7 +2918,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 6,
-          "Cost": 230
+          "Cost": 240
         },
         {
           "UnitCount": 2,
@@ -2928,7 +2928,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 6,
-          "Cost": 230
+          "Cost": 240
         },
         {
           "UnitCount": 3,
@@ -2938,7 +2938,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 6,
-          "Cost": 260
+          "Cost": 270
         }
       ]
     },
@@ -3624,17 +3624,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 130
+          "Cost": 140
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 130
+          "Cost": 140
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 140
+          "Cost": 150
         }
       ]
     },
@@ -4766,7 +4766,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 365
+          "Cost": 385
         },
         {
           "UnitCount": 2,
@@ -4776,7 +4776,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 365
+          "Cost": 385
         },
         {
           "UnitCount": 3,
@@ -4786,7 +4786,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 405
+          "Cost": 425
         }
       ]
     },
@@ -6434,32 +6434,32 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 125
+          "Cost": 130
         },
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 250
+          "Cost": 275
         },
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 125
+          "Cost": 130
         },
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 250
+          "Cost": 275
         },
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 155
+          "Cost": 160
         },
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 280
+          "Cost": 305
         }
       ]
     }
@@ -6865,7 +6865,7 @@
         {
           "Name": "Wolf-Touched",
           "Description": "Adeptus Astartes model only. This unit has:\n- Wulfen.\n- +2” M.",
-          "Cost": 15,
+          "Cost": 25,
           "Features": "None",
           "StatAdjustments": [
             {
@@ -7082,7 +7082,7 @@
         {
           "Name": "Imperium's Sword",
           "Description": "ADEPTUS ASTARTES model only. This model has the following weapon:",
-          "Cost": 20,
+          "Cost": 30,
           "Features": "None",
           "AddedWeapons": [
             {
@@ -7132,7 +7132,7 @@
         {
           "Name": "Furious Assault (Upgrade)",
           "Description": "Adeptus Astartes Infantry unit only. This unit's melee attacks have [Sustained Hits 1: non-Monster/Vehicle]",
-          "Cost": 10,
+          "Cost": 15,
           "Features": "Upgrade",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
