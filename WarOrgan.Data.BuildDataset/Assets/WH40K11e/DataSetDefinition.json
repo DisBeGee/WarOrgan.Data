@@ -1139,7 +1139,10 @@
       "FactionKeyword": "Asuryani",
       "Category": "Xenos",
       "MainColor": "#1E6E6E",
-      "DarkColor": "#5EB0B0"
+      "DarkColor": "#5EB0B0",
+      "AdditionalFactionKeywords": [
+        "Harlequins"
+      ]
     },
     {
       "Name": "Drukhari",
