@@ -379,7 +379,7 @@
             {
               "Id": "onslaught gatling cannon",
               "DisplayName": "Onslaught Gatling Cannon",
-              "Keywords": "Devastating Wounds",
+              "Keywords": "Devastating Wounds: non-Monster/Vehicle",
               "Flags": "None",
               "Stats": [
                 {
@@ -400,7 +400,7 @@
                 },
                 {
                   "Id": "AP",
-                  "Value": "0"
+                  "Value": "-1"
                 },
                 {
                   "Id": "D",

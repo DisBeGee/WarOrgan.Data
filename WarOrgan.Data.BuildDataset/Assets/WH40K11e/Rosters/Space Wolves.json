@@ -1448,7 +1448,7 @@
         },
         {
           "Title": "Gift of the Iron Wolf",
-          "Text": "In your Movement phase, at the start or end of this unit's move, select up to one friendly Space Wolves Vehicle model within 3\" of this model:\n- That VEHICLE model heals D3 wounds.\n- That VEHICLE model’s attacks can ignore modifiers to hit rolls and wound rolls until the start of your next Movement phase.\n\nYou cannot select the same VEHICLE model for this ability more than once per phase."
+          "Text": "In your Movement phase, at the start or end of this unit's move, select up to one friendly Adeptus Astartes Vehicle model within 3\" of this model:\n- That VEHICLE model heals D3 wounds.\n- That VEHICLE model’s attacks can ignore modifiers to hit rolls and wound rolls until the start of your next Movement phase.\n\nYou cannot select the same VEHICLE model for this ability more than once per phase."
         },
         {
           "Title": "Judgement of the Omnissiah",
@@ -1669,7 +1669,7 @@
         },
         {
           "Title": "High King of Fenris",
-          "Text": "(Once per battle round, per unit)\nIn your Movement phase, select up to one friendly SPACE WOLVES unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is."
+          "Text": "(Once per battle round, per unit)\nIn your Movement phase, select up to one friendly ADEPTUS ASTARTES unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is."
         },
         {
           "Title": "Guile of the Wolf",
@@ -3261,7 +3261,7 @@
       "UnitAbilities": [
         {
           "Title": "Fervour of the Ancients",
-          "Text": "Friendly Space Wolves units within 6\" of this unit:\n- Have +1 to advance rolls.\n- Have +1 to charge rolls."
+          "Text": "Friendly Adeptus Astartes units within 6\" of this unit:\n- Have +1 to advance rolls.\n- Have +1 to charge rolls."
         },
         {
           "Title": "Blizzard shield",
@@ -4431,7 +4431,7 @@
           {
             "Key": "storm shield",
             "DisplayName": "Storm shield",
-            "Cost": 5,
+            "Cost": 10,
             "GrantsAbilities": [
               "Storm Shield"
             ]
@@ -5277,7 +5277,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "AP",
@@ -6864,14 +6864,14 @@
       "Enhancements": [
         {
           "Name": "Wolf-Touched",
-          "Description": "Adeptus Astartes model only. This unit has:\n- Wulfen.\n- +2” M.",
+          "Description": "Adeptus Astartes Infantry model only. This model has:\n- Wulfen.\n- +2” M.",
           "Cost": 25,
           "Features": "None",
           "StatAdjustments": [
             {
               "TargetStatId": "M",
               "Type": "Add",
-              "Scope": "Unit",
+              "Scope": "Model",
               "Value": "2"
             }
           ],
@@ -6886,7 +6886,9 @@
             }
           ],
           "RequiredUnitNames": [],
-          "RequiredKeywords": [],
+          "RequiredKeywords": [
+            "Infantry"
+          ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []

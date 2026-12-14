@@ -1117,6 +1117,10 @@
             "GrantsAbilities": [
               "Watcher in the Dark"
             ]
+          },
+          {
+            "Key": "chainfist - standard",
+            "Cost": 5
           }
         ]
       },
@@ -2653,19 +2657,15 @@
         },
         {
           "Title": "The Emperor's Shield",
-          "Text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls."
+          "Text": "- Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.\n- (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ InSv."
         },
         {
           "Title": "Dark Angels Bodyguard",
-          "Text": "While this unit is within 3\" of a friendly DARK ANGELS INFANTRY unit, this unit has Lone Operative."
+          "Text": "While this unit is within 3\" of a friendly ADEPTUS ASTARTES INFANTRY unit, this unit has Lone Operative."
         },
         {
           "Title": "Master Strategist",
           "Text": "In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase, in addition to any other combat doctrine."
-        },
-        {
-          "Title": "The Watchers",
-          "Text": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds."
         }
       ],
       "Infos": [],
@@ -4301,7 +4301,7 @@
         },
         {
           "Title": "Icon of Old Caliban",
-          "Text": "While a friendly DARK ANGELS unit is within 6\" of this unit, that unit has Stealth."
+          "Text": "While a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit has Stealth."
         }
       ],
       "Infos": [],
