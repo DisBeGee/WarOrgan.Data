@@ -1716,7 +1716,7 @@
         },
         {
           "Title": "Using Sir Hekhtur",
-          "Text": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed TRANSPORT and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex unit is not considered to be destroyed until Sir Hekhtur is also destroyed."
+          "Text": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed TRANSPORT and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed."
         }
       ],
       "Infos": [],
@@ -2176,7 +2176,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "2D6"
+                  "Value": "D6+6"
                 },
                 {
                   "Id": "BS",
@@ -2184,11 +2184,11 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "8"
+                  "Value": "10"
                 },
                 {
                   "Id": "AP",
-                  "Value": "-1"
+                  "Value": "-2"
                 },
                 {
                   "Id": "D",
@@ -2245,7 +2245,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -2276,7 +2276,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",
@@ -2796,7 +2796,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -2827,7 +2827,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",
@@ -3159,7 +3159,7 @@
         },
         {
           "Title": "Ion Aegis (Aura)",
-          "Text": "While a friendly ARMIGER model is within 6\" of this model, each time a ranged attack targets that model, it has the Benefit of Cover against that attack."
+          "Text": "Friendly ARMIGER units within 6\" of this unit have Feel No Pain 6+."
         }
       ],
       "Infos": [],
@@ -3234,7 +3234,7 @@
               "Stats": [
                 {
                   "Id": "Range",
-                  "Value": "48\""
+                  "Value": "36\""
                 },
                 {
                   "Id": "A",
@@ -3246,7 +3246,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "8"
+                  "Value": "9"
                 },
                 {
                   "Id": "AP",
@@ -3266,7 +3266,7 @@
               "Stats": [
                 {
                   "Id": "Range",
-                  "Value": "48\""
+                  "Value": "36\""
                 },
                 {
                   "Id": "A",
@@ -3278,7 +3278,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "9"
+                  "Value": "10"
                 },
                 {
                   "Id": "AP",
@@ -4178,7 +4178,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "8"
+                  "Value": "9"
                 },
                 {
                   "Id": "AP",
@@ -4210,7 +4210,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "9"
+                  "Value": "10"
                 },
                 {
                   "Id": "AP",
@@ -5117,7 +5117,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -5148,7 +5148,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",
@@ -5179,7 +5179,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -5210,7 +5210,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "8"
+                  "Value": "10"
                 },
                 {
                   "Id": "WS",
@@ -6082,7 +6082,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -6113,7 +6113,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",
@@ -6144,7 +6144,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -6175,7 +6175,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "8"
+                  "Value": "10"
                 },
                 {
                   "Id": "WS",
@@ -6654,7 +6654,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -6685,7 +6685,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",
@@ -6716,7 +6716,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -6747,7 +6747,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "8"
+                  "Value": "10"
                 },
                 {
                   "Id": "WS",
@@ -6859,7 +6859,7 @@
         },
         {
           "Title": "Ion Aegis (Aura)",
-          "Text": "While a friendly ARMIGER model is within 6\" of this model, each time a ranged attack targets that model, it has the Benefit of Cover against that attack."
+          "Text": "Friendly ARMIGER units within 6\" of this unit have Feel No Pain 6+."
         }
       ],
       "Infos": [],
@@ -6938,7 +6938,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "3D6"
+                  "Value": "D6+6"
                 },
                 {
                   "Id": "BS",
@@ -6946,11 +6946,11 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "8"
+                  "Value": "10"
                 },
                 {
                   "Id": "AP",
-                  "Value": "-1"
+                  "Value": "-2"
                 },
                 {
                   "Id": "D",
@@ -7545,7 +7545,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -7576,7 +7576,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",
@@ -7607,7 +7607,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -7638,7 +7638,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "8"
+                  "Value": "10"
                 },
                 {
                   "Id": "WS",
@@ -7979,7 +7979,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -8010,7 +8010,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",
@@ -8346,7 +8346,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -8377,7 +8377,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",

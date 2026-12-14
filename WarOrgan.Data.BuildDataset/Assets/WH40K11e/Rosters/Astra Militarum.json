@@ -5127,7 +5127,7 @@
       "Infos": [
         {
           "Title": "Unit composition",
-          "Text": "1 Shock Trooper Sergeant and 9 Shock Troopers, or 2 Shock Trooper Sergeants and 18 Shock Troopers.\n\nFor every 10 models, up to 2 Shock Troopers can replace their lasgun with a flamer, grenade launcher, meltagun or plasma gun. You cannot select the same weapon more than once per unit unless it contains 20 models, in which case you cannot select the same weapon more than twice.\n\nThis unit can have up to two Leader units attached to it, provided no more than one of those units is a COMMAND SQUAD unit. If it does, and this Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths."
+          "Text": "1 Shock Trooper Sergeant and 9 Shock Troopers, or 2 Shock Trooper Sergeants and 18 Shock Troopers.\n\nFor every 10 models, up to 2 Shock Troopers can replace their lasgun with a flamer, grenade launcher, meltagun or plasma gun. You cannot select the same weapon more than once per unit unless it contains 20 models, in which case you cannot select the same weapon more than twice.\n\nThis unit can have up to two Leader units attached to it, provided no more than one of those units is a COMMAND SQUAD unit."
         }
       ],
       "Keywords": [
@@ -6982,7 +6982,7 @@
       "Infos": [
         {
           "Title": "Unit composition",
-          "Text": "This unit can have up to two Leader units attached to it, provided no more than one of those units is a COMMAND SQUAD unit. If it does, and this Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths."
+          "Text": "This unit can have up to two Leader units attached to it, provided no more than one of those units is a COMMAND SQUAD unit."
         }
       ],
       "Keywords": [
@@ -8138,7 +8138,7 @@
       "Infos": [
         {
           "Title": "Unit composition",
-          "Text": "This unit can have up to two Leader units attached to it, provided no more than one of those units is a COMMAND SQUAD unit. If it does, and this Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths."
+          "Text": "This unit can have up to two Leader units attached to it, provided no more than one of those units is a COMMAND SQUAD unit."
         }
       ],
       "Keywords": [
@@ -23868,7 +23868,7 @@
         },
         {
           "Title": "Mechanised Spearhead",
-          "Text": "In your Movement phase, each time a friendly ASTRA MILITARUM REGIMENT unit disembarks from a TRANSPORT that is within 6\" of this model, after that unit has been set up, this model can issue 1 Order to that REGIMENT unit, regardless of how many Orders this model has already issued this turn."
+          "Text": "In your Movement phase, each time a friendly ASTRA MILITARUM REGIMENT unit disembarks from a TRANSPORT that is within 12\" of this model, after that unit has been set up, this model can issue 1 Order to that REGIMENT unit, regardless of how many Orders this model has already issued this turn."
         },
         {
           "Title": "Aquiline Prow",
@@ -28959,7 +28959,7 @@
       "Infos": [
         {
           "Title": "Unit composition",
-          "Text": "This unit can have up to two Leader units attached to it, provided no more than one of those units is a COMMAND SQUAD unit. If it does, and this Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths."
+          "Text": "This unit can have up to two Leader units attached to it, provided no more than one of those units is a COMMAND SQUAD unit."
         }
       ],
       "Keywords": [
@@ -30214,7 +30214,7 @@
         },
         {
           "Name": "Drill Commander",
-          "Description": "OFFICER model only. While the bearer is leading a unit, each time a model in that unit makes a ranged attack, if that unit Remained Stationary this turn, a Critical Hit is scored on a successful unmodified Hit roll of 5+.",
+          "Description": "OFFICER model only. Add 1 to the number of Orders this OFFICER can issue and this OFFICER can issue Orders to:\n- REGIMENT units.\n- SQUADRON units.\n- TITANIC units.",
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
