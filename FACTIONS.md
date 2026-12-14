@@ -35,7 +35,7 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 | Emperor's Children | 18/18 (100%) | 0/0 (n/a) | ❌ | ✅ | ✅ | ✅ | ✅ | 7/8 (88%) |
 | Thousand Sons | 29/29 (100%) | 2/2 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/8 (38%) |
 | World Eaters | 25/25 (100%) | 2/2 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/9 (33%) |
-| Aeldari | 57/57 (100%) | 21/21 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/12 (58%) |
+| Aeldari | 65/76 (86%) | 21/21 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/12 (58%) |
 | Drukhari | 23/23 (100%) | 7/7 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/9 (33%) |
 | Leagues of Votann | 22/22 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 (100%) |
 | Necrons | 52/52 (100%) | 12/12 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 (89%) |
@@ -43,6 +43,8 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 | T'au Empire | 43/43 (100%) | 20/20 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 9/11 (82%) |
 
 ## Status notes
+
+- Aeldari: 1.5.55 adds the eight Harlequins datasheets, allowed in any Aeldari army through the Harlequins faction keyword (issue 364). Points are pre-December; Troupe pistol swaps allow up to four each at any size. The 11 Ynnari datasheets are pending (issue 404). Untested in app.
 
 - Wargear: 1.5.54 lets legal duplicate weapon swaps be selected through per-slot wargear keys across 14 factions (issues 384, 385, 387-398, 400, 403). Unverified loadouts are allowed rather than blocked; Incubi shrine tokens stay limited (issue 398). Untested in app.
 

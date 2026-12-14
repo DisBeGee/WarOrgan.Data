@@ -2,8 +2,9 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.54.0
+## Coverage in 1.5.55.0
 
+- 1.5.55 Aeldari: the eight Harlequins datasheets from Codex: Aeldari (Troupe, Troupe Master, Shadowseer, Death Jester, Solitaire, Skyweavers, Starweaver and Voidweaver) are added and can be taken in any Aeldari army, with Troupe Master and Shadowseer leading Troupes (issue 364). Pre-December points; Troupe neuro disruptor and fusion pistol swaps allow up to four each at any unit size. The 11 Ynnari datasheets follow in issue 404.
 - 1.5.54 Duplicate wargear picks: legal duplicate weapon swaps can now be selected through per-slot wargear keys on Agents of the Imperium (issue 384), Astra Militarum (385), Blood Angels (387), Deathwatch (388), Space Marines (389, 390), Chaos Knights (391), Chaos Space Marines including Legionaries and Legends Chaos Lords (392, 393), Death Guard (394), Thousand Sons (395), World Eaters (396), Aeldari (397), Drukhari Ravager (398), Orks (400) and Tyranids Carnifexes (403) datasheets. Where unverified, picks are allowed rather than blocked, so some illegal combinations can be selected; Incubi shrine tokens stay limited (398).
 - 1.5.53 T'au Empire: Cadre Fireblade Volley Fire adds 1 to the Attacks of ranged weapons in the unit it leads (issue 381). Experimental Prototype Cadre enhancements Supernova Launcher, Thermoneutronic Projector and Plasma Accelerator Rifle now apply their S, A, AP and D changes to the named weapon (issue 382). Coldstar Commander 0-point placeholder upgrade options removed (issue 402).
 
