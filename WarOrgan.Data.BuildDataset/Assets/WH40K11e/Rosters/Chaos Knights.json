@@ -749,7 +749,7 @@
             {
               "Id": "acheron flame cannon",
               "DisplayName": "Acheron flame cannon",
-              "Keywords": "Ignores Cover, Torrent",
+              "Keywords": "Torrent",
               "Flags": "None",
               "Stats": [
                 {
@@ -758,7 +758,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "2D6"
+                  "Value": "D6+6"
                 },
                 {
                   "Id": "BS",
@@ -766,11 +766,11 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "8"
+                  "Value": "10"
                 },
                 {
                   "Id": "AP",
-                  "Value": "-1"
+                  "Value": "-2"
                 },
                 {
                   "Id": "D",
@@ -827,7 +827,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -858,7 +858,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",
@@ -1340,7 +1340,7 @@
             {
               "Id": "castigator bolt cannon",
               "DisplayName": "Castigator bolt cannon",
-              "Keywords": "Twin-linked",
+              "Keywords": "Ignores Cover, Twin-linked",
               "Flags": "None",
               "Stats": [
                 {
@@ -1386,7 +1386,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -1417,7 +1417,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",
@@ -1988,7 +1988,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -2019,7 +2019,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",
@@ -2361,7 +2361,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -2392,7 +2392,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",
@@ -2758,7 +2758,7 @@
         },
         {
           "Title": "Obsessive Ruthlessness",
-          "Text": "This unit’s ranged attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit’s:\n- BS.\n- Hit rolls and wound rolls."
+          "Text": "This unit’s ranged attacks that target a MONSTER/VEHICLE unit can ignore modifiers to this unit’s:\n- BS and WS.\n- Hit rolls and wound rolls."
         },
         {
           "Title": "Damaged: 1-9 wounds remaining",
@@ -2915,7 +2915,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -2946,7 +2946,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",
@@ -2977,7 +2977,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -3008,7 +3008,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "8"
+                  "Value": "10"
                 },
                 {
                   "Id": "WS",
@@ -3615,7 +3615,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -3646,7 +3646,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "12"
+                  "Value": "15"
                 },
                 {
                   "Id": "WS",
@@ -3708,7 +3708,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -3739,7 +3739,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "8"
+                  "Value": "10"
                 },
                 {
                   "Id": "WS",
@@ -4200,7 +4200,7 @@
             {
               "Id": "darkflame lance",
               "DisplayName": "Darkflame lance",
-              "Keywords": "Ignores Cover, Torrent",
+              "Keywords": "Torrent",
               "Flags": "None",
               "Stats": [
                 {
@@ -4221,7 +4221,7 @@
                 },
                 {
                   "Id": "AP",
-                  "Value": "-1"
+                  "Value": "-2"
                 },
                 {
                   "Id": "D",
@@ -4237,7 +4237,7 @@
               "Stats": [
                 {
                   "Id": "Range",
-                  "Value": "36\""
+                  "Value": "18\""
                 },
                 {
                   "Id": "A",
@@ -4249,7 +4249,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "8"
+                  "Value": "10"
                 },
                 {
                   "Id": "AP",
@@ -4279,7 +4279,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "WS",
@@ -4318,7 +4318,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "9"
+                  "Value": "10"
                 },
                 {
                   "Id": "AP",
@@ -4541,7 +4541,7 @@
             {
               "Id": "darkflame cannon",
               "DisplayName": "Darkflame cannon",
-              "Keywords": "Ignores Cover, Torrent",
+              "Keywords": "Torrent",
               "Flags": "None",
               "Stats": [
                 {
@@ -4550,7 +4550,7 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "3D6"
+                  "Value": "D6+6"
                 },
                 {
                   "Id": "BS",
@@ -4558,11 +4558,11 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "8"
+                  "Value": "10"
                 },
                 {
                   "Id": "AP",
-                  "Value": "-1"
+                  "Value": "-2"
                 },
                 {
                   "Id": "D",
@@ -4590,7 +4590,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "8"
+                  "Value": "9"
                 },
                 {
                   "Id": "AP",
@@ -4622,7 +4622,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "9"
+                  "Value": "10"
                 },
                 {
                   "Id": "AP",
@@ -6939,7 +6939,7 @@
       "Enhancements": [
         {
           "Name": "Malevolent Heraldry",
-          "Description": "Each time you roll dice to randomly select which Dread abilities are active for your army, if the bearer is on the battlefield, you can re-roll one or both results rolled.",
+          "Description": "While an enemy unit is within 9\" of this unit, that enemy unit has -1 Ld.",
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -7077,7 +7077,7 @@
           "Category": "Lords of Dread Stratagem",
           "CPCost": 1,
           "Phase": "Command",
-          "When": "Start of your Command phase.",
+          "When": "End of your Movement phase.",
           "Target": "One CHAOS KNIGHTS CHARACTER unit from your army that is within range of one or more objective markers you control.",
           "Effect": "Select one of those objective markers. That objective marker remains under your control, with a Level of Control of 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
         },
@@ -7487,7 +7487,7 @@
           "Phase": "Shooting or Fight",
           "When": "Start of your Shooting phase or the start of the Fight phase.",
           "Target": "One TITANIC CHAOS KNIGHTS unit from your army, and up to two friendly WAR DOG units, that have not been selected to shoot or fight this phase.",
-          "Effect": "Select one enemy unit that is an eligible target for each of those CHAOS KNIGHTS units. Until the end of the phase, each time one of those CHAOS KNIGHTS units is selected to shoot or fight, if that enemy unit is an eligible target, you can only select that enemy unit as the target for all of those attacks and those attacks have the [SUSTAINED HITS 1] ability."
+          "Effect": "Select one enemy unit that is an eligible target for each of those CHAOS KNIGHTS units. Until the end of the phase, each time one of those CHAOS KNIGHTS units is selected to shoot or fight, attacks that target that enemy unit have [SUSTAINED HITS 1]."
         },
         {
           "Name": "Beasthide Manifestation",
@@ -7504,8 +7504,8 @@
           "CPCost": 1,
           "Phase": "Movement",
           "When": "Start of your Movement phase.",
-          "Target": "One TITANIC CHAOS KNIGHTS unit from your army and up to three friendly WAR DOG units within 6\" of that TITANIC CHAOS KNIGHTS unit.",
-          "Effect": "Until the end of the phase, each time one of those WAR DOG units makes a Normal, Advance or Fall Back move, its models can move through models and terrain features. When doing so, they can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
+          "Target": "One TITANIC CHAOS KNIGHTS unit from your army and up to three friendly WAR DOG units within 9\" of that TITANIC CHAOS KNIGHTS unit.",
+          "Effect": "Your WAR DOG units have MOBILE."
         },
         {
           "Name": "Contemptuous Volleys",
@@ -7566,7 +7566,7 @@
         },
         {
           "Name": "Aspect of the Beast",
-          "Description": "At the start of your Command phase, select one Dread ability to be active for the bearer until the start of your next Command phase, in addition to the Dread abilities active for your army.",
+          "Description": "The bearer has the following ability:\n\nAspect of the Beast (Aura): While a friendly WAR DOG unit is within 9\" of this unit, that unit’s attacks can re-roll wound rolls of 1.",
           "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],

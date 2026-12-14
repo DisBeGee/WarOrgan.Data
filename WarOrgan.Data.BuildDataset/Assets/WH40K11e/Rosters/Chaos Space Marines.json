@@ -1132,11 +1132,11 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "AP",
-                  "Value": "0"
+                  "Value": "-1"
                 },
                 {
                   "Id": "D",
@@ -9489,7 +9489,7 @@
           },
           {
             "Key": "hades lascannon",
-            "Cost": 15
+            "Cost": 10
           },
           {
             "Key": "heavy reaper autocannon",
@@ -9498,7 +9498,7 @@
           {
             "Key": "additional hades lascannon 2",
             "DisplayName": "Hades Lascannon",
-            "Cost": 15,
+            "Cost": 10,
             "GrantsWeapons": [
               "hades lascannon"
             ]
@@ -19824,7 +19824,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "AP",
@@ -27769,7 +27769,7 @@
           "Category": "Deceptors Stratagem",
           "CPCost": 1,
           "Phase": "Movement",
-          "When": "Start of the Reinforcements step of your opponent’s Movement phase.",
+          "When": "Start of your opponent’s Movement phase.",
           "Target": "One HERETIC ASTARTES unit from your army.",
           "Effect": "Until the end of the phase, enemy units that are set up on the battlefield from Reserves cannot be set up within 12\" horizontally of your unit."
         }
@@ -27819,7 +27819,7 @@
         },
         {
           "Name": "Soul Link",
-          "Description": "At the start of your Command phase, you can select one other HERETIC ASTARTES INFANTRY CHARACTER model from your army (excluding EPIC HEROES). Until the start of your next Command phase, the bearer gains the PSYKER keyword, and replace the bearer's datasheet abilities with the datasheet abilities of the CHARACTER you selected.",
+          "Description": "(Once per battle, per army) At the start of the first battle round, you can use this ability. If you do, select one other friendly HERETIC ASTARTES CHARACTER model: that model is soul-linked until the end of the battle. When this model is destroyed, if a friendly soul-linked model is on the battlefield, at the end of the phase, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged, with 3 wounds remaining, and that friendly model is no longer soul-linked.",
           "Cost": 5,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -28132,7 +28132,7 @@
           "Phase": "Charge",
           "When": "Start of your opponent’s Charge phase.",
           "Target": "One HERETIC ASTARTES unit from your army.",
-          "Effect": "Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, subtract 2 from the Charge roll (this is not cumulative with any other negative modifiers to that Charge roll)."
+          "Effect": "Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, subtract 1 from the Charge roll (this is not cumulative with any other negative modifiers to that Charge roll)."
         }
       ],
       "Enhancements": [

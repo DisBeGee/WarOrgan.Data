@@ -1819,7 +1819,7 @@
         "WargearDefinitions": [
           {
             "Key": "hades lascannon",
-            "Cost": 15
+            "Cost": 10
           },
           {
             "Key": "heavy reaper autocannon",
@@ -1828,7 +1828,7 @@
           {
             "Key": "additional hades lascannon 2",
             "DisplayName": "Hades Lascannon",
-            "Cost": 15,
+            "Cost": 10,
             "GrantsWeapons": [
               "hades lascannon"
             ]

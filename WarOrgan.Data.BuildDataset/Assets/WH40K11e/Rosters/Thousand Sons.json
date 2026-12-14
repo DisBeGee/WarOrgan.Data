@@ -2305,7 +2305,7 @@
         },
         {
           "Title": "Glamour of Tzeentch (Aura, Psychic)",
-          "Text": "While a friendly THOUSAND SONS INFANTRY unit is within 6\" of this model, models in that unit have the Stealth ability."
+          "Text": "While a friendly THOUSAND SONS INFANTRY unit is within 6\" of this unit, that unit is shrouded:\n- When an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that enemy unit has shot."
         },
         {
           "Title": "Mortal Sorcery (Aura)",
@@ -2921,7 +2921,7 @@
         "WargearDefinitions": [
           {
             "Key": "hades lascannon",
-            "Cost": 15
+            "Cost": 10
           },
           {
             "Key": "heavy reaper autocannon",
@@ -2944,7 +2944,7 @@
         },
         {
           "Title": "Destroyer of Futures (Once per phase, per unit)",
-          "Text": "You can target this unit with the Counteroffensive stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is ‑1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase.'"
+          "Text": "When you use the Fire Overwatch/Counteroffensive stratagem, if you target this unit with that stratagem, that use is ‑1 CP."
         },
         {
           "Title": "Damaged: 1-6 wounds remaining",
@@ -9346,7 +9346,7 @@
         },
         {
           "Name": "Umbralefic Crystal",
-          "Description": "(Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do:\n- Place this unit in strategic reserves.\n- This unit has Deep Strike until the start of your next Shooting phase.\n- This unit must make an ingress move in your next Movement phase (including in your first turn).",
+          "Description": "(Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do:\n- If this unit is on the battlefield, place this unit in strategic reserves.\n- This unit has Deep Strike until the start of your next Shooting phase.\n- This unit must make an ingress move in your next Movement phase (including in your first turn).",
           "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],
