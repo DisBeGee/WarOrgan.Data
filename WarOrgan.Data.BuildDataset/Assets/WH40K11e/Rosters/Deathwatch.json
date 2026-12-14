@@ -1047,7 +1047,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 380
+          "Cost": 400
         },
         {
           "UnitCount": 2,
@@ -1057,7 +1057,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 380
+          "Cost": 400
         },
         {
           "UnitCount": 3,
@@ -1067,7 +1067,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 420
+          "Cost": 440
         }
       ]
     },
@@ -6510,7 +6510,7 @@
         {
           "Name": "Imperium's Sword",
           "Description": "ADEPTUS ASTARTES model only. This model has the following weapon:",
-          "Cost": 20,
+          "Cost": 30,
           "Features": "None",
           "AddedWeapons": [
             {
@@ -6560,7 +6560,7 @@
         {
           "Name": "Furious Assault (Upgrade)",
           "Description": "Adeptus Astartes Infantry unit only. This unit's melee attacks have [Sustained Hits 1: non-Monster/Vehicle]",
-          "Cost": 10,
+          "Cost": 15,
           "Features": "Upgrade",
           "RequiredUnitNames": [],
           "RequiredKeywords": [

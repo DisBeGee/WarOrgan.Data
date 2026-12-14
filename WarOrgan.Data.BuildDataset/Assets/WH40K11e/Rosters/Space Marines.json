@@ -328,7 +328,7 @@
       "Points": [
         {
           "ModelCount": 3,
-          "Cost": 90
+          "Cost": 95
         },
         {
           "ModelCount": 6,
@@ -839,7 +839,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 75
+          "Cost": 95
         }
       ]
     },
@@ -2103,7 +2103,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 95
+          "Cost": 90
         },
         {
           "UnitCount": 1,
@@ -2113,7 +2113,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 95
+          "Cost": 90
         },
         {
           "UnitCount": 2,
@@ -2123,7 +2123,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 105
+          "Cost": 100
         },
         {
           "UnitCount": 3,
@@ -3375,7 +3375,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 3,
-          "Cost": 90
+          "Cost": 95
         },
         {
           "UnitCount": 1,
@@ -3385,7 +3385,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 3,
-          "Cost": 90
+          "Cost": 95
         },
         {
           "UnitCount": 2,
@@ -3395,7 +3395,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 3,
-          "Cost": 110
+          "Cost": 115
         },
         {
           "UnitCount": 3,
@@ -6581,7 +6581,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 75
+          "Cost": 85
         }
       ]
     },
@@ -7132,17 +7132,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 4,
-          "Cost": 125
+          "Cost": 135
         },
         {
           "UnitCount": 2,
           "ModelCount": 4,
-          "Cost": 125
+          "Cost": 155
         },
         {
           "UnitCount": 3,
           "ModelCount": 4,
-          "Cost": 145
+          "Cost": 155
         }
       ]
     },
@@ -9460,7 +9460,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 3,
-          "Cost": 100
+          "Cost": 110
         },
         {
           "UnitCount": 1,
@@ -9470,7 +9470,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 3,
-          "Cost": 100
+          "Cost": 110
         },
         {
           "UnitCount": 2,
@@ -9480,7 +9480,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 3,
-          "Cost": 120
+          "Cost": 130
         },
         {
           "UnitCount": 3,
@@ -11502,22 +11502,22 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 70
+          "Cost": 90
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 70
+          "Cost": 90
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 70
+          "Cost": 90
         },
         {
           "UnitCount": 4,
           "ModelCount": 1,
-          "Cost": 80
+          "Cost": 100
         }
       ]
     },
@@ -12091,7 +12091,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 90
+          "Cost": 95
         },
         {
           "UnitCount": 1,
@@ -12101,7 +12101,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 90
+          "Cost": 95
         },
         {
           "UnitCount": 2,
@@ -12111,7 +12111,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 100
+          "Cost": 105
         },
         {
           "UnitCount": 3,
@@ -13275,11 +13275,11 @@
       "Points": [
         {
           "ModelCount": 5,
-          "Cost": 85
+          "Cost": 80
         },
         {
           "ModelCount": 10,
-          "Cost": 170
+          "Cost": 150
         }
       ]
     },
@@ -13905,17 +13905,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 135
+          "Cost": 145
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 135
+          "Cost": 145
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 150
+          "Cost": 160
         }
       ]
     },
@@ -14809,12 +14809,12 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 230
+          "Cost": 220
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 250
+          "Cost": 240
         }
       ]
     },
@@ -15157,12 +15157,12 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 245
+          "Cost": 260
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 265
+          "Cost": 280
         }
       ]
     },
@@ -15443,7 +15443,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 105
+          "Cost": 115
         }
       ]
     },
@@ -15974,7 +15974,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 75
+          "Cost": 85
         }
       ]
     },
@@ -17807,7 +17807,7 @@
       "Points": [
         {
           "ModelCount": 3,
-          "Cost": 80
+          "Cost": 90
         },
         {
           "ModelCount": 6,
@@ -18265,17 +18265,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 170
+          "Cost": 180
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 170
+          "Cost": 180
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 190
+          "Cost": 200
         }
       ]
     },
@@ -18895,17 +18895,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 190
+          "Cost": 200
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 190
+          "Cost": 200
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 210
+          "Cost": 220
         }
       ]
     },
@@ -19259,17 +19259,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 260
+          "Cost": 270
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 260
+          "Cost": 270
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 280
+          "Cost": 290
         }
       ]
     },
@@ -19488,22 +19488,22 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 70
+          "Cost": 75
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 70
+          "Cost": 75
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 70
+          "Cost": 75
         },
         {
           "UnitCount": 4,
           "ModelCount": 1,
-          "Cost": 80
+          "Cost": 85
         }
       ]
     },
@@ -21042,7 +21042,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 150
+          "Cost": 155
         }
       ]
     },
@@ -21282,17 +21282,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 140
+          "Cost": 155
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 140
+          "Cost": 155
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 150
+          "Cost": 170
         }
       ]
     },
@@ -22566,7 +22566,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 380
+          "Cost": 400
         },
         {
           "UnitCount": 2,
@@ -22576,7 +22576,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 380
+          "Cost": 400
         },
         {
           "UnitCount": 3,
@@ -22586,7 +22586,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 420
+          "Cost": 440
         }
       ]
     },
@@ -23391,32 +23391,32 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 110
+          "Cost": 100
         },
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 220
+          "Cost": 210
         },
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 110
+          "Cost": 100
         },
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 220
+          "Cost": 210
         },
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 130
+          "Cost": 120
         },
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 240
+          "Cost": 230
         }
       ]
     }
@@ -23736,7 +23736,7 @@
         {
           "Name": "Imperium's Sword",
           "Description": "ADEPTUS ASTARTES model only. This model has the following weapon:",
-          "Cost": 20,
+          "Cost": 30,
           "Features": "None",
           "AddedWeapons": [
             {
@@ -23786,7 +23786,7 @@
         {
           "Name": "Furious Assault (Upgrade)",
           "Description": "Adeptus Astartes Infantry unit only. This unit's melee attacks have [Sustained Hits 1: non-Monster/Vehicle]",
-          "Cost": 10,
+          "Cost": 15,
           "Features": "Upgrade",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
