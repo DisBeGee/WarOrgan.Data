@@ -1149,7 +1149,58 @@
       "FactionKeyword": "Drukhari",
       "Category": "Xenos",
       "MainColor": "#2A4A3A",
-      "DarkColor": "#6E9A84"
+      "DarkColor": "#6E9A84",
+      "Allies": [
+        {
+          "FactionKeyword": "Asuryani",
+          "ArmyPercentageRestriction": 0.5,
+          "AllowedDetachments": [
+            "Reaper's Wager"
+          ],
+          "UnitIncludeRules": [
+            {
+              "AllKeywordFilter": [
+                "Harlequins"
+              ],
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Asuryani",
+          "ArmyPercentageRestriction": 0.25,
+          "AllowedDetachments": [
+            "Realspace Raiders",
+            "Skysplinter Assault",
+            "Covenite Coterie",
+            "Kabalite Cartel",
+            "Spectacle of Spite",
+            "Exhibition of Slaughter",
+            "Kabalite Agonysts",
+            "Tools of Torment"
+          ],
+          "UnitIncludeRules": [
+            {
+              "AllKeywordFilter": [
+                "Harlequins"
+              ],
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            },
+            {
+              "AllKeywordFilter": [
+                "Anhrathe"
+              ],
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Leagues of Votann",
