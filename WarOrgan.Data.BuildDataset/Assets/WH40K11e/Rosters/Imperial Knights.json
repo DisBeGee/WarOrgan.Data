@@ -3463,12 +3463,12 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 425
+          "Cost": 435
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 450
+          "Cost": 460
         }
       ]
     },
@@ -7131,17 +7131,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 390
+          "Cost": 400
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 390
+          "Cost": 400
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 405
+          "Cost": 415
         }
       ]
     },
@@ -8731,7 +8731,7 @@
     },
     {
       "Name": "Questoris Companions",
-      "Cost": 3,
+      "Cost": 2,
       "Rule": {
         "Title": "Heroes of Legend",
         "Text": "At the start of your turn, if your current Oath is fulfilled, determine an additional Oath as described in Army Rules, with the exception that you cannot select a Deed or Quality you have already selected (if you are randomly selecting the Deed and/or Quality and roll any result that you have already selected, select a Deed or Quality you have not already selected instead). If you cannot determine an additional Oath because you have already selected each Deed and each Quality, do not determine an additional Oath.\n\nThe Qualities from Oaths you have fulfilled continue to apply to all models in your army with the Code Chivalric ability. When the Deed for an additional Oath is completed, you instead gain 1CP, regardless of how you selected the Deed or Quality.\n\n**Valour’s Reward**\n\nThe Enhancements in this detachment can become expended. You cannot use such Enhancements while they are expended. Each time you fulfil your Oath, each expended Enhancement is no longer expended."

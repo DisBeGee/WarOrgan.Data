@@ -495,17 +495,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 3,
-          "Cost": 285
+          "Cost": 270
         },
         {
           "UnitCount": 2,
           "ModelCount": 3,
-          "Cost": 285
+          "Cost": 270
         },
         {
           "UnitCount": 3,
           "ModelCount": 3,
-          "Cost": 315
+          "Cost": 300
         }
       ]
     },
@@ -732,17 +732,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 3,
-          "Cost": 275
+          "Cost": 260
         },
         {
           "UnitCount": 2,
           "ModelCount": 3,
-          "Cost": 275
+          "Cost": 260
         },
         {
           "UnitCount": 3,
           "ModelCount": 3,
-          "Cost": 305
+          "Cost": 290
         }
       ]
     },
@@ -1181,17 +1181,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 175
+          "Cost": 165
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 175
+          "Cost": 165
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 195
+          "Cost": 185
         }
       ]
     },
@@ -2234,17 +2234,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 220
+          "Cost": 230
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 220
+          "Cost": 230
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 250
+          "Cost": 260
         }
       ]
     },
@@ -2520,17 +2520,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 225
+          "Cost": 210
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 225
+          "Cost": 210
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 245
+          "Cost": 230
         }
       ]
     },
@@ -2713,22 +2713,22 @@
         {
           "UnitCount": 1,
           "ModelCount": 3,
-          "Cost": 240
+          "Cost": 230
         },
         {
           "UnitCount": 2,
           "ModelCount": 3,
-          "Cost": 240
+          "Cost": 230
         },
         {
           "UnitCount": 3,
           "ModelCount": 3,
-          "Cost": 240
+          "Cost": 230
         },
         {
           "UnitCount": 4,
           "ModelCount": 3,
-          "Cost": 270
+          "Cost": 260
         }
       ]
     },
@@ -2988,22 +2988,22 @@
         {
           "UnitCount": 1,
           "ModelCount": 2,
-          "Cost": 200
+          "Cost": 190
         },
         {
           "UnitCount": 1,
           "ModelCount": 3,
-          "Cost": 295
+          "Cost": 285
         },
         {
           "UnitCount": 2,
           "ModelCount": 2,
-          "Cost": 230
+          "Cost": 190
         },
         {
           "UnitCount": 2,
           "ModelCount": 3,
-          "Cost": 325
+          "Cost": 285
         }
       ]
     },
@@ -3303,12 +3303,12 @@
         {
           "UnitCount": 1,
           "ModelCount": 2,
-          "Cost": 260
+          "Cost": 250
         },
         {
           "UnitCount": 2,
           "ModelCount": 2,
-          "Cost": 280
+          "Cost": 250
         }
       ]
     },
@@ -3800,7 +3800,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 135
+          "Cost": 125
         }
       ]
     },
@@ -3997,22 +3997,22 @@
         {
           "UnitCount": 1,
           "ModelCount": 3,
-          "Cost": 240
+          "Cost": 230
         },
         {
           "UnitCount": 2,
           "ModelCount": 3,
-          "Cost": 240
+          "Cost": 230
         },
         {
           "UnitCount": 3,
           "ModelCount": 3,
-          "Cost": 240
+          "Cost": 230
         },
         {
           "UnitCount": 4,
           "ModelCount": 3,
-          "Cost": 270
+          "Cost": 260
         }
       ]
     },
@@ -4721,12 +4721,12 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 185
+          "Cost": 175
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 205
+          "Cost": 195
         }
       ]
     },
@@ -5344,12 +5344,12 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 280
+          "Cost": 290
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 310
+          "Cost": 290
         }
       ]
     },
@@ -5549,7 +5549,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 265
+          "Cost": 280
         }
       ]
     },
@@ -5740,17 +5740,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 3,
-          "Cost": 255
+          "Cost": 230
         },
         {
           "UnitCount": 2,
           "ModelCount": 3,
-          "Cost": 255
+          "Cost": 230
         },
         {
           "UnitCount": 3,
           "ModelCount": 3,
-          "Cost": 280
+          "Cost": 255
         }
       ]
     },
@@ -6186,12 +6186,12 @@
         {
           "UnitCount": 2,
           "ModelCount": 2,
-          "Cost": 240
+          "Cost": 220
         },
         {
           "UnitCount": 2,
           "ModelCount": 3,
-          "Cost": 350
+          "Cost": 330
         }
       ]
     },
@@ -7368,7 +7368,7 @@
         {
           "Name": "Superior Creation",
           "Description": "(Once per battle, per army)\nAt the end of a phase in which this model is destroyed, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged with 3 wounds remaining.",
-          "Cost": 30,
+          "Cost": 35,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [

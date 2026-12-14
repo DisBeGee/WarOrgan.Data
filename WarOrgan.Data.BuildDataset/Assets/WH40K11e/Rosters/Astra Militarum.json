@@ -5577,11 +5577,11 @@
       "Points": [
         {
           "ModelCount": 10,
-          "Cost": 70
+          "Cost": 65
         },
         {
           "ModelCount": 20,
-          "Cost": 145
+          "Cost": 130
         }
       ],
       "AttachedUnitInfo": {
@@ -7181,11 +7181,11 @@
       "Points": [
         {
           "ModelCount": 10,
-          "Cost": 70
+          "Cost": 65
         },
         {
           "ModelCount": 20,
-          "Cost": 135
+          "Cost": 120
         }
       ],
       "AttachedUnitInfo": {
@@ -8716,11 +8716,11 @@
       "Points": [
         {
           "ModelCount": 10,
-          "Cost": 70
+          "Cost": 65
         },
         {
           "ModelCount": 20,
-          "Cost": 135
+          "Cost": 130
         }
       ],
       "AttachedUnitInfo": {
@@ -10767,17 +10767,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 115
+          "Cost": 105
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 115
+          "Cost": 105
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 125
+          "Cost": 115
         }
       ]
     },
@@ -11149,7 +11149,7 @@
         },
         {
           "ModelCount": 2,
-          "Cost": 140
+          "Cost": 130
         }
       ]
     },
@@ -15487,17 +15487,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 195
+          "Cost": 180
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 195
+          "Cost": 180
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 210
+          "Cost": 195
         }
       ]
     },
@@ -19946,12 +19946,12 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 260
+          "Cost": 245
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 275
+          "Cost": 260
         }
       ]
     },
@@ -20453,12 +20453,12 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 290
+          "Cost": 275
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 305
+          "Cost": 290
         }
       ]
     },
@@ -24612,7 +24612,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 110
+          "Cost": 130
         }
       ]
     },
@@ -26378,17 +26378,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 85
+          "Cost": 90
         },
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 85
+          "Cost": 90
         },
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 95
+          "Cost": 110
         }
       ]
     },
@@ -29539,7 +29539,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 75
+          "Cost": 70
         },
         {
           "UnitCount": 1,
@@ -29549,7 +29549,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 75
+          "Cost": 70
         },
         {
           "UnitCount": 2,
@@ -29559,12 +29559,12 @@
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 85
+          "Cost": 70
         },
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 160
+          "Cost": 150
         }
       ],
       "AttachedUnitInfo": {
@@ -29770,7 +29770,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 85
+          "Cost": 70
         }
       ]
     },

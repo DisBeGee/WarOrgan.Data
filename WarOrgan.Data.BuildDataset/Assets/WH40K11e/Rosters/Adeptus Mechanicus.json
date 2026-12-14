@@ -963,7 +963,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 220
+          "Cost": 245
         }
       ]
     },
@@ -1141,11 +1141,11 @@
       "Points": [
         {
           "ModelCount": 5,
-          "Cost": 60
+          "Cost": 50
         },
         {
           "ModelCount": 10,
-          "Cost": 120
+          "Cost": 100
         }
       ]
     },
@@ -1483,11 +1483,11 @@
       "Points": [
         {
           "ModelCount": 5,
-          "Cost": 65
+          "Cost": 55
         },
         {
           "ModelCount": 10,
-          "Cost": 130
+          "Cost": 110
         }
       ]
     },
@@ -1786,17 +1786,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 100
+          "Cost": 90
         },
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 100
+          "Cost": 90
         },
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 115
+          "Cost": 105
         }
       ]
     },
@@ -2320,47 +2320,47 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 80
+          "Cost": 85
         },
         {
           "UnitCount": 1,
           "ModelCount": 2,
-          "Cost": 160
+          "Cost": 170
         },
         {
           "UnitCount": 1,
-          "ModelCount": 3,
-          "Cost": 250
-        },
-        {
-          "UnitCount": 2,
-          "ModelCount": 1,
-          "Cost": 80
-        },
-        {
-          "UnitCount": 2,
-          "ModelCount": 2,
-          "Cost": 160
-        },
-        {
-          "UnitCount": 2,
-          "ModelCount": 3,
-          "Cost": 250
-        },
-        {
-          "UnitCount": 3,
-          "ModelCount": 1,
-          "Cost": 95
-        },
-        {
-          "UnitCount": 3,
-          "ModelCount": 2,
-          "Cost": 175
-        },
-        {
-          "UnitCount": 3,
           "ModelCount": 3,
           "Cost": 265
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 1,
+          "Cost": 85
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 2,
+          "Cost": 170
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 3,
+          "Cost": 265
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 1,
+          "Cost": 100
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 2,
+          "Cost": 185
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 3,
+          "Cost": 280
         }
       ]
     },
@@ -2757,7 +2757,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 4,
-          "Cost": 300
+          "Cost": 320
         },
         {
           "UnitCount": 2,
@@ -2767,7 +2767,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 4,
-          "Cost": 300
+          "Cost": 320
         },
         {
           "UnitCount": 3,
@@ -2777,7 +2777,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 4,
-          "Cost": 330
+          "Cost": 350
         }
       ]
     },
@@ -3045,11 +3045,11 @@
       "Points": [
         {
           "ModelCount": 3,
-          "Cost": 140
+          "Cost": 130
         },
         {
           "ModelCount": 6,
-          "Cost": 290
+          "Cost": 260
         }
       ]
     },
@@ -3826,7 +3826,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 150
+          "Cost": 160
         }
       ]
     },
@@ -6323,7 +6323,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 35
+          "Cost": 30
         }
       ]
     },
@@ -7312,7 +7312,7 @@
       "Points": [
         {
           "ModelCount": 10,
-          "Cost": 85
+          "Cost": 80
         }
       ]
     },
@@ -7608,7 +7608,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 160
+          "Cost": 170
         }
       ]
     },
@@ -8039,15 +8039,15 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 55
+          "Cost": 50
         },
         {
           "ModelCount": 2,
-          "Cost": 95
+          "Cost": 90
         },
         {
           "ModelCount": 3,
-          "Cost": 140
+          "Cost": 130
         }
       ]
     },
@@ -9119,7 +9119,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 55
+          "Cost": 65
         }
       ]
     },
@@ -9842,7 +9842,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 180
+          "Cost": 205
         }
       ]
     }
@@ -10413,7 +10413,7 @@
         {
           "Name": "Necromechanic",
           "Description": "Once per battle round, when a saving throw made for a friendly LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE model within 12\" of the bearer is failed, the bearer can use this Enhancement. If they do, change the Damage characteristic of that attack to 0.",
-          "Cost": 20,
+          "Cost": 40,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [

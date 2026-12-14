@@ -2397,17 +2397,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 165
+          "Cost": 175
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 165
+          "Cost": 175
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 185
+          "Cost": 195
         }
       ]
     },
@@ -3771,7 +3771,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 40
+          "Cost": 30
         }
       ],
       "LeaderInfo": {
@@ -3970,7 +3970,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 45
+          "Cost": 35
         }
       ],
       "LeaderInfo": {
@@ -4702,17 +4702,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 90
+          "Cost": 100
         },
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 90
+          "Cost": 100
         },
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 100
+          "Cost": 110
         }
       ]
     },
@@ -5016,17 +5016,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 175
+          "Cost": 180
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 175
+          "Cost": 180
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 215
+          "Cost": 220
         }
       ]
     },
@@ -5449,7 +5449,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 55
+          "Cost": 45
         }
       ],
       "LeaderInfo": {
@@ -5808,22 +5808,22 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 100
+          "Cost": 110
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 100
+          "Cost": 110
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 100
+          "Cost": 110
         },
         {
           "UnitCount": 4,
           "ModelCount": 1,
-          "Cost": 115
+          "Cost": 125
         }
       ]
     },
@@ -6110,7 +6110,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 135
+          "Cost": 155
         }
       ]
     },
@@ -6973,7 +6973,7 @@
         },
         {
           "ModelCount": 2,
-          "Cost": 130
+          "Cost": 140
         }
       ]
     },
@@ -7260,7 +7260,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 215
+          "Cost": 245
         }
       ],
       "LeaderInfo": {
@@ -8039,17 +8039,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 3,
-          "Cost": 165
+          "Cost": 185
         },
         {
           "UnitCount": 2,
           "ModelCount": 3,
-          "Cost": 165
+          "Cost": 185
         },
         {
           "UnitCount": 3,
           "ModelCount": 3,
-          "Cost": 175
+          "Cost": 195
         }
       ]
     },
@@ -8635,7 +8635,7 @@
         },
         {
           "ModelCount": 10,
-          "Cost": 140
+          "Cost": 150
         }
       ]
     },
@@ -9623,7 +9623,7 @@
       "Points": [
         {
           "ModelCount": 3,
-          "Cost": 135
+          "Cost": 125
         }
       ]
     },
@@ -11524,22 +11524,22 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 65
+          "Cost": 75
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 65
+          "Cost": 75
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 65
+          "Cost": 75
         },
         {
           "UnitCount": 4,
           "ModelCount": 1,
-          "Cost": 75
+          "Cost": 85
         }
       ]
     },
@@ -11757,7 +11757,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 245
+          "Cost": 260
         }
       ]
     },
