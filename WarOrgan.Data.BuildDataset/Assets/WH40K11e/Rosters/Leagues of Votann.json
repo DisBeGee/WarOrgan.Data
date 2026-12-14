@@ -7263,15 +7263,15 @@
           "Category": "Persecution Prospect Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
-          "Target": "One LEAGUES OF VOTANN INFANTRY or LEAGUES OF VOTANN MOUNTED unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
-          "Effect": "Until the end of the phase, your unit has the Stealth ability and each time a ranged attack targets your unit, models in your unit have the Benefit of Cover against that attack."
+          "When": "Your Shooting phase, when a friendly LEAGUES OF VOTANN unit has shot.",
+          "Target": "That LEAGUES OF VOTANN unit.",
+          "Effect": "Those attacks do not prevent your unit from being eligible to start an action."
         }
       ],
       "Enhancements": [
         {
           "Name": "Writ of Acquisition",
-          "Description": "LEAGUES OF VOTANN model only. In your Shooting phase, after the bearer’s unit has shot, you gain 1YP for each assailed enemy unit hit by one or more of those attacks (to a maximum of 3YP).",
+          "Description": "LEAGUES OF VOTANN model only. While your army is in Hostile Acquisition, this unit’s ranged attacks have [ASSAULT].",
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -7282,7 +7282,7 @@
         },
         {
           "Name": "Surgical Saboteur",
-          "Description": "LEAGUES OF VOTANN model only. In your Shooting phase, after the bearer’s unit has shot, select one MONSTER or VEHICLE unit hit by one or more of those attacks; until the start of your next Shooting phase, that unit is pinned.",
+          "Description": "LEAGUES OF VOTANN model only. In your Shooting phase, after the bearer’s unit has shot, select one enemy unit hit by those attacks. That enemy unit is assailed.",
           "Cost": 10,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -7477,20 +7477,20 @@
         {
           "Name": "Unwavering Accuracy",
           "Category": "Hearthfyre Arsenal Stratagem",
-          "CPCost": 2,
+          "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your Shooting phase.",
-          "Target": "One BRÔKHYR THUNDERKYN unit from your army that has not been selected to shoot this phase.",
-          "Effect": "Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill characteristic; the Hit roll; the Wound roll; that attack’s Armour Penetration characteristic."
+          "When": "Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit is selected to shoot.",
+          "Target": "That BRÔKHYR/IRONKIN STEELJACKS unit.",
+          "Effect": "Your unit’s attacks can ignore modifiers to:\n- BS.\n- Hit rolls.\n- If you spend 1YP, wound rolls."
         },
         {
           "Name": "First Concern",
           "Category": "Hearthfyre Arsenal Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your Shooting phase, just after a BRÔKHYR, IRONKIN STEELJACKS or ARKANYST EVALUATOR unit from your army has shot.",
-          "Target": "That BRÔKHYR, IRONKIN STEELJACKS or ARKANYST EVALUATOR unit.",
-          "Effect": "If your unit Remained Stationary in your Movement phase this turn, it can make a Normal move."
+          "When": "Your Shooting phase, when a friendly BRÔKHYR/IRONKIN STEELJACKS unit has shot.",
+          "Target": "That BRÔKHYR/IRONKIN STEELJACKS unit.",
+          "Effect": "- If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective.\n- Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn."
         },
         {
           "Name": "Delayed-Fire Rounds",
@@ -7546,27 +7546,26 @@
         },
         {
           "Name": "Graviton Vault",
-          "Description": "IRON-MASTER model only. In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy MONSTER or VEHICLE unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+          "Description": "LEAGUES OF VOTANN model only. In any phase, when this unit has attacked, you can select one enemy unit hit by those attacks. That enemy unit is suppressed until the start of your next Command phase:\n- While a unit is suppressed, that unit has -1 to hit rolls.",
           "Cost": 10,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Brôkhyr"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
         },
         {
           "Name": "Mantle of Elders",
-          "Description": "MEMNYR STRATEGIST model only. Each time the bearer’s unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP.",
+          "Description": "IRON-MASTER/MEMNYR STRATEGIST model only. This unit’s ranged attacks have [IGNORES COVER].",
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Memnyr Strategist"
+          "RequiredKeywords": [],
+          "RequiredOneOfKeywords": [
+            "Memnyr Strategist",
+            "Brôkhyr"
           ],
-          "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
         },

@@ -17282,7 +17282,7 @@
           "Phase": "Shooting",
           "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly ORKS INFANTRY unit (excluding GRETCHIN units).",
           "Target": "One friendly GRETCHIN unit within 3\" of that ORKS INFANTRY unit.",
-          "Effect": "When a hit roll for that enemy unit’s ranged attacks that target that ORKS unit results in a hit, if a model in your GRETCHIN unit is on the battlefield, end the attack sequence for that attack and your GRETCHIN unit suffers 1 mortal wound."
+          "Effect": "When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ORKS INFANTRY unit, your opponent does the following:\n- Select one hit.\n- End the attack sequence for that hit.\n- Your GRETCHIN unit suffers one mortal wound.\nYour opponent repeats these steps until there are no hits to resolve, or until your GRETCHIN unit is destroyed (whichever happens first). When your GRETCHIN unit is destroyed, the attack sequence continues for any remaining hits."
         }
       ],
       "Enhancements": [
@@ -17415,7 +17415,7 @@
           "Phase": "Shooting",
           "When": "Your Shooting phase, when a friendly unengaged BREAKA BOYZ/FLASH GITZ/TANKBUSTAS unit has shot.",
           "Target": "That BREAKA BOYZ/FLASH GITZ/TANKBUSTAS unit.",
-          "Effect": "- Your unit can make a normal move of up to 6\", and must end that move within range of an objective.\n- Your unit is not eligible to declare a charge until the end of the turn."
+          "Effect": "- Your unit can make a normal move of up to 6\", and must end that move within range of an objective.\n- Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn."
         },
         {
           "Name": "Gun-crazy Show-offs",
