@@ -1473,7 +1473,7 @@
       "Points": [
         {
           "ModelCount": 3,
-          "Cost": 80
+          "Cost": 75
         },
         {
           "ModelCount": 6,
@@ -3367,7 +3367,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 85
+          "Cost": 75
         }
       ]
     },
@@ -3866,17 +3866,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 140
+          "Cost": 130
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 140
+          "Cost": 130
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 150
+          "Cost": 140
         }
       ]
     },
@@ -4375,17 +4375,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 145
+          "Cost": 135
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 145
+          "Cost": 135
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 155
+          "Cost": 145
         }
       ]
     },
@@ -4774,22 +4774,22 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 65
+          "Cost": 75
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 65
+          "Cost": 75
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 65
+          "Cost": 75
         },
         {
           "UnitCount": 4,
           "ModelCount": 1,
-          "Cost": 75
+          "Cost": 85
         }
       ]
     },
@@ -5854,7 +5854,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 370
+          "Cost": 390
         },
         {
           "UnitCount": 2,
@@ -5864,17 +5864,17 @@
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 370
+          "Cost": 390
         },
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 215
+          "Cost": 225
         },
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 400
+          "Cost": 430
         }
       ]
     },
@@ -6293,17 +6293,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 180
+          "Cost": 170
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 180
+          "Cost": 170
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 190
+          "Cost": 180
         }
       ]
     },
@@ -7139,32 +7139,32 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 140
+          "Cost": 130
         },
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 280
+          "Cost": 260
         },
         {
           "UnitCount": 2,
+          "ModelCount": 5,
+          "Cost": 130
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 10,
+          "Cost": 260
+        },
+        {
+          "UnitCount": 3,
           "ModelCount": 5,
           "Cost": 140
         },
         {
-          "UnitCount": 2,
-          "ModelCount": 10,
-          "Cost": 280
-        },
-        {
-          "UnitCount": 3,
-          "ModelCount": 5,
-          "Cost": 150
-        },
-        {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 290
+          "Cost": 270
         }
       ]
     },
@@ -8244,7 +8244,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 95
+          "Cost": 90
         }
       ]
     },
@@ -11520,7 +11520,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 95
+          "Cost": 85
         }
       ]
     },
@@ -12419,17 +12419,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 135
+          "Cost": 125
         },
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 135
+          "Cost": 125
         },
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 145
+          "Cost": 135
         }
       ]
     },
@@ -13506,7 +13506,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 175
+          "Cost": 155
         }
       ]
     },
@@ -14741,11 +14741,11 @@
       "Points": [
         {
           "ModelCount": 10,
-          "Cost": 170
+          "Cost": 180
         },
         {
           "ModelCount": 20,
-          "Cost": 330
+          "Cost": 340
         }
       ]
     },
@@ -16428,11 +16428,11 @@
       "Points": [
         {
           "ModelCount": 5,
-          "Cost": 95
+          "Cost": 85
         },
         {
           "ModelCount": 10,
-          "Cost": 180
+          "Cost": 165
         }
       ]
     },
@@ -17236,7 +17236,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 75
+          "Cost": 65
         }
       ]
     },
@@ -18273,7 +18273,7 @@
       "Points": [
         {
           "ModelCount": 5,
-          "Cost": 150
+          "Cost": 140
         }
       ]
     },
@@ -20594,17 +20594,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 6,
-          "Cost": 160
+          "Cost": 150
         },
         {
           "UnitCount": 2,
           "ModelCount": 6,
-          "Cost": 160
+          "Cost": 150
         },
         {
           "UnitCount": 3,
           "ModelCount": 6,
-          "Cost": 175
+          "Cost": 165
         }
       ]
     },
@@ -20987,17 +20987,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 2,
-          "Cost": 160
+          "Cost": 150
         },
         {
           "UnitCount": 2,
           "ModelCount": 2,
-          "Cost": 160
+          "Cost": 150
         },
         {
           "UnitCount": 3,
           "ModelCount": 2,
-          "Cost": 170
+          "Cost": 160
         }
       ]
     },
@@ -21726,11 +21726,11 @@
       "Points": [
         {
           "ModelCount": 5,
-          "Cost": 90
+          "Cost": 100
         },
         {
           "ModelCount": 10,
-          "Cost": 175
+          "Cost": 190
         }
       ]
     },
@@ -22011,7 +22011,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 130
+          "Cost": 120
         },
         {
           "UnitCount": 1,
@@ -22021,7 +22021,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 130
+          "Cost": 120
         },
         {
           "UnitCount": 2,
@@ -22031,7 +22031,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 150
+          "Cost": 140
         },
         {
           "UnitCount": 3,
@@ -22784,32 +22784,32 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 115
+          "Cost": 105
         },
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 225
+          "Cost": 210
         },
         {
           "UnitCount": 2,
+          "ModelCount": 5,
+          "Cost": 105
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 10,
+          "Cost": 210
+        },
+        {
+          "UnitCount": 3,
           "ModelCount": 5,
           "Cost": 115
         },
         {
-          "UnitCount": 2,
-          "ModelCount": 10,
-          "Cost": 225
-        },
-        {
-          "UnitCount": 3,
-          "ModelCount": 5,
-          "Cost": 125
-        },
-        {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 235
+          "Cost": 220
         }
       ]
     },
@@ -23290,32 +23290,32 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 120
+          "Cost": 110
         },
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 220
+          "Cost": 200
         },
         {
           "UnitCount": 2,
+          "ModelCount": 5,
+          "Cost": 110
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 10,
+          "Cost": 200
+        },
+        {
+          "UnitCount": 3,
           "ModelCount": 5,
           "Cost": 120
         },
         {
-          "UnitCount": 2,
-          "ModelCount": 10,
-          "Cost": 220
-        },
-        {
-          "UnitCount": 3,
-          "ModelCount": 5,
-          "Cost": 130
-        },
-        {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 230
+          "Cost": 210
         }
       ]
     },
@@ -24238,42 +24238,42 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 115
+          "Cost": 105
         },
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 210
+          "Cost": 190
         },
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 115
+          "Cost": 105
         },
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 210
+          "Cost": 190
         },
         {
           "UnitCount": 3,
+          "ModelCount": 5,
+          "Cost": 105
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 10,
+          "Cost": 190
+        },
+        {
+          "UnitCount": 4,
           "ModelCount": 5,
           "Cost": 115
         },
         {
-          "UnitCount": 3,
-          "ModelCount": 10,
-          "Cost": 210
-        },
-        {
-          "UnitCount": 4,
-          "ModelCount": 5,
-          "Cost": 125
-        },
-        {
           "UnitCount": 4,
           "ModelCount": 10,
-          "Cost": 220
+          "Cost": 200
         }
       ]
     },
@@ -26656,7 +26656,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 130
+          "Cost": 115
         },
         {
           "UnitCount": 1,
@@ -26666,7 +26666,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 130
+          "Cost": 115
         },
         {
           "UnitCount": 2,
@@ -26676,7 +26676,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 140
+          "Cost": 125
         },
         {
           "UnitCount": 3,
@@ -27831,7 +27831,7 @@
     },
     {
       "Name": "Renegade Raiders",
-      "Cost": 3,
+      "Cost": 2,
       "Rule": {
         "Title": "Raiders and Reavers",
         "Text": "Ranged weapons equipped by HERETIC ASTARTES models from your army have the [ASSAULT] ability, and each time a HERETIC ASTARTES model from your army makes an attack that targets a unit within range of an objective marker, improve the Armour Penetration characteristic of that attack by 1."
@@ -28456,7 +28456,7 @@
     },
     {
       "Name": "Creations of Bile",
-      "Cost": 3,
+      "Cost": 2,
       "Rule": {
         "Title": "Creations of Bile",
         "Text": "At the start of the battle, select which augmentations are active for HERETIC ASTARTES INFANTRY MODELS (EXCLUDING DAMNED MODELS) FROM YOUR ARMY UNTIL THE END OF THE BATTLE. TO DO SO, EITHER SELECT ONE FROM THE LIST BELOW, OR RANDOMLY DETERMINE TWO BY ROLLING TWO D6. IF FABIUS BILE IS YOUR WARLORD, when randomly determining your augmentations, you can re‑roll one or both of the dice. Duplicated augmentations have no additional effect.\n\n\n1 - Cholinergic Accelerants: Add 1 to the Attacks characteristic of melee weapons equipped by this model.\n2 - Hyperadrenal Infusion: Add 2\" to the Move characteristic of this model.\n3 - Paraneural Reactions: Improve the Weapon Skill characteristic of melee weapons equipped by this model by 1.\n4 - Supracutaneous Chitination: Improve the Toughness characteristic of this model by 1.\n5 - Macrotensile Sinews: Add 1 to the Strength characteristic of melee weapons equipped by this model.\n6 - Ophthalmic Enhancement: Improve the Ballistic Skill characteristic of ranged weapons equipped by this model by 1."
@@ -28788,7 +28788,7 @@
     },
     {
       "Name": "Huron's Marauders",
-      "Cost": 3,
+      "Cost": 2,
       "Rule": {
         "Title": "Tyrannical Motivation",
         "Text": "In your Command phase, select one of the following abilities. Until the start of your next Command phase, each HERETIC ASTARTES INFANTRY unit from your army has that ability. At the start of each phase, if such a unit is visible to a friendly HURON BLACKHEART model, until the end of the phase, it has both of the following abilities.\n\n\n**Huron's Elite**\nEach time a model in this unit makes an attack, add 1 to the Hit roll.\n\n\n**Mobile Marauders**\nThis unit is eligible to shoot and declare a charge in a turn in which it Fell Back.\n*Designer’s Note: If a unit is gaining eligibility to shoot and declare a charge in a turn in which it Fell Back as a result of being visible to Huron Blackheart, but after making a Fall Back move it is no longer visible to Huron Blackheart, that unit will not be eligible to shoot in your Shooting phase or to declare a charge in your Charge phase unless it is visible again at the start of the respective phase.*"
