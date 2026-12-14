@@ -2333,7 +2333,7 @@
         },
         {
           "Title": "Prince of Darkness (Aura)",
-          "Text": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this model, models in that unit have the Stealth ability."
+          "Text": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is shrouded:\n- While a unit is shrouded, when an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that unit has shot."
         },
         {
           "Title": "Unholy Vigour",
