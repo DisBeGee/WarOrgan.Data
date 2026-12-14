@@ -188,7 +188,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 135
+          "Cost": 125
         }
       ]
     },
@@ -2214,7 +2214,7 @@
       "Points": [
         {
           "ModelCount": 5,
-          "Cost": 75
+          "Cost": 70
         },
         {
           "ModelCount": 10,
@@ -3532,7 +3532,7 @@
         },
         {
           "ModelCount": 10,
-          "Cost": 140
+          "Cost": 125
         }
       ]
     },
@@ -3794,7 +3794,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 160
+          "Cost": 145
         }
       ]
     },
@@ -4629,7 +4629,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 65
+          "Cost": 60
         }
       ]
     },
@@ -5529,7 +5529,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 120
+          "Cost": 110
         }
       ]
     },
@@ -7355,7 +7355,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 150
+          "Cost": 140
         }
       ]
     },
@@ -8196,7 +8196,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 155
+          "Cost": 140
         }
       ]
     },
@@ -9614,7 +9614,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 100
+          "Cost": 90
         }
       ]
     },
@@ -9867,17 +9867,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 165
+          "Cost": 155
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 165
+          "Cost": 155
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 195
+          "Cost": 185
         }
       ]
     },
@@ -12246,7 +12246,7 @@
       "Points": [
         {
           "ModelCount": 3,
-          "Cost": 90
+          "Cost": 85
         },
         {
           "ModelCount": 6,
@@ -12549,11 +12549,11 @@
       "Points": [
         {
           "ModelCount": 2,
-          "Cost": 90
+          "Cost": 80
         },
         {
           "ModelCount": 4,
-          "Cost": 180
+          "Cost": 160
         }
       ]
     },
@@ -12705,7 +12705,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 105
+          "Cost": 95
         }
       ]
     },
@@ -14369,11 +14369,11 @@
       "Points": [
         {
           "ModelCount": 5,
-          "Cost": 75
+          "Cost": 70
         },
         {
           "ModelCount": 10,
-          "Cost": 145
+          "Cost": 130
         }
       ]
     },
@@ -14799,7 +14799,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 95
+          "Cost": 90
         },
         {
           "UnitCount": 1,
@@ -14809,7 +14809,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 95
+          "Cost": 90
         },
         {
           "UnitCount": 2,
@@ -14819,7 +14819,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 110
+          "Cost": 105
         },
         {
           "UnitCount": 3,
@@ -15227,19 +15227,19 @@
       "Points": [
         {
           "ModelCount": 5,
-          "Cost": 85
+          "Cost": 75
         },
         {
           "ModelCount": 6,
-          "Cost": 100
+          "Cost": 90
         },
         {
           "ModelCount": 11,
-          "Cost": 190
+          "Cost": 175
         },
         {
           "ModelCount": 12,
-          "Cost": 205
+          "Cost": 180
         }
       ]
     },
@@ -16060,7 +16060,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 115
+          "Cost": 105
         }
       ]
     },
@@ -18214,32 +18214,32 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 105
+          "Cost": 100
         },
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 200
+          "Cost": 190
         },
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 105
+          "Cost": 100
         },
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 200
+          "Cost": 190
         },
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 125
+          "Cost": 120
         },
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 220
+          "Cost": 210
         }
       ]
     },

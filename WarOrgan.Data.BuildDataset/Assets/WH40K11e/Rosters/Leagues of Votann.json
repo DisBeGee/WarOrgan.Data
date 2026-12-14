@@ -6321,7 +6321,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 65
+          "Cost": 75
         }
       ]
     },
@@ -7072,7 +7072,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 100
+          "Cost": 80
         }
       ]
     }
@@ -7272,7 +7272,7 @@
         {
           "Name": "Writ of Acquisition",
           "Description": "LEAGUES OF VOTANN model only. In your Shooting phase, after the bearer’s unit has shot, you gain 1YP for each assailed enemy unit hit by one or more of those attacks (to a maximum of 3YP).",
-          "Cost": 10,
+          "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [],
@@ -7547,7 +7547,7 @@
         {
           "Name": "Graviton Vault",
           "Description": "IRON-MASTER model only. In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy MONSTER or VEHICLE unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
-          "Cost": 5,
+          "Cost": 10,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
@@ -7560,7 +7560,7 @@
         {
           "Name": "Mantle of Elders",
           "Description": "MEMNYR STRATEGIST model only. Each time the bearer’s unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP.",
-          "Cost": 10,
+          "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
