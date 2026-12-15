@@ -2835,6 +2835,11 @@
         ],
         "WargearDefinitions": [
           {
+            "Key": "multi-melta",
+            "DisplayName": "Multi-melta",
+            "Cost": 10
+          },
+          {
             "Key": "additional multi-melta",
             "DisplayName": "Additional Multi-melta",
             "Cost": 10,
