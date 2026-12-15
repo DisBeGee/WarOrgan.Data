@@ -2853,7 +2853,7 @@
         },
         {
           "Title": "Unleash Wrath",
-          "Text": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge against that unit (note that even if this charge is successful, this model does not receive any Charge bonus this turn)."
+          "Text": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge. This unit must end that charge move engaged with the enemy unit you selected."
         },
         {
           "Title": "Damaged: 1-6 wounds remaining",
