@@ -42,6 +42,10 @@
           "Text": "Each time this model makes an attack that targets a VEHICLE, improve the Strength and Damage characteristics of that attack by 1 (if that attack targets a FORTIFICATION, improve the Strength and Damage characteristics of that attack by 2 instead)."
         },
         {
+          "Title": "A Class of Their Own",
+          "Text": "This unit cannot be given an enhancement, unless otherwise stated."
+        },
+        {
           "Title": "Damaged: 1-10 wounds remaining",
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
@@ -64,7 +68,7 @@
         "Acastus",
         "Knight Asterius",
         "Frame",
-        "Other Datasheets"
+        "Character"
       ],
       "CoreAbilities": [
         "Invulnerable Save",
@@ -345,6 +349,10 @@
           "Text": "Each time this model Remains Stationary, until the end of the turn, ranged weapons equipped by this model have the [LETHAL HITS] ability."
         },
         {
+          "Title": "A Class of Their Own",
+          "Text": "This unit cannot be given an enhancement, unless otherwise stated."
+        },
+        {
           "Title": "Damaged: 1-10 wounds remaining",
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
@@ -363,7 +371,7 @@
         "Acastus",
         "Knight Porphyrion",
         "Frame",
-        "Other Datasheets"
+        "Character"
       ],
       "CoreAbilities": [
         "Invulnerable Save",
