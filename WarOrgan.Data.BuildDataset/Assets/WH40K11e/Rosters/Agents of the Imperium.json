@@ -4521,6 +4521,10 @@
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -4830,6 +4834,10 @@
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -5063,6 +5071,10 @@
         {
           "Title": "Authority of the Inquisition",
           "Text": "While this model is leading a unit, it can embark within any TRANSPORT that its Bodyguard unit can embark within."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -5295,6 +5307,10 @@
         {
           "Title": "Authority of the Inquisition",
           "Text": "While this model is leading a unit, it can embark within any TRANSPORT that its Bodyguard unit can embark within."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -5526,6 +5542,10 @@
         {
           "Title": "Tox‑cycler",
           "Text": "In your Shooting phase, after this unit has shot, if this model scored a hit with its Jindarii tox‑cycler, until the end of the battle, add 2 to the Strength and Damage characteristics of that weapon (to a maximum Damage characteristic of 6)."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -10826,6 +10846,10 @@
         {
           "Title": "Unstoppable Champion",
           "Text": "At the end of a phase in which this model is destroyed, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged with 3 wounds remaining."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -11020,6 +11044,10 @@
         {
           "Title": "Purgatus Quarry",
           "Text": "At the start of the first battle round, select up to one enemy unit to be this unit’s hunted:\n- This unit’s attacks that target this unit’s hunted unit can re-roll wound rolls of 1.\n- Each time this unit’s hunted is destroyed, select up to one enemy unit to be this unit’s hunted."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
