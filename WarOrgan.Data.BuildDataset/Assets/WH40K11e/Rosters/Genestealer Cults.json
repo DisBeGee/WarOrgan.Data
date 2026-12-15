@@ -2136,7 +2136,7 @@
       "CoreAbilities": [
         "Deep Strike",
         "Invulnerable Save",
-        "Leader"
+        "Support"
       ],
       "FactionKeywords": [
         "Genestealer Cults"
@@ -2304,6 +2304,7 @@
           "HYBRID METAMORPHS",
           "NEOPHYTE HYBRIDS"
         ],
+        "LeaderType": "Support",
         "Features": 0,
         "Abilities": [
           {
