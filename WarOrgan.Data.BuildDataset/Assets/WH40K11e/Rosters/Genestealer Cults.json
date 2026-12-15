@@ -5134,8 +5134,8 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Battlefield Analysis",
-          "Text": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
         {
           "Title": "Cult Infiltration",
@@ -5333,6 +5333,10 @@
         {
           "Title": "Supreme Commander",
           "Text": "- You cannot include more than one PATRIARCH model in your army.\n- If this model is in your army, it must be your WARLORD."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -5500,6 +5504,10 @@
         {
           "Title": "Decoys and Misdirection",
           "Text": "If your army includes one or more models with this ability, after both players have deployed their armies, select up to three GENESTEALER CULTS units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
