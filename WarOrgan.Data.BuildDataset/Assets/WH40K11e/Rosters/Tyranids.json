@@ -1890,7 +1890,6 @@
             {
               "Id": "heavy venom cannon",
               "DisplayName": "Heavy venom cannon",
-              "Keywords": "Blast",
               "Flags": "None",
               "Stats": [
                 {
@@ -1922,7 +1921,7 @@
             {
               "Id": "stranglethorn cannon",
               "DisplayName": "Stranglethorn cannon",
-              "Keywords": "Blast",
+              "Keywords": "Blast 2",
               "Flags": "None",
               "Stats": [
                 {
@@ -3176,6 +3175,11 @@
             "GrantsWeapons": [
               "carnifex crushing claws"
             ]
+          },
+          {
+            "Key": "heavy venom cannon",
+            "DisplayName": "Heavy venom cannon",
+            "Cost": 5
           }
         ]
       },
@@ -3336,7 +3340,6 @@
             {
               "Id": "heavy venom cannon",
               "DisplayName": "Heavy venom cannon",
-              "Keywords": "Blast",
               "Flags": "None",
               "Stats": [
                 {
@@ -3400,7 +3403,7 @@
             {
               "Id": "stranglethorn cannon",
               "DisplayName": "Stranglethorn cannon",
-              "Keywords": "Blast",
+              "Keywords": "Blast 2",
               "Flags": "None",
               "Stats": [
                 {
@@ -4063,8 +4066,8 @@
             },
             {
               "Id": "twin heavy venom cannon",
-              "DisplayName": "Twin heavy venom cannon",
-              "Keywords": "Blast, Twin-linked",
+              "DisplayName": "Heavy venom cannon",
+              "Keywords": "Twin-linked",
               "Flags": "None",
               "Stats": [
                 {
@@ -4073,30 +4076,30 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "D3"
+                  "Value": "2"
                 },
                 {
                   "Id": "BS",
-                  "Value": "3+"
+                  "Value": "4+"
                 },
                 {
                   "Id": "S",
-                  "Value": "9"
+                  "Value": "12"
                 },
                 {
                   "Id": "AP",
-                  "Value": "-2"
+                  "Value": "-3"
                 },
                 {
                   "Id": "D",
-                  "Value": "3"
+                  "Value": "D3+3"
                 }
               ]
             },
             {
               "Id": "twin stranglethorn cannon",
-              "DisplayName": "Twin stranglethorn cannon",
-              "Keywords": "Blast, Twin-linked",
+              "DisplayName": "Stranglethorn cannon",
+              "Keywords": "Blast 2, Twin-linked",
               "Flags": "None",
               "Stats": [
                 {
@@ -4105,19 +4108,19 @@
                 },
                 {
                   "Id": "A",
-                  "Value": "D6+1"
+                  "Value": "4"
                 },
                 {
                   "Id": "BS",
-                  "Value": "2+"
+                  "Value": "4+"
                 },
                 {
                   "Id": "S",
-                  "Value": "7"
+                  "Value": "8"
                 },
                 {
                   "Id": "AP",
-                  "Value": "-1"
+                  "Value": "-2"
                 },
                 {
                   "Id": "D",
@@ -5416,7 +5419,13 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "heavy venom cannon",
+            "DisplayName": "Heavy venom cannon",
+            "Cost": 10
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -5507,7 +5516,6 @@
             {
               "Id": "heavy venom cannon",
               "DisplayName": "Heavy venom cannon",
-              "Keywords": "Blast",
               "Flags": "None",
               "Stats": [
                 {
@@ -5539,7 +5547,7 @@
             {
               "Id": "stranglethorn cannon",
               "DisplayName": "Stranglethorn cannon",
-              "Keywords": "Blast",
+              "Keywords": "Blast 2",
               "Flags": "None",
               "Stats": [
                 {
