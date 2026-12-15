@@ -2679,6 +2679,10 @@
         {
           "Title": "Resurrection orb",
           "Text": "(Once per battle, per unit) At the end of any phase, you can use this ability. If you do, select up to one friendly NECRONS INFANTRY/NECRONS MOUNTED unit within 6\" of this unit. That unit resurrects:\n- When a unit resurrects, that unit’s Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -5229,12 +5233,16 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "Grand Strategist",
-          "Text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP."
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Lord of the Storm",
           "Text": "Once per battle, at the end of your Command phase, this model can use this ability. If it does, roll one D6 for each enemy unit within 12\" of this model: on a 2-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds."
+        },
+        {
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         }
       ],
       "LeaderInfo": {
@@ -7840,12 +7848,16 @@
           "Text": "Each time an attack is allocated to this model, subtract 1 from that attack’s Damage characteristic."
         },
         {
-          "Title": "My Will Be Done",
-          "Text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
         {
           "Title": "Resurrection orb",
           "Text": "(Once per battle, per unit) At the end of any phase, you can use this ability. If you do, this unit resurrects:\n- When a unit resurrects, that unit’s Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -8136,12 +8148,16 @@
           "Text": "Each time this model's unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit. In addition, each time a model in that unit makes a Normal, Advance or Fall Back move, until that move is finished, it can move horizontally through models and terrain features (it cannot finish a move on top of another model or its base)."
         },
         {
-          "Title": "My Will Be Done",
-          "Text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
         {
           "Title": "Resurrection orb",
           "Text": "(Once per battle, per unit) At the end of any phase, you can use this ability. If you do, this unit resurrects:\n- When a unit resurrects, that unit’s Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -9936,6 +9952,10 @@
         {
           "Title": "Triarchal Menhirs",
           "Text": "If this unit’s Szarekh model is destroyed, all of this unit’s remaining Triarchal Menhir models are also destroyed."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -10801,6 +10821,10 @@
         {
           "Title": "Surrogate Hosts",
           "Text": "At the start of your Command phase, if this model is on the battlefield, you can select one other friendly NECRONS INFANTRY CHARACTER model on the battlefield (excluding SKORPEKH LORD or EPIC HERO models). The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and this model is put in its place, with all of its wounds remaining (if the selected model was leading a unit, this model now attaches to that unit as its Leader)."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {

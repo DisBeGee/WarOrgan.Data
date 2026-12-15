@@ -1864,12 +1864,16 @@
           "Text": "While this model is leading a unit, each time a model in that unit makes an attack that targets an enemy unit within 9\", add 1 to the Wound roll."
         },
         {
-          "Title": "Puretide's Teachings",
-          "Text": "Once per battle round, you can target this model’s unit with a Stratagem. Reduce the CP cost of that use by 1CP."
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
         {
           "Title": "Independent Power",
           "Text": "Your army cannot include both Commander Farsight and an ETHEREAL unit."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -2516,6 +2520,10 @@
         {
           "Title": "Shield Drone",
           "Text": "Add 1 to the bearer’s Wounds characteristic."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -3380,6 +3388,10 @@
         {
           "Title": "Shield Drone",
           "Text": "Add 1 to the bearer’s Wounds characteristic."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -3835,6 +3847,10 @@
         {
           "Title": "Supreme Commander",
           "Text": "If this model is in your army, it must be your WARLORD."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -8804,8 +8820,8 @@
           "Text": "Once per battle, at the start of any phase, you can select one friendly KROOT unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked."
         },
         {
-          "Title": "War Leader",
-          "Text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
         {
           "Title": "Harnessed Alien Instincts",
