@@ -5104,8 +5104,8 @@
           },
           {
             "Limit": {
-              "Min": 4,
-              "Max": 4
+              "Min": 5,
+              "Max": 5
             },
             "ModelName": "Heavy Intercessor",
             "StatlineRef": "Kill Team Heavy Intercessor w/ Jump Pack",
@@ -5118,7 +5118,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 4,
+                    "Max": 5,
                     "Replaces": [
                       "assault bolters"
                     ],
@@ -5137,8 +5137,8 @@
           },
           {
             "Limit": {
-              "Min": 5,
-              "Max": 5
+              "Min": 4,
+              "Max": 4
             },
             "ModelName": "Intercessor",
             "StatlineRef": "Kill Team Sergeant w/ Jump Pack",
