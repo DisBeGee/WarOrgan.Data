@@ -21778,25 +21778,24 @@
               "Max": 9
             },
             "ModelName": "Assault Terminator",
-            "StatlineRef": "Assault Terminator w/ Storm Shield",
+            "StatlineRef": "Assault Terminator",
             "Keywords": [],
             "Wargear": [
               {
                 "InitialWargear": [
-                  "storm shield",
-                  "thunder hammer"
+                  "twin lightning claws"
                 ],
                 "Options": [
                   {
                     "Max": 9,
                     "Replaces": [
-                      "storm shield",
-                      "thunder hammer"
+                      "twin lightning claws"
                     ],
                     "Options": [
                       {
                         "Items": [
-                          "twin lightning claws"
+                          "storm shield",
+                          "thunder hammer"
                         ]
                       }
                     ]
@@ -21820,7 +21819,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 10,
+                    "Max": 1,
                     "Replaces": [
                       "twin lightning claws"
                     ],
@@ -21899,7 +21898,7 @@
       ],
       "StatLines": [
         {
-          "StatName": "Assault Terminator w/ Storm Shield",
+          "StatName": "Assault Terminator",
           "Stats": [
             {
               "Id": "M",
@@ -21919,7 +21918,7 @@
             },
             {
               "Id": "W",
-              "Value": "4"
+              "Value": "3"
             },
             {
               "Id": "LD",
