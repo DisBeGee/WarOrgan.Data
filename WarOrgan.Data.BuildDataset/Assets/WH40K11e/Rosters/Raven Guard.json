@@ -42,8 +42,8 @@
           "Text": "In your Command phase, you can select one friendly ADEPTUS ASTARTES Infantry unit. You can re-roll charge rolls for that unit until the start of your next Command phase."
         },
         {
-          "Title": "Blackwing Mantle",
-          "Text": "(Once per phase, per army)\nYou can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
+          "Title": "Blackwing Mantle (Once per phase, per army)",
+          "Text": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
         }
       ],
       "Infos": [],

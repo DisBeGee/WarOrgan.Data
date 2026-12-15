@@ -622,8 +622,8 @@
           "Text": "In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase."
         },
         {
-          "Title": "Finest Hour",
-          "Text": "(Once per battle, per unit): In the Fight phase, when this unit is selected to fight, you can use this ability. If you do, this model's melee attacks have:\n▪ +3 A\n▪ [DEVASTATING WOUNDS]."
+          "Title": "Finest Hour (Once per battle, per unit)",
+          "Text": "In the Fight phase, when this unit is selected to fight, you can use this ability. If you do, this model's melee attacks have:\n▪ +3 A\n▪ [DEVASTATING WOUNDS]."
         }
       ],
       "LeaderInfo": {
@@ -1107,7 +1107,7 @@
           "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
-          "Title": "Chief Librarian (Psyker level 3)",
+          "Title": "Chief Librarian (psyker level 3)",
           "Text": "This model has the psychic abilities listed in the Psychic Abilities section."
         }
       ],
@@ -1395,7 +1395,7 @@
           "Text": "At the start of the Fight phase, each enemy unit within 6\" of this model makes a battle-shock roll, with -1 to that battle-shock roll."
         },
         {
-          "Title": "Lord Regent of the Imperium Nihilus",
+          "Title": "Warden of the Imperium Nihilus",
           "Text": "The assault doctrine and tactical doctrine are active for this unit in addition to any other combat doctrine."
         }
       ],
@@ -4413,8 +4413,8 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Narthecium",
-          "Text": "(Once per turn, per unit) In your Command phase, this unit heals D3+1 wounds."
+          "Title": "Narthecium (Once per turn, per unit)",
+          "Text": "In your Command phase, this unit heals D3+1 wounds."
         },
         {
           "Title": "Blood Chalice",
@@ -4612,8 +4612,8 @@
           "Text": "Friendly ADEPTUS ASTARTES units within 12\" of this model can re-roll leadership rolls."
         },
         {
-          "Title": "Miraculous Savior",
-          "Text": "(Once per battle, per army) At the end of your opponent's Charge phase (excluding the first battle round), you can select one enemy unit that made a charge move this phase. This unit can make an ingress move and must be set up engaged with that enemy unit. That move does not prevent this unit from being eligible to move"
+          "Title": "Miraculous Saviour (Once per battle, per army)",
+          "Text": "At the end of your opponent's Charge phase (excluding the first battle round), you can select one enemy unit that made a charge move this phase. This unit can make an ingress move and must be set up engaged with that enemy unit. That move does not prevent this unit from being eligible to move"
         }
       ],
       "Infos": [],

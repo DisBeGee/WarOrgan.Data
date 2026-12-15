@@ -10859,8 +10859,8 @@
           "Text": "When an attack targets a unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack."
         },
         {
-          "Title": "Defensive Array",
-          "Text": "(Once per phase, per unit)\nYou can target this unit with the Fire Overwatch stratagem regardless of any other uses of that stratagem this phase. If you do, that use is -1 CP."
+          "Title": "Defensive Array (Once per phase, per unit)",
+          "Text": "You can target this unit with the Fire Overwatch stratagem regardless of any other uses of that stratagem this phase. If you do, that use is -1 CP."
         }
       ],
       "Infos": [],
@@ -22410,8 +22410,8 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Sentinel Protocols",
-          "Text": "(Once per phase, per unit)\nWhen you target this unit with the Fire Overwatch stratagem, this unit's snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved."
+          "Title": "Sentinel Protocols (Once per phase, per unit)",
+          "Text": "When you target this unit with the Fire Overwatch stratagem, this unit's snap shooting attacks hit on unmodified hit rolls of 4+ until that stratagem is resolved."
         }
       ],
       "Infos": [],
