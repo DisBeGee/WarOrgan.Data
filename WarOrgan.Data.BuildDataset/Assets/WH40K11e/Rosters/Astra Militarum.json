@@ -2793,6 +2793,10 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -14840,6 +14844,10 @@
         {
           "Title": "Orders",
           "Text": "This OFFICER can issue up to 2 Orders to SQUADRON units."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -20062,6 +20070,10 @@
         {
           "Title": "Orders",
           "Text": "This OFFICER can issue up to 2 Orders to SQUADRON units."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -24388,6 +24400,10 @@
         {
           "Title": "Orders",
           "Text": "This OFFICER can issue up to 2 Orders to REGIMENT, SQUADRON or TITANIC units."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -25219,6 +25235,10 @@
         {
           "Title": "Orders",
           "Text": "This OFFICER can issue up to 3 Orders to REGIMENT units."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -25451,6 +25471,10 @@
         {
           "Title": "Orders",
           "Text": "This OFFICER can issue up to 3 Orders to:\n- REGIMENT units\n- SQUADRON units\n- TITANIC units."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -29641,12 +29665,16 @@
           "Text": "While this model is leading a unit, that unit can be affected by up to two different Orders at the same time."
         },
         {
-          "Title": "Tactical Genius",
-          "Text": "Once per battle round, one friendly REGIMENT unit within 12\" of this model can be targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
         {
           "Title": "Orders",
           "Text": "This OFFICER can issue up to 3 Orders to REGIMENT units."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
