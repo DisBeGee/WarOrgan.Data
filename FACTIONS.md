@@ -18,31 +18,33 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 | Imperial Knights | 22/22 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 (89%) |
 | Space Marines | 73/73 (100%) | 72/72 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 14/17 (82%) |
 | Black Templars | 16/16 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 5/10 (50%) |
-| Blood Angels | 15/15 (100%) | 8/8 (100%) | ✅ | ❌ | ❌ | ❌ | ✅ | 6/9 (67%) |
-| Dark Angels | 16/16 (100%) | 2/2 (100%) | ✅ | ❌ | ❌ | ❌ | ✅ | 7/10 (70%) |
-| Deathwatch | 10/10 (100%) | 0/0 (n/a) | ❌ | ❌ | ❌ | ❌ | ✅ | 12/12 (100%) |
+| Blood Angels | 15/15 (100%) | 8/8 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 6/9 (67%) |
+| Dark Angels | 16/16 (100%) | 2/2 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/10 (70%) |
+| Deathwatch | 10/10 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 12/12 (100%) |
 | Imperial Fists | 2/2 (100%) | 1/1 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 (89%) |
 | Iron Hands | 2/2 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 (89%) |
 | Raven Guard | 2/2 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/9 (78%) |
 | Salamanders | 2/2 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/9 (78%) |
-| Space Wolves | 20/20 (100%) | 14/14 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 7/11 (64%) |
+| Space Wolves | 20/20 (100%) | 14/14 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/11 (64%) |
 | Ultramarines | 8/8 (100%) | 8/8 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 10/12 (83%) |
 | White Scars | 2/2 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 9/9 (100%) |
 | Chaos Space Marines | 58/58 (100%) | 26/26 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 19/20 (95%) |
 | Chaos Daemons | 56/56 (100%) | 12/12 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/9 (33%) |
 | Chaos Knights | 20/20 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/9 (44%) |
 | Death Guard | 30/30 (100%) | 11/11 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 10/11 (91%) |
-| Emperor's Children | 18/18 (100%) | 0/0 (n/a) | ❌ | ✅ | ✅ | ✅ | ✅ | 7/8 (88%) |
+| Emperor's Children | 18/18 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/8 (88%) |
 | Thousand Sons | 29/29 (100%) | 2/2 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/8 (38%) |
 | World Eaters | 25/25 (100%) | 2/2 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/9 (33%) |
 | Aeldari | 76/76 (100%) | 21/21 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/12 (58%) |
-| Drukhari | 23/23 (100%) | 7/7 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/9 (33%) |
+| Drukhari | 23/23 (100%) | 7/7 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/9 (33%) |
 | Leagues of Votann | 22/22 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 (100%) |
 | Necrons | 52/52 (100%) | 12/12 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 (89%) |
 | Orks | 55/55 (100%) | 15/15 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 10/13 (77%) |
 | T'au Empire | 43/43 (100%) | 20/20 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 9/11 (82%) |
 
 ## Status notes
+
+- Ledger: Blood Angels, Dark Angels, Deathwatch, Space Wolves, Emperor's Children and Drukhari army rules, detachments, disposition and enhancements are marked audited, matching their closed audit issues (Blood Angels 112-116, Dark Angels 120-123, Deathwatch 127-131, Space Wolves 167-171, Emperor's Children 216, Drukhari 240-242). Detachments 11-19 of the chapter rosters are covered by the Space Marines detachment audits (issues 97-100), and detachments 1-10 for Blood Angels, Dark Angels, Deathwatch and Space Wolves were closed after spot-checks in 1.5.40 rather than line-by-line review. Space Wolves Curse of the Wulfen effects and Adeptus Astartes enhancement eligibility stay rule text only (issues 350, 352).
 
 - 1.6.3: the remaining December 2026 balance update items (issues 418, 421-445): Strategic Commander, Tactical Leader and Transhuman Strategist abilities; new Blood Angels Chaplain with Jump Pack, Damned Legionnaires and Aquila Kill Team datasheets; wargear costs, compositions and rules listed in the changelog. Some GW limits that the data cannot express (e.g. shared per-unit caps across model lines) allow extra loadouts rather than block valid ones. App testing pending.
 
