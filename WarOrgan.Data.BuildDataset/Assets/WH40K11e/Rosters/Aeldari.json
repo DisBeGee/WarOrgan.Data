@@ -19789,8 +19789,9 @@
             "Wargear": [
               {
                 "InitialWargear": [
-                  "scattershield",
-                  "titanic ghostglaive"
+                  "titanic ghostglaive - strike",
+                  "titanic ghostglaive - sweep",
+                  "scattershield"
                 ],
                 "Options": [
                   {
@@ -20049,69 +20050,64 @@
           "DisplayName": "Melee Weapons",
           "Weapons": [
             {
-              "Id": "titanic ghostglaive",
-              "DisplayName": "Titanic Ghostglaive",
+              "Id": "titanic ghostglaive - strike",
+              "DisplayName": "Titanic Ghostglaive - Strike",
               "Flags": "None",
-              "Profiles": [
+              "Stats": [
                 {
-                  "Name": "Strike",
-                  "Flags": "None",
-                  "Stats": [
-                    {
-                      "Id": "Range",
-                      "Value": "Melee"
-                    },
-                    {
-                      "Id": "A",
-                      "Value": "5"
-                    },
-                    {
-                      "Id": "WS",
-                      "Value": "3+"
-                    },
-                    {
-                      "Id": "S",
-                      "Value": "16"
-                    },
-                    {
-                      "Id": "AP",
-                      "Value": "-3"
-                    },
-                    {
-                      "Id": "D",
-                      "Value": "6"
-                    }
-                  ]
+                  "Id": "Range",
+                  "Value": "Melee"
                 },
                 {
-                  "Name": "Sweep",
-                  "Flags": "None",
-                  "Stats": [
-                    {
-                      "Id": "Range",
-                      "Value": "Melee"
-                    },
-                    {
-                      "Id": "A",
-                      "Value": "15"
-                    },
-                    {
-                      "Id": "WS",
-                      "Value": "3+"
-                    },
-                    {
-                      "Id": "S",
-                      "Value": "8"
-                    },
-                    {
-                      "Id": "AP",
-                      "Value": "-2"
-                    },
-                    {
-                      "Id": "D",
-                      "Value": "2"
-                    }
-                  ]
+                  "Id": "A",
+                  "Value": "5"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "16"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "6"
+                }
+              ]
+            },
+            {
+              "Id": "titanic ghostglaive - sweep",
+              "DisplayName": "Titanic Ghostglaive - Sweep",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "15"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
                 }
               ]
             }
