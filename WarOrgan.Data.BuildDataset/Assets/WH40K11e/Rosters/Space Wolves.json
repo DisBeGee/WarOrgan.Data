@@ -2632,7 +2632,7 @@
           {
             "Key": "storm shield",
             "DisplayName": "Storm shield",
-            "Cost": 5,
+            "Cost": 10,
             "GrantsAbilities": [
               "Storm Shield"
             ]
