@@ -3860,7 +3860,7 @@
         },
         {
           "Title": "Relic Shield",
-          "Text": "Add 1 to the bearer's Wounds characteristic."
+          "Text": "This model has +1 W."
         }
       ],
       "LeaderInfo": {
@@ -5616,7 +5616,7 @@
         },
         {
           "Title": "Relic Shield",
-          "Text": "Add 1 to the bearer's Wounds characteristic."
+          "Text": "This model has +1 W."
         }
       ],
       "LeaderInfo": {
@@ -6230,7 +6230,7 @@
         },
         {
           "Title": "Relic Shield",
-          "Text": "Add 1 to the bearer's Wounds characteristic."
+          "Text": "This model has +1 W."
         }
       ],
       "LeaderInfo": {
