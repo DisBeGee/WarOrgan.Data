@@ -1107,7 +1107,7 @@
           "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
-          "Title": "Chief Librarian (Psyker level 3)",
+          "Title": "Chief Librarian (psyker level 3)",
           "Text": "This model has the psychic abilities listed in the Psychic Abilities section."
         }
       ],
@@ -1395,7 +1395,7 @@
           "Text": "At the start of the Fight phase, each enemy unit within 6\" of this model makes a battle-shock roll, with -1 to that battle-shock roll."
         },
         {
-          "Title": "Lord Regent of the Imperium Nihilus",
+          "Title": "Warden of the Imperium Nihilus",
           "Text": "The assault doctrine and tactical doctrine are active for this unit in addition to any other combat doctrine."
         }
       ],
