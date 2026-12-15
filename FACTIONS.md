@@ -13,12 +13,12 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 | Adepta Sororitas | 33/33 (100%) | 5/5 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 (100%) |
 | Adeptus Custodes | 29/29 (100%) | 7/7 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/3 (67%) |
 | Adeptus Mechanicus | 34/34 (100%) | 4/4 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 6/8 (75%) |
-| Agents of the Imperium | 28/28 (100%) | 11/11 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/6 (33%) |
+| Agents of the Imperium | 29/29 (100%) | 10/10 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/6 (33%) |
 | Grey Knights | 26/26 (100%) | 5/5 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/8 (88%) |
 | Imperial Knights | 22/22 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 (89%) |
-| Space Marines | 72/72 (100%) | 72/72 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 14/17 (82%) |
+| Space Marines | 73/73 (100%) | 72/72 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 14/17 (82%) |
 | Black Templars | 16/16 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 5/10 (50%) |
-| Blood Angels | 14/14 (100%) | 8/8 (100%) | ✅ | ❌ | ❌ | ❌ | ✅ | 6/9 (67%) |
+| Blood Angels | 15/15 (100%) | 8/8 (100%) | ✅ | ❌ | ❌ | ❌ | ✅ | 6/9 (67%) |
 | Dark Angels | 16/16 (100%) | 2/2 (100%) | ✅ | ❌ | ❌ | ❌ | ✅ | 7/10 (70%) |
 | Deathwatch | 10/10 (100%) | 0/0 (n/a) | ❌ | ❌ | ❌ | ❌ | ✅ | 12/12 (100%) |
 | Imperial Fists | 2/2 (100%) | 1/1 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 (89%) |
@@ -35,7 +35,7 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 | Emperor's Children | 18/18 (100%) | 0/0 (n/a) | ❌ | ✅ | ✅ | ✅ | ✅ | 7/8 (88%) |
 | Thousand Sons | 29/29 (100%) | 2/2 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/8 (38%) |
 | World Eaters | 25/25 (100%) | 2/2 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/9 (33%) |
-| Aeldari | 65/76 (86%) | 21/21 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/12 (58%) |
+| Aeldari | 76/76 (100%) | 21/21 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/12 (58%) |
 | Drukhari | 23/23 (100%) | 7/7 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/9 (33%) |
 | Leagues of Votann | 22/22 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 (100%) |
 | Necrons | 52/52 (100%) | 12/12 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 (89%) |
@@ -44,11 +44,15 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
+- 1.6.3: the remaining December 2026 balance update items (issues 418, 421-445): Strategic Commander, Tactical Leader and Transhuman Strategist abilities; new Blood Angels Chaplain with Jump Pack, Damned Legionnaires and Aquila Kill Team datasheets; wargear costs, compositions and rules listed in the changelog. Some GW limits that the data cannot express (e.g. shared per-unit caps across model lines) allow extra loadouts rather than block valid ones. App testing pending.
+
+- 1.6.2: Aeldari: 11 Ynnari datasheets are available in Devoted of Ynnead (issue 404). Drukhari: Reaper's Wager can take Harlequins allies up to 50% of the army's points. The other eight detachments can take Harlequins and Corsairs allies up to 25% (issue 319). App testing pending.
+
 - All factions: 1.6.1 applies most December 2026 rules changes (stratagems, enhancement text, abilities, weapon profiles, wargear costs; issues 410-413) and corrects Space Marines larger-size points (issue 414) and Agents native points (issue 415). Pending: Strategic Commander / Tactical Leader abilities, new datasheets and the skipped items on issues 410-413. Spot-checked in app only.
 
 - All factions: 1.6.0 applies the December 2026 points (unit, extra-copy, enhancement and Detachment Point costs) from GW app data 1008 (issues 405-408). Left for review: 13 Space Marines unit sizes that already differed from GW, and Imperial Navy Breachers and Vigilant Squad (two GW prices). December wargear option costs, rules, stratagems and weapon profiles are pending (issues 405-409). Untested in app.
 
-- Aeldari: 1.5.55 adds the eight Harlequins datasheets, allowed in any Aeldari army through the Harlequins faction keyword (issue 364). Points are pre-December; Troupe pistol swaps allow up to four each at any size. The 11 Ynnari datasheets are pending (issue 404). Untested in app.
+- Aeldari: 1.5.55 adds the eight Harlequins datasheets, allowed in any Aeldari army through the Harlequins faction keyword (issue 364). Points are pre-December; Troupe pistol swaps allow up to four each at any size. The 11 Ynnari datasheets were added in 1.6.2. Untested in app.
 
 - Wargear: 1.5.54 lets legal duplicate weapon swaps be selected through per-slot wargear keys across 14 factions (issues 384, 385, 387-398, 400, 403). Unverified loadouts are allowed rather than blocked; Incubi shrine tokens stay limited (issue 398). Untested in app.
 

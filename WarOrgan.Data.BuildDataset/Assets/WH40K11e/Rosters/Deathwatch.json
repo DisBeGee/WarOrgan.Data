@@ -2405,7 +2405,7 @@
             {
               "Id": "plasma incinerator - standard",
               "DisplayName": "Plasma incinerator - Standard",
-              "Keywords": "Assault, Heavy",
+              "Keywords": "Assault, Rapid Fire 1",
               "Flags": "None",
               "Stats": [
                 {
@@ -2430,14 +2430,14 @@
                 },
                 {
                   "Id": "D",
-                  "Value": "1"
+                  "Value": "2"
                 }
               ]
             },
             {
               "Id": "plasma incinerator - supercharge",
               "DisplayName": "Plasma incinerator - Supercharge",
-              "Keywords": "Assault, Hazardous, Heavy",
+              "Keywords": "Assault, Hazardous, Rapid Fire 1",
               "Flags": "None",
               "Stats": [
                 {
@@ -2550,7 +2550,7 @@
                 },
                 {
                   "Id": "S",
-                  "Value": "4"
+                  "Value": "5"
                 },
                 {
                   "Id": "AP",
@@ -5104,8 +5104,8 @@
           },
           {
             "Limit": {
-              "Min": 4,
-              "Max": 4
+              "Min": 5,
+              "Max": 5
             },
             "ModelName": "Heavy Intercessor",
             "StatlineRef": "Kill Team Heavy Intercessor w/ Jump Pack",
@@ -5118,7 +5118,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 4,
+                    "Max": 5,
                     "Replaces": [
                       "assault bolters"
                     ],
@@ -5137,8 +5137,8 @@
           },
           {
             "Limit": {
-              "Min": 5,
-              "Max": 5
+              "Min": 4,
+              "Max": 4
             },
             "ModelName": "Intercessor",
             "StatlineRef": "Kill Team Sergeant w/ Jump Pack",
@@ -5685,6 +5685,10 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
           "Title": "Tactical Instinct",
           "Text": "This unit's attacks have [Sustained Hits 1]."
         },
@@ -5876,6 +5880,10 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Strategic Knowledge",

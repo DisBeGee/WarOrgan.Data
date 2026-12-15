@@ -42,6 +42,10 @@
           "Text": "Each time this model makes an attack that targets a VEHICLE, improve the Strength and Damage characteristics of that attack by 1. If that attack targets a FORTIFICATION, improve the Strength and Damage characteristics of that attack by 2 instead."
         },
         {
+          "Title": "A Class of Their Own",
+          "Text": "This unit cannot be given an enhancement, unless otherwise stated."
+        },
+        {
           "Title": "Damaged: 1-10 Wounds Remaining",
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
@@ -52,6 +56,10 @@
         {
           "Title": "Conversion (twin conversion beam cannon)",
           "Text": "Each time an attack is made with this weapon, if the target is more than 24\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -64,7 +72,7 @@
         "Knight Asterius",
         "Acastus",
         "Frame",
-        "Other Datasheets"
+        "Character"
       ],
       "CoreAbilities": [
         "Invulnerable Save",
@@ -347,6 +355,18 @@
         {
           "Title": "Damaged: 1-10 Wounds Remaining",
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Bastion of Firepower",
+          "Text": "Each time this model Remains Stationary, until the end of the turn, ranged weapons equipped by this model have the [LETHAL HITS] ability."
+        },
+        {
+          "Title": "A Class of Their Own",
+          "Text": "This unit cannot be given an enhancement, unless otherwise stated."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -359,7 +379,7 @@
         "Acastus",
         "Knight Porphyrion",
         "Frame",
-        "Other Datasheets"
+        "Character"
       ],
       "CoreAbilities": [
         "Invulnerable Save",
@@ -1703,8 +1723,8 @@
           "Text": "Once per battle, at the start of any phase, you can select one friendly IMPERIUM unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked."
         },
         {
-          "Title": "Legendary Freeblade",
-          "Text": "Once per turn, when you target this model with a stratagem, you may reduce the CP cost of that use of that stratagem by 1CP."
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
         {
           "Title": "Invulnerable Save (5+*)",
@@ -1717,6 +1737,10 @@
         {
           "Title": "Using Sir Hekhtur",
           "Text": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed TRANSPORT and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -2098,6 +2122,10 @@
         {
           "Title": "Invulnerable Save (5+*)",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -2356,6 +2384,10 @@
         {
           "Title": "Damaged: 1-10 Wounds Remaining",
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -2681,6 +2713,10 @@
         {
           "Title": "Invulnerable Save (5+*)",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -2904,6 +2940,10 @@
         {
           "Title": "Damaged: 1-10 Wounds Remaining",
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -3160,6 +3200,10 @@
         {
           "Title": "Ion Aegis (Aura)",
           "Text": "Friendly ARMIGER units within 6\" of this unit have Feel No Pain 6+."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -3571,6 +3615,10 @@
         {
           "Title": "Damaged: 1-9 Wounds Remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -4028,6 +4076,10 @@
         {
           "Title": "Conversion (conversion beam obliterator)",
           "Text": "Each time an attack is made with this weapon, if the target is more than 18\" away from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -4843,6 +4895,10 @@
         {
           "Title": "Damaged: 1-9 Wounds Remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -5332,6 +5388,10 @@
         {
           "Title": "Damaged: 1-9 Wounds Remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -5808,6 +5868,10 @@
         {
           "Title": "Damaged: 1-9 Wounds Remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -6317,6 +6381,10 @@
         {
           "Title": "Damaged: 1-9 Wounds Remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -6860,6 +6928,10 @@
         {
           "Title": "Ion Aegis (Aura)",
           "Text": "Friendly ARMIGER units within 6\" of this unit have Feel No Pain 6+."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -7240,6 +7312,10 @@
         {
           "Title": "Damaged: 1-9 Wounds Remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -7738,6 +7814,10 @@
         {
           "Title": "Damaged: 1-9 Wounds Remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -8105,6 +8185,10 @@
         {
           "Title": "Damaged: 1-9 Wounds Remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],

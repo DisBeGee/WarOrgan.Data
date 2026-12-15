@@ -42,6 +42,10 @@
           "Text": "Each time this model makes an attack that targets a VEHICLE, improve the Strength and Damage characteristics of that attack by 1 (if that attack targets a FORTIFICATION, improve the Strength and Damage characteristics of that attack by 2 instead)."
         },
         {
+          "Title": "A Class of Their Own",
+          "Text": "This unit cannot be given an enhancement, unless otherwise stated."
+        },
+        {
           "Title": "Damaged: 1-10 wounds remaining",
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
@@ -52,6 +56,10 @@
         {
           "Title": "Conversion (twin conversion beam cannon)",
           "Text": "Each time an attack is made with this weapon, if the target is more than 24\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -64,7 +72,7 @@
         "Acastus",
         "Knight Asterius",
         "Frame",
-        "Other Datasheets"
+        "Character"
       ],
       "CoreAbilities": [
         "Invulnerable Save",
@@ -345,12 +353,20 @@
           "Text": "Each time this model Remains Stationary, until the end of the turn, ranged weapons equipped by this model have the [LETHAL HITS] ability."
         },
         {
+          "Title": "A Class of Their Own",
+          "Text": "This unit cannot be given an enhancement, unless otherwise stated."
+        },
+        {
           "Title": "Damaged: 1-10 wounds remaining",
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -363,7 +379,7 @@
         "Acastus",
         "Knight Porphyrion",
         "Frame",
-        "Other Datasheets"
+        "Character"
       ],
       "CoreAbilities": [
         "Invulnerable Save",
@@ -679,6 +695,10 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -940,6 +960,10 @@
         {
           "Title": "Damaged: 1-10 wounds remaining",
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -1270,6 +1294,10 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -1498,6 +1526,10 @@
         {
           "Title": "Damaged: 1-10 wounds remaining",
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -1745,6 +1777,10 @@
         {
           "Title": "Damaged: 1-9 Wounds Remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -2118,6 +2154,10 @@
         {
           "Title": "Damaged: 1-9 wounds remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -2478,6 +2518,10 @@
         {
           "Title": "Damaged: 1-9 wounds remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -2767,6 +2811,10 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -3245,6 +3293,10 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -3826,6 +3878,10 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -4130,6 +4186,10 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -4427,7 +4487,7 @@
         },
         {
           "Title": "Infernal Aegis (Aura)",
-          "Text": "While a friendly WAR DOG model is within 6\" of this model, that WAR DOG model has the Benefit of Cover."
+          "Text": "Friendly WAR DOG units within 6\" of this unit have Feel No Pain 6+."
         },
         {
           "Title": "Bastion of Corruption",
@@ -4440,6 +4500,10 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],

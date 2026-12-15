@@ -1668,6 +1668,10 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
           "Title": "High King of Fenris",
           "Text": "(Once per battle round, per unit)\nIn your Movement phase, select up to one friendly ADEPTUS ASTARTES unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is."
         },
@@ -2402,6 +2406,10 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
           "Title": "War Howl",
           "Text": "- While this model is attached to a Blood Claws unit, this unit's melee attacks have +1 S and [SUSTAINED HITS 1].\n- While this model is attached to a Wolf Guard Headtakers unit, when this unit is selected to make an advance move, that advance move does not prevent this unit from being eligible to declare a charge."
         },
@@ -2570,8 +2578,8 @@
         "ModelCompositions": [
           {
             "Limit": {
-              "Min": 3,
-              "Max": 6
+              "Min": 2,
+              "Max": 5
             },
             "ModelName": "Thunderwolf",
             "StatlineRef": "Thunderwolf Cavalry",
@@ -2585,17 +2593,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 6,
-                    "Options": [
-                      {
-                        "Items": [
-                          "terminator honours upgrade"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 6,
+                    "Max": 5,
                     "Replaces": [
                       "bolt pistol"
                     ],
@@ -2626,13 +2624,72 @@
                 ]
               }
             ]
+          },
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Thunderwolf Cavalry Pack Leader",
+            "StatlineRef": "Thunderwolf Cavalry",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "wolf guard weapon",
+                  "teeth and claws",
+                  "bolt pistol"
+                ],
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "terminator honours upgrade"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "bolt pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "boltgun",
+                          "storm shield"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "PerXModels": 3,
+                    "Replaces": [
+                      "bolt pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "plasma pistol (supercharge)",
+                          "plasma pistol (standard)"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "WargearDefinitions": [
           {
             "Key": "storm shield",
             "DisplayName": "Storm shield",
-            "Cost": 5,
+            "Cost": 10,
             "GrantsAbilities": [
               "Storm Shield"
             ]

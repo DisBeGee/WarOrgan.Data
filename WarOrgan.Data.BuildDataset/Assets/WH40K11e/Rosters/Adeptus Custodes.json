@@ -4078,7 +4078,7 @@
           {
             "Key": "praesidium shield",
             "DisplayName": "Praesidium Shield",
-            "Cost": 25,
+            "Cost": 35,
             "GrantsAbilities": [
               "Praesidium Shield"
             ]

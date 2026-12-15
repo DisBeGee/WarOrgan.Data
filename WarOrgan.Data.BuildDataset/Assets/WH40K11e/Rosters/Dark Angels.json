@@ -35,6 +35,10 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
           "Title": "Exemplar of Hate",
           "Text": "This unit's melee attacks can re-roll hit rolls."
         },
@@ -266,6 +270,10 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
           "Title": "Supreme Grand Master",
           "Text": "This unit's attacks have [SUSTAINED HITS 1]."
         },
@@ -472,6 +480,10 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Grand Master of the Deathwing",
@@ -2451,6 +2463,10 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
           "Title": "Intractable Will",
           "Text": "In the Fight phase, when a model in this unit is destroyed, if this unit has not been selected to fight this phase, roll one D6:\n\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
         },
@@ -2648,12 +2664,8 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Invulnerable Save",
-          "Text": "This model has a 3+ invulnerable save."
-        },
-        {
-          "Title": "Primarch of the First Legion",
-          "Text": "At the start of your Command phase, select two Primarch of the First Legion abilities. Until the start of your next Command phase, this model has those abilities."
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "The Emperor's Shield",
@@ -2666,6 +2678,10 @@
         {
           "Title": "Master Strategist",
           "Text": "In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase, in addition to any other combat doctrine."
+        },
+        {
+          "Title": "Primarch of the First Legion",
+          "Text": "At the start of your Command phase, you can select up to two of the abilities in the Primarch of the First Legion section. Until the start of your next Command phase, this model has those abilities.\n\n\nMist-wreathed Shadow Realms\nIn your Command phase, if this unit is unengaged, you can use this ability. If you do:\n▫ Place this unit in strategic reserves.\n▫ This unit can make an ingress move in your next Movement phase (including in your first turn).\n\n\nMartial Exemplar\nWhile a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit's melee attacks can:\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1.\n\n\nNo Hiding from the Watchers\nWhile a friendly ADEPTUS ASTARTES unit is within 6\" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds."
         }
       ],
       "Infos": [],
@@ -2679,10 +2695,8 @@
         "Mobile"
       ],
       "CoreAbilities": [
-        "Invulnerable Save",
         "Deep Strike",
-        "Fights First",
-        "Feel No Pain 4+*"
+        "Fights First"
       ],
       "FactionKeywords": [
         "Dark Angels",
@@ -2703,10 +2717,6 @@
             {
               "Id": "Sv",
               "Value": "2+"
-            },
-            {
-              "Id": "Inv",
-              "Value": "3+"
             },
             {
               "Id": "W",
@@ -4534,6 +4544,10 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Grand Master of the Ravenwing",
