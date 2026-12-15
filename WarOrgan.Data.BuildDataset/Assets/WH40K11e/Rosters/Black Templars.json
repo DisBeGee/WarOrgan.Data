@@ -696,8 +696,8 @@
           "Text": "n the Fight phase, you can use this ability. If you do, when a model in this unit is destroyed, if this unit has not been selected to fight this phase, roll one D6:\n- On a 4+, do not remove this model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield."
         },
         {
-          "Title": "Martial Honour",
-          "Text": "(Once per battle, per unit) If this unit's melee attacks destroyed an enemy unit this phase, you can use this ability. If you do, until the end of the battle, this model has +5 OC."
+          "Title": "Martial Honour (Once per battle, per unit)",
+          "Text": "If this unit's melee attacks destroyed an enemy unit this phase, you can use this ability. If you do, until the end of the battle, this model has +5 OC."
         },
         {
           "Title": "Support",
