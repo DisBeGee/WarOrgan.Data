@@ -255,14 +255,24 @@
               {
                 "InitialWargear": [
                   "lion's wrath",
-                  "the sword of secrets"
+                  "the sword of secrets",
+                  "the lion helm"
                 ],
                 "Options": []
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "the lion helm",
+            "DisplayName": "The Lion Helm",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "The Lion Helm"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -287,7 +297,7 @@
         },
         {
           "Title": "The Lion Helm",
-          "Text": "This unit has a 4+ InSv"
+          "Text": "This unit has 4+ InSv."
         }
       ],
       "LeaderInfo": {
