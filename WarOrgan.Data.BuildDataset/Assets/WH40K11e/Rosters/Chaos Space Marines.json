@@ -38,8 +38,12 @@
           "Text": "In your Command phase, select one Warmaster ability. Until the start of your next Command phase, this model has that ability."
         },
         {
-          "Title": "Dark Destiny",
-          "Text": "Each time this model makes a Dark Pact and does not fail the resulting leadership roll, if the result of that roll was 7+, you gain 1CP."
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         }
       ],
       "LeaderInfo": {
@@ -2126,8 +2130,8 @@
           "Text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, improve the Strength, Attacks, Armour Penetration and Damage characteristics of melee weapons equipped by this model by 1."
         },
         {
-          "Title": "Lord of Chaos",
-          "Text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
         {
           "Title": "Khorne",
@@ -2144,6 +2148,10 @@
         {
           "Title": "Tzeentch",
           "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -2602,8 +2610,8 @@
           "Text": "Each time an attack is allocated to this model, halve the Damage characteristic of that attack."
         },
         {
-          "Title": "Lord of Chaos",
-          "Text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
         {
           "Title": "Khorne",
@@ -2620,6 +2628,10 @@
         {
           "Title": "Tzeentch",
           "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -3075,8 +3087,8 @@
           "Text": "While this model is leading a unit, each time that unit Piles In or Consolidates, each model in that unit can move up to 6\" instead of up to 3\"."
         },
         {
-          "Title": "Lord of Chaos",
-          "Text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
         {
           "Title": "Khorne",
@@ -3093,6 +3105,10 @@
         {
           "Title": "Tzeentch",
           "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -11339,6 +11355,10 @@
         {
           "Title": "Herald of the Apocalypse (Aura)",
           "Text": "While an enemy unit is within 6\" of this model, in the Battle-shock step of your opponent’s Command phase, if that enemy unit is below its Starting Strength, it must take a Battle-shock test. This ability cannot cause a unit to take two Battle-shock tests in the same phase."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -13678,6 +13698,10 @@
         {
           "Title": "Tzeentch",
           "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -14014,6 +14038,10 @@
         {
           "Title": "Tzeentch",
           "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -14228,6 +14256,10 @@
         {
           "Title": "Hamadrya’s Knowledge (Psychic)",
           "Text": "Once per battle round, when an enemy unit ends a Normal, Advance or Fall Back move within 8\" of this model’s unit, if this model’s unit is not within Engagement Range of one or more enemy units, it can make a Normal move of up to D3+3\"."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -15173,6 +15205,10 @@
         {
           "Title": "Architect of Ruin",
           "Text": "At the start of the battle, select one unit in your opponent’s army to be this model’s hated foe. Each time this model makes an attack that targets its hated foe, you can re-roll the Wound roll. Each time this model’s hated foe is destroyed, you can select a new unit from your opponent’s army to be its hated foe."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -16628,6 +16664,10 @@
         {
           "Title": "Tzeentch",
           "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -23506,6 +23546,10 @@
         {
           "Title": "Tzeentch",
           "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -25870,6 +25914,10 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],

@@ -2337,12 +2337,16 @@
           "Text": "While this model is within 3\" of one or more friendly DEATH GUARD INFANTRY units, this model has the Lone Operative ability."
         },
         {
-          "Title": "Fevered Strategist",
-          "Text": "Once per Battle Round, one model from your army with this ability can use it when a friendly DEATH GUARD unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that Stratagem by 1CP."
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
         {
           "Title": "Miasma of Pestilence (Aura)",
           "Text": "While a friendly DEATH GUARD unit is within 6\" of this model, each time a ranged attack targets that unit, models in that unit have the Benefit of Cover against that attack."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -2559,6 +2563,10 @@
         {
           "Title": "Enfeebling Miasma (Aura)",
           "Text": "While an enemy unit (excluding *MONSTERS and VEHICLES) is within 6\" of this model, each time that unit is selected to Fall Back, models in that enemy unit must take Desperate Escape tests. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those Desperate Escape tests."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -5089,6 +5097,10 @@
         {
           "Title": "Unholy Resilience",
           "Text": "(Once per battle, per unit) When a friendly model with this ability is destroyed, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was destroyed, unengaged, with 3 wounds remaining."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -5276,6 +5288,10 @@
         {
           "Title": "Shroud of Disease",
           "Text": "While this model is leading a unit, that unit cannot be targeted by ranged attacks unless the attacking unit is within 18\"."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -5497,6 +5513,10 @@
         {
           "Title": "Blight Bombardment",
           "Text": "At the start of your Shooting phase, select one enemy unit within 30\" of and visible to this model. Until the end of the phase, each time a friendly DEATH GUARD unit makes a ranged attack that targets that unit, re-roll a Hit roll of 1 (if that attack is made with a Blast weapon, you can re-roll the Hit roll instead)."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -6084,6 +6104,10 @@
         {
           "Title": "Damaged: 1-6 wounds remaining",
           "Text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -8496,6 +8520,10 @@
         {
           "Title": "Eater Plague (Psychic)",
           "Text": "In your Shooting phase, you can select one enemy unit within 18\" of and visible to this PSYKER (excluding units with the Lone Operative ability that are not part of an Attached unit and are not within 12\" of this PSYKER and roll one D6: on a 1, this PSYKER's unit suffers D3 mortal wounds; on a 2-5, that enemy unit suffers D6 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {

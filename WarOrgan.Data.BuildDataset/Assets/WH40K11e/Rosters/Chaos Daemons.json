@@ -50,6 +50,10 @@
         {
           "Title": "Disciples of Be'lakor",
           "Text": "- This unit has the Dark Pacts army rule, and can use it as described in _Codex: Chaos Space Marines_, even though your Army Faction is not Heretic Astartes. If this unit is Be’lakor, it automatically passes the Leadership test required for Dark Pacts.\n- Shadow Legion Heretic Astartes models in this unit have the Deep Strike ability."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -1049,6 +1053,10 @@
         {
           "Title": "Murderer's Cowl",
           "Text": "This unit is eligible to shoot and declare a charge in a turn in which it Advanced."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -4642,6 +4650,10 @@
         {
           "Title": "Gloam Rot",
           "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -5643,8 +5655,8 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "One Head Looks Forward",
-          "Text": "At the end of your Command phase, if this model is on the battlefield, take a Leadership test for this model; if that test is passed, you gain 1CP."
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "One Head Looks Back (Aura)",
@@ -5657,6 +5669,10 @@
         {
           "Title": "Greater Daemon of Tzeentch (Aura)",
           "Text": "While a friendly TZEENTCH LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
+        },
+        {
+          "Title": "Tactical Leader (Once per battle round, per army)",
+          "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         }
       ],
       "Infos": [],
@@ -6136,6 +6152,10 @@
         {
           "Title": "Shining aegis",
           "Text": "The bearer has a Save Characteristic of 3+."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -6802,6 +6822,10 @@
         {
           "Title": "Penumbral Puppetry",
           "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -8552,6 +8576,10 @@
         {
           "Title": "Greater Daemon of Nurgle (Aura)",
           "Text": "While a friendly NURGLE LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -9153,6 +9181,10 @@
         {
           "Title": "Seductive Gambit",
           "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -9445,6 +9477,10 @@
         {
           "Title": "Greater Daemon of Khorne (Aura)",
           "Text": "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],

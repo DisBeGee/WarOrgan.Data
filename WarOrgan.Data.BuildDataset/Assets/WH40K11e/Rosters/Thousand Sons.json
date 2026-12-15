@@ -45,6 +45,10 @@
         {
           "Title": "Mortal Sorcery (Aura)",
           "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -2310,6 +2314,10 @@
         {
           "Title": "Mortal Sorcery (Aura)",
           "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -2563,6 +2571,10 @@
         {
           "Title": "Mortal Sorcery (Aura)",
           "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
@@ -3474,6 +3486,10 @@
         {
           "Title": "Mortal Sorcery (Aura)",
           "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -3743,6 +3759,10 @@
         {
           "Title": "Mortal Sorcery (Aura)",
           "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -5423,6 +5443,10 @@
         {
           "Title": "Mortal Sorcery (Aura)",
           "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [],
