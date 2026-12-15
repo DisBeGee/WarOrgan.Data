@@ -3847,6 +3847,10 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
           "Title": "Finest Hour",
           "Text": "(Once per battle, per unit): In the Fight phase, when this unit is selected to fight, you can use this ability. If you do, this model's melee attacks have:\n▪ +3 A\n▪ [DEVASTATING WOUNDS]."
         },
@@ -4242,6 +4246,10 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
           "Title": "Refuse to Yield",
           "Text": "Attacks allocated to this model have -1 D."
         },
@@ -4594,6 +4602,10 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
           "Title": "Tactical Fluidity",
           "Text": "(Once per battle round, per unit):\n▪ In your Shooting phase, when this unit has shot, if this unit is unengaged, this unit can make a normal move of up to D6\".\n▪ Or: At the end of your opponent's Fight phase if this unit is engaged, this unit can make a fall-back move of up to 6\"."
         },
@@ -4852,6 +4864,10 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Unstoppable Valour",
@@ -5197,6 +5213,10 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Into the Fray",
@@ -5581,6 +5601,10 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Angel's Wrath",

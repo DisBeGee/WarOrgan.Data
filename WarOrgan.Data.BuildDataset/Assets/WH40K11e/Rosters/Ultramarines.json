@@ -35,6 +35,10 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
           "Title": "Press the Attack",
           "Text": "This unit’s melee attacks have:\n\n\n- [Sustained Hits 1: non-Monster/Vehicle].\n- Or: If the assault doctrine is active for this unit, [Sustained Hits 1]."
         },
@@ -270,6 +274,10 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Knight Champion of Macragge",
@@ -529,6 +537,10 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Hood of Hellfire",
@@ -992,6 +1004,10 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
           "Title": "Master Tactician",
           "Text": "In your Movement phase, you can select one visible friendly ADEPTUS ASTARTES unit within 9\" of this model, and select one combat doctrine. That combat doctrine is active for that unit until the start of your next Command phase."
         },
@@ -1217,6 +1233,10 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Author of the Codex",
