@@ -251,8 +251,8 @@
           "Text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls."
         },
         {
-          "Title": "Ancient Tactician",
-          "Text": "(Once per turn, per army)\nWhen you target this unit with a stratagem, that use is -1CP"
+          "Title": "Ancient Tactician (Once per turn, per army)",
+          "Text": "When you target this unit with a stratagem, that use is -1CP"
         }
       ],
       "Infos": [],
@@ -885,7 +885,7 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Predatory Instinct",
+          "Title": "Predatory Instinct (Once per battle round, per unit)",
           "Text": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged, this unit can make a normal move of up to D6\"."
         },
         {
@@ -1672,8 +1672,8 @@
           "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
-          "Title": "High King of Fenris",
-          "Text": "(Once per battle round, per unit)\nIn your Movement phase, select up to one friendly ADEPTUS ASTARTES unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is."
+          "Title": "High King of Fenris (Once per battle round, per unit)",
+          "Text": "In your Movement phase, select up to one friendly ADEPTUS ASTARTES unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is."
         },
         {
           "Title": "Guile of the Wolf",
@@ -4973,7 +4973,7 @@
             "DisplayName": "Haywire Mine",
             "Cost": 0,
             "GrantsAbilities": [
-              "Haywire Mine"
+              "Haywire Mine (Once per battle, per unit)"
             ]
           }
         ]
@@ -4988,8 +4988,8 @@
           "Text": "While this unit is within 6\" of a friendly SPACE WOLVES CHARACTER MODEL (EXCLUDING WULFEN), if this unit is not battle-shocked, Hunting Wolf models have +1 OC."
         },
         {
-          "Title": "Haywire Mine",
-          "Text": "Haywire Mine (Once per battle, per unit)\nIn your Shooting phase, select up to one visible enemy unit within 6\" of this unit and roll one D6. On a 2+:\n\n\n- That enemy unit suffers D3 mortal wounds.\n- Or: If that enemy unit is a VEHICLE unit, that enemy unit suffers 2D3 mortal wounds."
+          "Title": "Haywire Mine (Once per battle, per unit)",
+          "Text": "In your Shooting phase, select up to one visible enemy unit within 6\" of this unit and roll one D6. On a 2+:\n\n\n- That enemy unit suffers D3 mortal wounds.\n- Or: If that enemy unit is a VEHICLE unit, that enemy unit suffers 2D3 mortal wounds."
         }
       ],
       "Infos": [],

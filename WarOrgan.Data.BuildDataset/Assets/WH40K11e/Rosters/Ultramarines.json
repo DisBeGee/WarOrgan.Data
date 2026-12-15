@@ -47,8 +47,8 @@
           "Text": "n the fight phase, when this model is destroyed, if this unit has not been selected to fight this phase, roll one D6:\n- On a 2+, do not remove this model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), this model is removed from the battlefield."
         },
         {
-          "Title": "Righteous Fury",
-          "Text": "(Once per battle, per army)\nIn the Fight phase, you can use this ability. If you do, this unit’s melee attacks have +1 S, and when this unit has fought:\n- This model heals D3 wounds.\n- Or: If this model destroyed an enemy model this phase, this model heals 2D3 wounds"
+          "Title": "Righteous Fury (Once per battle, per army)",
+          "Text": "In the Fight phase, you can use this ability. If you do, this unit’s melee attacks have +1 S, and when this unit has fought:\n- This model heals D3 wounds.\n- Or: If this model destroyed an enemy model this phase, this model heals 2D3 wounds"
         }
       ],
       "LeaderInfo": {
@@ -280,8 +280,8 @@
           "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
-          "Title": "Knight Champion of Macragge",
-          "Text": "(Once per phase, per army)\nIn your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged, this unit can make a normal move of up to 6\"."
+          "Title": "Knight Champion of Macragge (Once per phase, per army)",
+          "Text": "In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged, this unit can make a normal move of up to 6\"."
         },
         {
           "Title": "Honour or Death",
@@ -543,7 +543,7 @@
           "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
-          "Title": "Hood of Hellfire",
+          "Title": "Hood of Hellfire (Psychic)",
           "Text": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds."
         },
         {

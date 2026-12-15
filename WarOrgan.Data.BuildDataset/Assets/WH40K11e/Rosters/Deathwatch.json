@@ -5693,8 +5693,8 @@
           "Text": "This unit's attacks have [Sustained Hits 1]."
         },
         {
-          "Title": "Unstoppable Champion",
-          "Text": "(Once per battle, per army)\nAt the end of a phase in which this model is destroyed, roll one D6:\n\n\n- On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged with 3 wounds remaining."
+          "Title": "Unstoppable Champion (Once per battle, per army)",
+          "Text": "At the end of a phase in which this model is destroyed, roll one D6:\n\n\n- On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged with 3 wounds remaining."
         }
       ],
       "LeaderInfo": {

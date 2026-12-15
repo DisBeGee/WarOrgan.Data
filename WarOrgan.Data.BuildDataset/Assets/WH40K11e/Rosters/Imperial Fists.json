@@ -41,8 +41,8 @@
           "Text": "Attacks that target this unit have -1 to hit rolls."
         },
         {
-          "Title": "Rampart",
-          "Text": "(Once per battle, per army)\nAt the start of any phase, you can use this ability. If you do, this model has 2+ InSv until the end of the phase."
+          "Title": "Rampart (Once per battle, per army)",
+          "Text": "At the start of any phase, you can use this ability. If you do, this model has 2+ InSv until the end of the phase."
         }
       ],
       "LeaderInfo": {
