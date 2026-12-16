@@ -3683,6 +3683,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Endurant shield"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Model",
+                "Value": "4+"
+              }
             ]
           }
         ]
