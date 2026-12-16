@@ -6106,6 +6106,10 @@
           "Text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
+          "Title": "Supreme Commander",
+          "Text": "If this model is in your army, it must be your WARLORD."
+        },
+        {
           "Title": "Strategic Commander",
           "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
