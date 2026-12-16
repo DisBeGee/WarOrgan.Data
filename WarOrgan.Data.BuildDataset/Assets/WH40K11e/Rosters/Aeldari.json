@@ -13716,6 +13716,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Serpent Shield"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Unit",
+                "Value": "5+"
+              }
             ]
           }
         ]
@@ -19482,6 +19490,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Scattershield"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Model",
+                "Value": "4+"
+              }
             ]
           },
           {
@@ -19855,6 +19871,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Scattershield"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Model",
+                "Value": "4+"
+              }
             ]
           }
         ]
