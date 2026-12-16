@@ -32,8 +32,8 @@
                     "Options": [
                       {
                         "Items": [
-                          "fragstorm grenade launcher",
-                          "auto boltstorm gauntlets"
+                          "sergeant fragstorm grenade launcher",
+                          "sergeant auto boltstorm gauntlets"
                         ]
                       }
                     ]
@@ -93,6 +93,22 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "sergeant fragstorm grenade launcher",
+            "DisplayName": "Fragstorm grenade launcher",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "fragstorm grenade launcher"
+            ]
+          },
+          {
+            "Key": "sergeant auto boltstorm gauntlets",
+            "DisplayName": "Auto Boltstorm Gauntlets",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "auto boltstorm gauntlets"
+            ]
           }
         ]
       },
