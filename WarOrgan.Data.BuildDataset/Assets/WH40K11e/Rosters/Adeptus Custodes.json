@@ -5387,11 +5387,11 @@
         },
         {
           "Title": "Captain-General (Aura)",
-          "Text": "Friendly ADEPTUS CUSTODES UNITS (EXCLUDING MONSTER/VEHICLE units) within 6\" of this model can:\n- Re-roll hit rolls of 1\n- Re-roll wound rolls of 1"
+          "Text": "Friendly ADEPTUS CUSTODES units (excluding MONSTER/VEHICLE units) within 6\" of this model can:\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1."
         },
         {
-          "Title": "Moment Shackle",
-          "Text": "(Once per battle, per army)\nAt the start of any phase, you can select one of the following to take effect until the end of the phase:\n- This model’s Watcher’s Axe weapon has +3 A.\n- This model has 3+ InSv."
+          "Title": "Moment Shackle (Once per battle, per army)",
+          "Text": "At the start of any phase, you can select one of the following to take effect until the end of the phase:\n- This model’s Watcher’s Axe weapon has +3 A.\n- This model has 3+ InSv."
         },
         {
           "Title": "Supreme Commander",
