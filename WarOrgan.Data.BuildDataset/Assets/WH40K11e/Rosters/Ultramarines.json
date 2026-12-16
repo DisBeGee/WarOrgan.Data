@@ -548,7 +548,7 @@
         },
         {
           "Title": "Chief Librarian (psyker level 3)",
-          "Text": "This model has the psychic abilities listed in the Psychic Abilities section."
+          "Text": "This model has the psychic abilities listed in the Psychic Abilities section.\n\n\nPrescience (psychic level 2)\nIn your Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n- On a 1, this unit is battle-shocked.\n- This unit has +1 Sv until the start of your next turn.\n\n\nTelepathic Assault (psychic level 1)\nIn your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n- On a 1, this unit is battle-shocked.\n- Select one visible enemy unit within 24\" of this unit. That enemy unit suffers 2D3 mortal wounds."
         }
       ],
       "LeaderInfo": {
