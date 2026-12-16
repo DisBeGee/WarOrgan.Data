@@ -3971,6 +3971,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Scattershield"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Model",
+                "Value": "4+"
+              }
             ]
           },
           {
