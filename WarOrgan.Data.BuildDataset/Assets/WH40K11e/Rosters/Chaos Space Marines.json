@@ -38,6 +38,10 @@
           "Text": "In your Command phase, select one Warmaster ability. Until the start of your next Command phase, this model has that ability."
         },
         {
+          "Title": "Supreme Commander",
+          "Text": "If this model is in your army, it must be your WARLORD."
+        },
+        {
           "Title": "Strategic Commander",
           "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
