@@ -16300,11 +16300,11 @@
       "UnitAbilities": [
         {
           "Title": "Waaagh! Energy (psyker level 1)",
-          "Text": "This model has the psychic abilities listed in the Psychic Abilities section."
+          "Text": "This model has the psychic abilities listed in the Psychic Abilities section.\n\n\nDa Jump (psychic level 1, once per army, per battle round)\nIn your Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n- On a 1, this unit is battle-shocked.\n- Place this unit in strategic reserves.\n- This unit has Deep Strike.\n\n\nWarpath (psychic level 1)\nIn the Fight phase, when this unit is selected to fight, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n- On a 1, this unit is battle-shocked.\n- This unit's melee attacks can re-roll wound rolls of 1.\n- This unit’s melee attacks have [PSYCHIC]."
         },
         {
           "Title": "Support",
-          "Text": "This model can be attached to the following unit:\n- BEAST SNAGGA BOYZ\n\n- BOYZ"
+          "Text": "This model can be attached to the following units:\n- BEAST SNAGGA BOYZ\n- BOYZ"
         }
       ],
       "LeaderInfo": {
