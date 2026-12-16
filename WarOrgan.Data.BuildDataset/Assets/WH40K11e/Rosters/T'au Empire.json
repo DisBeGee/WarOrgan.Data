@@ -2484,6 +2484,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Shield Generator"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Model",
+                "Value": "4+"
+              }
             ]
           },
           {
@@ -3352,6 +3360,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Shield Generator"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Model",
+                "Value": "4+"
+              }
             ]
           },
           {

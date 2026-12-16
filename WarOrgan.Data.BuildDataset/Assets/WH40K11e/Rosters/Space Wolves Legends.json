@@ -4304,6 +4304,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Storm Shield"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Model",
+                "Value": "4+"
+              }
             ]
           },
           {

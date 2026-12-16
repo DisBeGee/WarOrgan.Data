@@ -2028,6 +2028,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Weavefield crest"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Model",
+                "Value": "4+"
+              }
             ]
           }
         ]
@@ -2353,6 +2361,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Weavefield crest"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Unit",
+                "Value": "5+"
+              }
             ]
           }
         ]

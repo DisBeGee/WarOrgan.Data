@@ -6233,6 +6233,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Dispersion Shield"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Model",
+                "Value": "4+"
+              }
             ]
           }
         ]
