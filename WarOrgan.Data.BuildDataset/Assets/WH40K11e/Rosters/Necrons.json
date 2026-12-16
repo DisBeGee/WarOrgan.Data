@@ -9956,6 +9956,10 @@
         {
           "Title": "Strategic Commander",
           "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
+          "Title": "Supreme Commander",
+          "Text": "If this unit is in your army, it must be your WARLORD."
         }
       ],
       "Infos": [],
