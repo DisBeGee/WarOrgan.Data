@@ -35,7 +35,11 @@
         },
         {
           "Title": "The Warmaster",
-          "Text": "In your Command phase, select one Warmaster ability. Until the start of your next Command phase, this model has that ability."
+          "Text": "In your Command phase, select one Warmaster ability. Until the start of your next Command phase, this model has that ability.\n\n\nParagon of Hatred (Aura)\nWhile a friendly HERETIC ASTARTES unit (excluding DAMNED units) is within 6\" of this model, each time a model in that unit makes an attack, you can re-roll the Hit roll.\n\n\nMark of Chaos Ascendant (Aura)\nWhile a friendly HERETIC ASTARTES INFANTRY or HERETIC ASTARTES MOUNTED unit (excluding DAMNED units) is within 6\" of this model, models in that unit have a 4+ invulnerable save.\n\n\nLord of the Traitor Legions (Aura)\nWhile a friendly HERETIC ASTARTES unit (excluding DAMNED units) is within 6\" of this model, you can re-roll Leadership and Battle-shock tests taken for that unit."
+        },
+        {
+          "Title": "Supreme Commander",
+          "Text": "If this model is in your army, it must be your WARLORD."
         },
         {
           "Title": "Strategic Commander",

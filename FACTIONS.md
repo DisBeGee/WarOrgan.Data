@@ -44,6 +44,8 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
+- 1.6.5: Supreme Commander on eight characters, missing GW 1008 sub-abilities and psychic powers on 13 datasheets, Trajann Valoris text, Sammael and Legends Captain on Bike removals (issues 446, 451-456, 459-468). Several of these remain rule text only: the app does not enforce Supreme Commander. App testing pending.
+
 - 1.6.4: Space Marines-family GW 1008 audit fixes (issues 446, 448-451): ability title suffixes, The Lion Helm, Dante, Mephiston, Relic Shield and Captain on Bike leader links. App testing pending.
 
 - Ledger: Blood Angels, Dark Angels, Deathwatch, Space Wolves, Emperor's Children and Drukhari army rules, detachments, disposition and enhancements are marked audited, matching their closed audit issues (Blood Angels 112-116, Dark Angels 120-123, Deathwatch 127-131, Space Wolves 167-171, Emperor's Children 216, Drukhari 240-242). Detachments 11-19 of the chapter rosters are covered by the Space Marines detachment audits (issues 97-100), and detachments 1-10 for Blood Angels, Dark Angels, Deathwatch and Space Wolves were closed after spot-checks in 1.5.40 rather than line-by-line review. Space Wolves Curse of the Wulfen effects and Adeptus Astartes enhancement eligibility stay rule text only (issues 350, 352).

@@ -5434,7 +5434,7 @@
         },
         {
           "Title": "Unearthly Power",
-          "Text": "At the start of the battle round, select one of the abilities in the Crimson King section. Until the start of the next battle round, this model has that ability."
+          "Text": "At the start of the battle round, select one of the abilities in the Crimson King section. Until the start of the next battle round, this model has that ability.\n\n\nImpossible Form (Psychic)\nEach time an attack is made against this PSYKER (excluding Psychic Attacks), subtract 1 from the Damage characteristic of that attack.\n\n\nTreason of Tzeentch (Psychic)\nAt the start of your opponent’s Shooting phase, select one enemy unit within 24\" of this PSYKER. Until the end of the phase, ranged weapons equipped by models in that unit have the [HAZARDOUS] ability.\n\n\nTime Flux (Aura, Psychic)\nWhile a friendly THOUSAND SONS unit is within 6\" of this PSYKER, add 2\" to the Move characteristic of models in that unit."
         },
         {
           "Title": "Lord of the Planet of the Sorcerers (Psychic)",
@@ -5443,6 +5443,10 @@
         {
           "Title": "Mortal Sorcery (Aura)",
           "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
+        },
+        {
+          "Title": "Supreme Commander",
+          "Text": "If this model is in your army, it must be your WARLORD."
         },
         {
           "Title": "Strategic Commander",

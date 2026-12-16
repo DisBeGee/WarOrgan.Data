@@ -52,6 +52,10 @@
           "Text": "- This unit has the Dark Pacts army rule, and can use it as described in _Codex: Chaos Space Marines_, even though your Army Faction is not Heretic Astartes. If this unit is Be’lakor, it automatically passes the Leadership test required for Dark Pacts.\n- Shadow Legion Heretic Astartes models in this unit have the Deep Strike ability."
         },
         {
+          "Title": "Supreme Commander",
+          "Text": "If this model is in your army, it must be your WARLORD."
+        },
+        {
           "Title": "Strategic Commander",
           "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }

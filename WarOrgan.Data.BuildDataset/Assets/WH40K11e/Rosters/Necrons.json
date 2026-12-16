@@ -9943,7 +9943,7 @@
         },
         {
           "Title": "Voice of the Triarch",
-          "Text": "At the start of the battle round, select one Triarch ability. Until the start of the next battle round, this unit has that ability."
+          "Text": "At the start of the battle round, select one Triarch ability. Until the start of the next battle round, this unit has that ability.\n\n\nPhaeron of the Stars (Aura)\nWhile a friendly NECRONS unit (excluding MONSTER units) is within 6\" of this unit’s Szarekh model, each time a model in that unit makes an attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.\n\n\nPhaeron of the Blades (Aura)\nWhile a friendly NECRONS unit (excluding MONSTER units) is within 6\" of this unit’s Szarekh model, you can re-roll Charge rolls made for that unit and each time a model in that unit makes a melee attack, add 1 to the Strength characteristic of that attack.\n\n\nRelentless March (Aura)\nWhile a friendly NECRONS unit (excluding MONSTER units) is within 6\" of this unit’s Szarekh model, add 2\" to the Move characteristic of models in that unit."
         },
         {
           "Title": "The Silent King (Aura)",
@@ -9956,6 +9956,10 @@
         {
           "Title": "Strategic Commander",
           "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
+          "Title": "Supreme Commander",
+          "Text": "If this unit is in your army, it must be your WARLORD."
         }
       ],
       "Infos": [],
