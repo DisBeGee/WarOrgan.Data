@@ -8122,7 +8122,7 @@
         },
         {
           "Title": "Wurrboy (psyker level 1)",
-          "Text": "This model has the psychic abilities listed in the Psychic Abilities section."
+          "Text": "This model has the psychic abilities listed in the Psychic Abilities section.\n\n\nBeastscent (psychic level 1)\nIn your Movement phase, when a unit embarked within this unit is selected to make a disembark move, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n- On a 1, this unit is battle-shocked.\n- That disembarking unit's attacks that target a MONSTER/VEHICLE unit have +1 to wound rolls until the end of the turn.\n\n\nWarpath (psychic level 1)\nIn the Fight phase, when this unit is selected to fight, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n- On a 1, this unit is battle-shocked.\n- This unit's melee attacks have [LETHAL HITS] and [PSYCHIC]."
         }
       ],
       "Infos": [],
@@ -16026,7 +16026,7 @@
         },
         {
           "Title": "Full Throttle",
-          "Text": "In your Command phase, select one Throttlerokkit Shokka Engine ability. This unit has that ability until the start of your next Command phase."
+          "Text": "In your Command phase, select one Throttlerokkit Shokka Engine ability. This unit has that ability until the start of your next Command phase.\n\n\nTurbo Engine\nWhen this unit is selected to make an advance/fall-back move, that move does not prevent this unit from being eligible to declare a charge.\n\n\nShokk Attack Engine\nIn your Command phase, if this unit is unengaged, you can place this unit in strategic reserves.\n\n\nPulse Jet\nIn your Movement phase, when this unit is selected to move, if this unit is unengaged, this unit can make a pulse jet move (pg 121)."
         }
       ],
       "Infos": [],
