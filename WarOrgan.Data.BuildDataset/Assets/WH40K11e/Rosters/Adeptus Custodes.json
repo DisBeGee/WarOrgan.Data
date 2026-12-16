@@ -5392,6 +5392,10 @@
         {
           "Title": "Moment Shackle",
           "Text": "(Once per battle, per army)\nAt the start of any phase, you can select one of the following to take effect until the end of the phase:\n- This model’s Watcher’s Axe weapon has +3 A.\n- This model has 3+ InSv."
+        },
+        {
+          "Title": "Supreme Commander",
+          "Text": "If this model is in your army, it must be your WARLORD."
         }
       ],
       "LeaderInfo": {
