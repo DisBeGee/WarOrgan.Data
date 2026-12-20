@@ -1,6 +1,6 @@
 # Faction progress
 
-Progress is tracked live on GitHub. Each faction's issues carry a `faction:<slug>` label; the badges below count them and link to the matching issue list. The [project board](PROJECT_URL) shows the same issues by status, faction and group.
+Progress is tracked live on GitHub. Each faction's issues carry a `faction:<slug>` label; the badges below count them and link to the matching issue list. The [project board](https://github.com/users/DominicWatts/projects/1) shows the same issues by status, faction and group.
 
 Source order: **BSData → ListForge → GW → Faction packs**. Later sources take precedence for applicable records. Keep existing fixes and data a source doesn't cover.
 

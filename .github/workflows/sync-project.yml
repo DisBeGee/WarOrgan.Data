@@ -18,7 +18,7 @@ concurrency:
 
 env:
   PROJECT_OWNER: DominicWatts
-  PROJECT_NUMBER: "PROJECT_NUMBER_VALUE"
+  PROJECT_NUMBER: "1"
 
 jobs:
   sync:
