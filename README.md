@@ -29,7 +29,7 @@ Each faction is built up from four sources, in this order:
 
 Existing fixes and records with no replacement are carried forward. Codexes are not used as a source.
 
-Each faction is developed on its own `faction/<name>` branch. Work is merged into `dataset/develop` for testing, and releases are merged into `dataset/wh40k11e` and tagged.
+Faction work happens on four group branches, `faction/imperium`, `faction/space-marines`, `faction/chaos` and `faction/xenos`; [HANDOVER.md](HANDOVER.md#faction-groups) lists which factions each covers. Work is merged into `dataset/develop` for testing, and releases are merged into `dataset/wh40k11e` and tagged.
 
 - Release history: [CHANGELOG.md](CHANGELOG.md).
 - Outstanding work: [GitHub issues](https://github.com/DominicWatts/WarOrgan.Data/issues).
