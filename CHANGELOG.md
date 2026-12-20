@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2026-12-20 : 1.6.8.0 - Space Marines: the Relic Shield now adds +1 W on the statline when equipped (5 to 6) on the Captain, Captain with Jump Pack, Chaplain in Terminator Armour and Blood Angels Death Company Captain with Jump Pack (issue 482).
+
 2026-12-16 : 1.6.7.0 - Shields and similar wargear now show their invulnerable save on the statline when equipped (shown as INV after BASE): T'au shield generator on the Enforcer, Coldstar and Legends Crisis Commander, Crisis Battlesuits and XV9 Hazard Battlesuits (issues 470, 480); Necrons Lychguard dispersion shield (issue 471); Aeldari Wraithknight scattershield, Storm Guardians serpent shield (5+ for the unit), Corsair mistshield, Wraithblades forceshield and Dire Avengers and Shining Spears shimmershield (issues 472, 473); Space Wolves blizzard shield and Legends Wolf Guard storm shield (issue 474); Ogryn Bodyguard and Bullgryn brute shield (issue 475); Einhyr Champion and Hearthguard weavefield crest (issue 476); Navy Breachers endurant shield (issue 477); Deathwatch Veterans and Decimus Kill Team storm shield (issue 478); Space Marines Legends astartes shield and storm shield (issue 479).
 
 2026-12-16 : 1.6.6.0 - Space Marines: the Aggressor Sergeant can swap to auto boltstorm gauntlets and fragstorm grenade launcher after the Aggressors have, using his own alias keys for the same weapons (issue 469).
