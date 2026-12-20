@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2026-12-20 : 1.6.10.0 - Space Marines: the Lieutenant can take a Storm Shield when equipped with the Neo-volkite Pistol, which sets a 4+ invulnerable save on the statline (issue 483).
+
 2026-12-20 : 1.6.9.0 - No dataset changes. Faction progress is now tracked live: FACTIONS.md shows per-faction issue badges and links the public project board, which a new workflow keeps in sync with the issues.
 
 2026-12-20 : 1.6.8.0 - Space Marines: the Relic Shield now adds +1 W on the statline when equipped (5 to 6) on the Captain, Captain with Jump Pack, Chaplain in Terminator Armour and Blood Angels Death Company Captain with Jump Pack (issue 482).
