@@ -17000,6 +17000,20 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "neo-volkite pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "neo-volkite pistol",
+                          "storm shield"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -17021,6 +17035,22 @@
             "Cost": 0,
             "GrantsWeapons": [
               "power fist"
+            ]
+          },
+          {
+            "Key": "storm shield",
+            "DisplayName": "Storm Shield",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Storm Shield"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Model",
+                "Value": "4+"
+              }
             ]
           }
         ]
