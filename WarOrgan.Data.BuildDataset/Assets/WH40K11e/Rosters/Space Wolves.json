@@ -1461,7 +1461,8 @@
           "BLOOD CLAWS",
           "GREY HUNTERS",
           "INTERCESSOR SQUAD",
-          "WOLF GUARD HEADTAKERS"
+          "WOLF GUARD HEADTAKERS",
+          "WOLF GUARD HEADTAKERS WITHOUT WOLVES"
         ],
         "Features": 0
       },
@@ -2161,7 +2162,8 @@
           "BLOOD CLAWS",
           "GREY HUNTERS",
           "INTERCESSOR SQUAD",
-          "WOLF GUARD HEADTAKERS"
+          "WOLF GUARD HEADTAKERS",
+          "WOLF GUARD HEADTAKERS WITHOUT WOLVES"
         ],
         "Features": 0
       },
@@ -2421,7 +2423,8 @@
       "LeaderInfo": {
         "UnitNames": [
           "BLOOD CLAWS",
-          "WOLF GUARD HEADTAKERS"
+          "WOLF GUARD HEADTAKERS",
+          "WOLF GUARD HEADTAKERS WITHOUT WOLVES"
         ],
         "Features": 0
       },
@@ -3048,7 +3051,8 @@
           "BLOOD CLAWS",
           "GREY HUNTERS",
           "INTERCESSOR SQUAD",
-          "WOLF GUARD HEADTAKERS"
+          "WOLF GUARD HEADTAKERS",
+          "WOLF GUARD HEADTAKERS WITHOUT WOLVES"
         ],
         "Features": 0
       },
@@ -3793,7 +3797,8 @@
           "BLOOD CLAWS",
           "GREY HUNTERS",
           "INTERCESSOR SQUAD",
-          "WOLF GUARD HEADTAKERS"
+          "WOLF GUARD HEADTAKERS",
+          "WOLF GUARD HEADTAKERS WITHOUT WOLVES"
         ],
         "Features": 0
       },
@@ -4005,7 +4010,7 @@
     },
     {
       "Id": "WOLF GUARD HEADTAKERS",
-      "DisplayName": "Wolf Guard Headtakers",
+      "DisplayName": "Wolf Guard Headtakers with Hunting Wolves",
       "Flags": 0,
       "UnitComposition": {
         "ModelCompositions": [
@@ -4044,7 +4049,7 @@
           },
           {
             "Limit": {
-              "Min": 1,
+              "Min": 3,
               "Max": 6
             },
             "ModelName": "Hunting Wolves",
@@ -4353,33 +4358,331 @@
       "Points": [
         {
           "UnitCount": 1,
-          "ModelCount": 4,
-          "Cost": 85
+          "ModelCount": 6,
+          "Cost": 115
         },
         {
           "UnitCount": 1,
           "ModelCount": 12,
-          "Cost": 85
+          "Cost": 230
         },
         {
           "UnitCount": 2,
-          "ModelCount": 4,
-          "Cost": 85
+          "ModelCount": 6,
+          "Cost": 115
         },
         {
           "UnitCount": 2,
           "ModelCount": 12,
-          "Cost": 85
+          "Cost": 230
         },
         {
           "UnitCount": 3,
-          "ModelCount": 4,
-          "Cost": 95
+          "ModelCount": 6,
+          "Cost": 125
         },
         {
           "UnitCount": 3,
           "ModelCount": 12,
+          "Cost": 240
+        }
+      ]
+    },
+    {
+      "Id": "WOLF GUARD HEADTAKERS WITHOUT WOLVES",
+      "DisplayName": "Wolf Guard Headtakers",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 3,
+              "Max": 6
+            },
+            "ModelName": "Wolf Guard Headtaker",
+            "StatlineRef": "Wolf Guard Headtaker",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "paired master-crafted power weapons",
+                  "heavy bolt pistol"
+                ],
+                "Options": [
+                  {
+                    "Max": 6,
+                    "Replaces": [
+                      "paired master-crafted power weapons"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "master-crafted power weapon",
+                          "storm shield"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": [
+          {
+            "Key": "storm shield",
+            "DisplayName": "Storm shield",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Storm Shield"
+            ]
+          }
+        ]
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Headhunters",
+          "Text": "At the start of the first battle round, select up to one enemy unit to be this unit's quarry:\n- This unit's attacks that target this unit's quarry have [DEVASTATING WOUNDS] and [PRECISION].\n- Each time this unit's quarry is destroyed, select one enemy unit to be this unit's quarry."
+        },
+        {
+          "Title": "Hunting Hounds",
+          "Text": "While this unit is within 6\" of a friendly SPACE WOLVES CHARACTER MODEL (EXCLUDING WULFEN), if this unit is not battle-shocked, Hunting Wolf models have +1 OC."
+        },
+        {
+          "Title": "Let Loose the Wolves",
+          "Text": "At the start of the Declare Battle Formations step, you can split this unit into two units, one containing all Wolf Guard Headtaker models and all leader/support models, the other containing all Hunting Wolves models, with new starting strengths accordingly."
+        },
+        {
+          "Title": "Storm Shield",
+          "Text": "This model has a 4+ InSv."
+        }
+      ],
+      "Infos": [],
+      "Keywords": [
+        "Infantry",
+        "Wolf Guard Headtakers",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save"
+      ],
+      "FactionKeywords": [
+        "Adeptus Astartes",
+        "Space Wolves"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Wolf Guard Headtaker (Storm Shield)",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "7\""
+            },
+            {
+              "Id": "T",
+              "Value": "5"
+            },
+            {
+              "Id": "Sv",
+              "Value": "3+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "3"
+            },
+            {
+              "Id": "LD",
+              "Value": "6+"
+            },
+            {
+              "Id": "OC",
+              "Value": "1"
+            },
+            {
+              "Id": "Base",
+              "Value": "40"
+            }
+          ],
+          "Features": "AlwaysShow"
+        },
+        {
+          "StatName": "Wolf Guard Headtaker",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "7\""
+            },
+            {
+              "Id": "T",
+              "Value": "5"
+            },
+            {
+              "Id": "Sv",
+              "Value": "3+"
+            },
+            {
+              "Id": "W",
+              "Value": "3"
+            },
+            {
+              "Id": "LD",
+              "Value": "6+"
+            },
+            {
+              "Id": "OC",
+              "Value": "1"
+            },
+            {
+              "Id": "Base",
+              "Value": "40"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "heavy bolt pistol",
+              "DisplayName": "Heavy Bolt Pistol",
+              "Keywords": "Close-quarters",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "master-crafted power weapon",
+              "DisplayName": "Master-crafted Power Weapon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "paired master-crafted power weapons",
+              "DisplayName": "Paired Master-crafted Power Weapons",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "6"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "UnitCount": 1,
+          "ModelCount": 3,
+          "Cost": 85
+        },
+        {
+          "UnitCount": 1,
+          "ModelCount": 6,
+          "Cost": 170
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 3,
+          "Cost": 85
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 6,
+          "Cost": 170
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 3,
           "Cost": 95
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 6,
+          "Cost": 180
         }
       ]
     },
@@ -5533,7 +5836,8 @@
           "BLOOD CLAWS",
           "GREY HUNTERS",
           "INTERCESSOR SQUAD",
-          "WOLF GUARD HEADTAKERS"
+          "WOLF GUARD HEADTAKERS",
+          "WOLF GUARD HEADTAKERS WITHOUT WOLVES"
         ],
         "Features": 0
       },
