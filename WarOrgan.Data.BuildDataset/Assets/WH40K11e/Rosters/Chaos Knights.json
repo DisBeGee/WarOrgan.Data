@@ -7103,11 +7103,12 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Character",
-            "Faction: Chaos Knights"
+            "Character"
           ],
           "RequiredOneOfKeywords": [],
-          "ExcludedKeywords": [],
+          "ExcludedKeywords": [
+            "Damned"
+          ],
           "RequiredAbilities": []
         },
         {
@@ -7117,11 +7118,12 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Character",
-            "Faction: Chaos Knights"
+            "Character"
           ],
           "RequiredOneOfKeywords": [],
-          "ExcludedKeywords": [],
+          "ExcludedKeywords": [
+            "Damned"
+          ],
           "RequiredAbilities": []
         }
       ],

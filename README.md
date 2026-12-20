@@ -16,7 +16,16 @@ To try unreleased changes, import the development build instead: `https://github
 
 All 34 armies, with each Space Marine chapter as its own faction, plus the 11th Edition core stratagems.
 
-The dataset's [README](WarOrgan.Data.BuildDataset/Assets/WH40K11e/README.md) lists coverage, sources and known limitations in detail. [FACTIONS.md](FACTIONS.md) shows live issue counts for each faction and links the [project board](https://github.com/users/DominicWatts/projects/1).
+The dataset's [README](WarOrgan.Data.BuildDataset/Assets/WH40K11e/README.md) lists coverage, sources and known limitations in detail. [FACTIONS.md](FACTIONS.md) shows live issue counts for each faction.
+
+## Progress
+
+The [project board](https://github.com/users/DominicWatts/projects/1) tracks every issue live. To see where things stand:
+
+- [Open work](https://github.com/users/DominicWatts/projects/1/views/4): everything not yet done, newest first.
+- [Status board](https://github.com/users/DominicWatts/projects/1/views/2): issues in columns by status (Todo, In progress, Needs testing, Blocked, Done).
+- [By faction](https://github.com/users/DominicWatts/projects/1/views/3): issues grouped by faction.
+- [Issues](https://github.com/users/DominicWatts/projects/1/views/1): every issue, newest first.
 
 ## How the data is made
 
@@ -29,7 +38,7 @@ Each faction is built up from four sources, in this order:
 
 Existing fixes and records with no replacement are carried forward. Codexes are not used as a source.
 
-Each faction is developed on its own `faction/<name>` branch. Work is merged into `dataset/develop` for testing, and releases are merged into `dataset/wh40k11e` and tagged.
+Faction work happens on four group branches, `faction/imperium`, `faction/space-marines`, `faction/chaos` and `faction/xenos`; [HANDOVER.md](HANDOVER.md#faction-groups) lists which factions each covers. Work is merged into `dataset/develop` for testing, and releases are merged into `dataset/wh40k11e` and tagged.
 
 - Release history: [CHANGELOG.md](CHANGELOG.md).
 - Outstanding work: [GitHub issues](https://github.com/DominicWatts/WarOrgan.Data/issues).

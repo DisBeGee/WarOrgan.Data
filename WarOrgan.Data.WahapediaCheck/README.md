@@ -1,6 +1,6 @@
 # Wahapedia check
 
-Compares WarOrgan rosters with Wahapedia's 11th Edition pages: step 3 of the source order in `FACTIONS.md`. It writes one Markdown report per roster, listing every difference it finds and which datasheets and detachments matched with none.
+Compares WarOrgan rosters with Wahapedia's 11th Edition pages, as a cross-check. Wahapedia is not part of the source order (BSData, ListForge, GW, faction packs), so treat a difference as a lead to verify against those sources, not a correction. It writes one Markdown report per roster, listing every difference it finds and which datasheets and detachments matched with none.
 
 ```bash
 dotnet run --project WarOrgan.Data.WahapediaCheck -- --faction-slug genestealer-cults \
