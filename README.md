@@ -16,7 +16,16 @@ To try unreleased changes, import the development build instead: `https://github
 
 All 34 armies, with each Space Marine chapter as its own faction, plus the 11th Edition core stratagems.
 
-The dataset's [README](WarOrgan.Data.BuildDataset/Assets/WH40K11e/README.md) lists coverage, sources and known limitations in detail. [FACTIONS.md](FACTIONS.md) shows live issue counts for each faction and links the [project board](https://github.com/users/DominicWatts/projects/1).
+The dataset's [README](WarOrgan.Data.BuildDataset/Assets/WH40K11e/README.md) lists coverage, sources and known limitations in detail. [FACTIONS.md](FACTIONS.md) shows live issue counts for each faction.
+
+## Progress
+
+The [project board](https://github.com/users/DominicWatts/projects/1) tracks every issue live. To see where things stand:
+
+- [Open work](https://github.com/users/DominicWatts/projects/1/views/4): everything not yet done, newest first.
+- [Status board](https://github.com/users/DominicWatts/projects/1/views/2): issues in columns by status (Todo, In progress, Needs testing, Blocked, Done).
+- [By faction](https://github.com/users/DominicWatts/projects/1/views/3): issues grouped by faction.
+- [Issues](https://github.com/users/DominicWatts/projects/1/views/1): every issue, newest first.
 
 ## How the data is made
 
