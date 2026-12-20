@@ -918,12 +918,33 @@
                   "neural shredder",
                   "phase sword and poison blades"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "decoy targets"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Veiled Blade Elimination Force"
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "decoy targets",
+            "DisplayName": "Decoy Targets (Veiled Blade enhancement)",
+            "Cost": 40,
+            "GrantsAbilities": [
+              "Decoy Targets"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -1477,12 +1498,33 @@
                   "life-draining touch",
                   "animus speculum"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "esoteric explosives"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Veiled Blade Elimination Force"
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "esoteric explosives",
+            "DisplayName": "Esoteric Explosives (Veiled Blade enhancement)",
+            "Cost": 40,
+            "GrantsAbilities": [
+              "Esoteric Explosives"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -2392,12 +2434,33 @@
                   "executioner pistol",
                   "power sword and neuro gauntlet"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "intraneural biotech"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Veiled Blade Elimination Force"
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "intraneural biotech",
+            "DisplayName": "Intraneural Biotech (Veiled Blade enhancement)",
+            "Cost": 35,
+            "GrantsAbilities": [
+              "Intra-neural Biotech"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -10262,12 +10325,33 @@
                   "exitus rifle",
                   "vindicare combat knife"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "micromelta rounds"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Veiled Blade Elimination Force"
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "micromelta rounds",
+            "DisplayName": "Micromelta Rounds (Veiled Blade enhancement)",
+            "Cost": 45,
+            "GrantsAbilities": [
+              "Micromelta Rounds"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
