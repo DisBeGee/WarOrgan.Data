@@ -3853,6 +3853,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Relic Shield"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "W",
+                "Type": "Add",
+                "Scope": "Model",
+                "Value": "1"
+              }
             ]
           }
         ]
@@ -5612,6 +5620,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Relic Shield"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "W",
+                "Type": "Add",
+                "Scope": "Model",
+                "Value": "1"
+              }
             ]
           }
         ]
@@ -6230,6 +6246,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Relic Shield"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "W",
+                "Type": "Add",
+                "Scope": "Model",
+                "Value": "1"
+              }
             ]
           }
         ]

@@ -44,7 +44,9 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
-- 1.6.7: Wargear invulnerable saves (shields, shield generators, crests) set INV on the statline through `StatAdjustments` on 31 items across Aeldari, Astra Militarum, Agents of the Imperium, Deathwatch, Leagues of Votann, Necrons, Space Marines Legends, Space Wolves and T'au (issues 470-480). Conditional ones (blessed wardings, rampart crest while leading) stay rule text. App testing pending.
+- 1.6.8: Relic Shield adds +1 W on the statline through `StatAdjustments` on four Space Marines and Blood Angels characters (issue 482). App testing pending.
+
+- 1.6.7: Wargear invulnerable saves (shields, shield generators, crests) set INV on the statline through `StatAdjustments` on 31 items across Aeldari, Astra Militarum, Agents of the Imperium, Deathwatch, Leagues of Votann, Necrons, Space Marines Legends, Space Wolves and T'au (issues 470-480). Conditional ones (blessed wardings, rampart crest while leading) stay rule text. Released 16 December 2026 (issues 470 and 471 app-tested, the rest accepted by inference).
 
 - 1.6.6: Aggressor Sergeant boltstorm swap no longer blocked by the Aggressors picking the same choice (issue 469). App-tested and released 16 December 2026.
 
