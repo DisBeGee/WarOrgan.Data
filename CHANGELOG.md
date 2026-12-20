@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2026-12-20 : 1.6.11.0 - T'au Empire: Plasma Accelerator Rifle, Thermoneutronic Projector and Supernova Launcher are rule text only, so weapons always show correct stats; the player applies the bonus to the one weapon they select (issue 417). Chaos Knights: Cruel Lashmaster and Iconoclast Idol can be taken by Chaos Knights characters again and are withheld from allied Damned characters (issue 484). Drukhari: Reaper's Cowl and Conductor of Torment can be taken again (issue 485). Space Wolves: Wolf Guard Headtakers split into Headtakers (3 or 6, 85/170 pts) and Headtakers with Hunting Wolves (3+3 or 6+6, 115/230 pts) (issue 353). Agents of the Imperium: in Veiled Blade Elimination Force each Assassin can take its enhancement as a wargear option, since the app doesn't offer enhancements to Epic Heroes (issue 81).
+
 2026-12-20 : 1.6.10.0 - Space Marines: the Lieutenant can take a Storm Shield when equipped with the Neo-volkite Pistol, which sets a 4+ invulnerable save on the statline (issue 483).
 
 2026-12-20 : 1.6.9.0 - No dataset changes. Faction progress is now tracked live: FACTIONS.md shows per-faction issue badges and links the public project board, which a new workflow keeps in sync with the issues.
