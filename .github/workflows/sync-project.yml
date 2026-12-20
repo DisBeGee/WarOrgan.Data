@@ -1,0 +1,108 @@
+name: Sync project board
+
+# Adds issues to the faction progress project and sets Status, Faction and Group
+# from the issue's labels and state. Issue events run from the default branch.
+# Needs a PROJECT_TOKEN secret: a token with read/write access to the owner's projects.
+
+on:
+  issues:
+    types: [opened, reopened, closed, labeled, unlabeled]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: read
+
+concurrency:
+  group: sync-project-${{ github.event.issue.number || 'all' }}
+
+env:
+  PROJECT_OWNER: DominicWatts
+  PROJECT_NUMBER: "1"
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync issues
+        uses: actions/github-script@v7
+        env:
+          HAS_TOKEN: ${{ secrets.PROJECT_TOKEN != '' }}
+        with:
+          github-token: ${{ secrets.PROJECT_TOKEN || github.token }}
+          script: |
+            if (process.env.HAS_TOKEN !== 'true') {
+              core.notice('PROJECT_TOKEN secret is not set; skipping project sync.');
+              return;
+            }
+            const groups = {
+              'Imperium': ['adepta-sororitas', 'adeptus-custodes', 'adeptus-mechanicus', 'agents-of-the-imperium', 'astra-militarum', 'grey-knights', 'imperial-knights'],
+              'Space Marines': ['space-marines', 'black-templars', 'blood-angels', 'dark-angels', 'deathwatch', 'imperial-fists', 'iron-hands', 'raven-guard', 'salamanders', 'space-wolves', 'ultramarines', 'white-scars'],
+              'Chaos': ['chaos-space-marines', 'chaos-daemons', 'chaos-knights', 'death-guard', 'emperors-children', 'thousand-sons', 'world-eaters'],
+              'Xenos': ['aeldari', 'drukhari', 'genestealer-cults', 'leagues-of-votann', 'necrons', 'orks', 'tau-empire', 'tyranids'],
+            };
+            const names = {"adepta-sororitas": "Adepta Sororitas", "adeptus-custodes": "Adeptus Custodes", "adeptus-mechanicus": "Adeptus Mechanicus", "agents-of-the-imperium": "Agents of the Imperium", "astra-militarum": "Astra Militarum", "grey-knights": "Grey Knights", "imperial-knights": "Imperial Knights", "space-marines": "Space Marines", "black-templars": "Black Templars", "blood-angels": "Blood Angels", "dark-angels": "Dark Angels", "deathwatch": "Deathwatch", "imperial-fists": "Imperial Fists", "iron-hands": "Iron Hands", "raven-guard": "Raven Guard", "salamanders": "Salamanders", "space-wolves": "Space Wolves", "ultramarines": "Ultramarines", "white-scars": "White Scars", "chaos-space-marines": "Chaos Space Marines", "chaos-daemons": "Chaos Daemons", "chaos-knights": "Chaos Knights", "death-guard": "Death Guard", "emperors-children": "Emperor's Children", "thousand-sons": "Thousand Sons", "world-eaters": "World Eaters", "aeldari": "Aeldari", "drukhari": "Drukhari", "genestealer-cults": "Genestealer Cults", "leagues-of-votann": "Leagues of Votann", "necrons": "Necrons", "orks": "Orks", "tau-empire": "T'au Empire", "tyranids": "Tyranids"};
+            const groupOf = slug => Object.keys(groups).find(g => groups[g].includes(slug));
+
+            const { user } = await github.graphql(`
+              query($owner: String!, $number: Int!) {
+                user(login: $owner) {
+                  projectV2(number: $number) {
+                    id
+                    fields(first: 50) {
+                      nodes { ... on ProjectV2SingleSelectField { id name options { id name } } }
+                    }
+                  }
+                }
+              }`, { owner: process.env.PROJECT_OWNER, number: Number(process.env.PROJECT_NUMBER) });
+            const project = user.projectV2;
+            const field = name => project.fields.nodes.find(f => f && f.name === name);
+
+            async function setSelect(itemId, fieldName, optionName) {
+              const f = field(fieldName);
+              if (!f) return core.warning(`No ${fieldName} field on the project.`);
+              if (!optionName) {
+                await github.graphql(`
+                  mutation($p: ID!, $i: ID!, $f: ID!) {
+                    clearProjectV2ItemFieldValue(input: { projectId: $p, itemId: $i, fieldId: $f }) { clientMutationId }
+                  }`, { p: project.id, i: itemId, f: f.id });
+                return;
+              }
+              const option = f.options.find(o => o.name === optionName);
+              if (!option) return core.warning(`No "${optionName}" option in ${fieldName}.`);
+              await github.graphql(`
+                mutation($p: ID!, $i: ID!, $f: ID!, $o: String!) {
+                  updateProjectV2ItemFieldValue(input: { projectId: $p, itemId: $i, fieldId: $f, value: { singleSelectOptionId: $o } }) { clientMutationId }
+                }`, { p: project.id, i: itemId, f: f.id, o: option.id });
+            }
+
+            async function sync(issue) {
+              if (issue.pull_request) return;
+              const labels = issue.labels.map(l => typeof l === 'string' ? l : l.name);
+              const factionLabel = labels.find(l => l.startsWith('faction:'));
+              const faction = factionLabel ? factionLabel.slice('faction:'.length) : null;
+              let status = 'Todo';
+              if (issue.state === 'closed') status = 'Done';
+              else if (labels.includes('blocked')) status = 'Blocked';
+              else if (labels.includes('needs-testing')) status = 'Needs testing';
+              else if (labels.includes('in-progress')) status = 'In progress';
+
+              const added = await github.graphql(`
+                mutation($p: ID!, $c: ID!) {
+                  addProjectV2ItemById(input: { projectId: $p, contentId: $c }) { item { id } }
+                }`, { p: project.id, c: issue.node_id });
+              const itemId = added.addProjectV2ItemById.item.id;
+              await setSelect(itemId, 'Status', status);
+              await setSelect(itemId, 'Faction', faction ? names[faction] || faction : null);
+              await setSelect(itemId, 'Group', faction ? groupOf(faction) : null);
+              core.info(`#${issue.number}: ${status}, ${faction || 'no faction'}`);
+            }
+
+            if (context.eventName === 'issues') {
+              await sync(context.payload.issue);
+            } else {
+              const issues = await github.paginate(github.rest.issues.listForRepo, {
+                owner: context.repo.owner, repo: context.repo.repo, state: 'all', per_page: 100,
+              });
+              for (const issue of issues) await sync(issue);
+            }
